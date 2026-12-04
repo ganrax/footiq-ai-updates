@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-04T05:18:24+00:00",
   "from": "2026-12-04",
   "to": "2026-12-05",
-  "fixtureCount": 321,
+  "fixtureCount": 335,
   "catalogue": {
     "complete": false,
     "profiledLeagueCount": 2791,
@@ -11,7 +11,7 @@
     "verifiedLeagueCount": 154,
     "updatedAt": "2026-12-04T03:49:10.058527+00:00",
     "globalDomesticComplete": false,
-    "globalDomesticVerifiedLeagueCount": 6,
+    "globalDomesticVerifiedLeagueCount": 9,
     "globalDomesticUpdatedAt": "2026-12-04"
   },
   "fixtures": [
@@ -256,6 +256,21 @@
       "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
+      "id": 1314954,
+      "homeTeamId": 244376,
+      "awayTeamId": 244583,
+      "competition": "UAE Pro League",
+      "country": "United Arab Emirates",
+      "date": "2026-12-04T12:45:00.000Z",
+      "homeTeam": "Ajman",
+      "awayTeam": "United",
+      "status": "NS",
+      "leagueId": 164165,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 1085957,
       "homeTeamId": 224377,
       "awayTeamId": 81685,
@@ -466,6 +481,21 @@
       "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
+      "id": 1314955,
+      "homeTeamId": 164138,
+      "awayTeamId": 73334,
+      "competition": "UAE Pro League",
+      "country": "United Arab Emirates",
+      "date": "2026-12-04T15:25:00.000Z",
+      "homeTeam": "Al-Nasr Dubai",
+      "awayTeam": "Shabab Al-Ahli Dubai",
+      "status": "NS",
+      "leagueId": 164165,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 663966,
       "homeTeamId": 17028,
       "awayTeamId": 137771,
@@ -626,6 +656,21 @@
       "awayTeam": "Al-Qadsiah",
       "status": "NS",
       "leagueId": 195250,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1315058,
+      "homeTeamId": 224824,
+      "awayTeamId": 176434,
+      "competition": "South African Premier Division",
+      "country": "South Africa",
+      "date": "2026-12-04T17:30:00.000Z",
+      "homeTeam": "Marumo Gallants FC",
+      "awayTeam": "Chippa United",
+      "status": "NS",
+      "leagueId": 169833,
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_global_domestic_tier_1_or_2"
@@ -1336,6 +1381,51 @@
       "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
+      "id": 1246056,
+      "homeTeamId": 210859,
+      "awayTeamId": 168279,
+      "competition": "K League 1",
+      "country": "South Korea",
+      "date": "2026-12-05T05:00:00.000Z",
+      "homeTeam": "Gimcheon Sangmu FC",
+      "awayTeam": "Pohang Steelers",
+      "status": "NS",
+      "leagueId": 168203,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1246057,
+      "homeTeamId": 168281,
+      "awayTeamId": 168278,
+      "competition": "K League 1",
+      "country": "South Korea",
+      "date": "2026-12-05T05:00:00.000Z",
+      "homeTeam": "FC Anyang",
+      "awayTeam": "Gwangju FC",
+      "status": "NS",
+      "leagueId": 168203,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1246058,
+      "homeTeamId": 168280,
+      "awayTeamId": 210855,
+      "competition": "K League 1",
+      "country": "South Korea",
+      "date": "2026-12-05T05:00:00.000Z",
+      "homeTeam": "Jeju SK",
+      "awayTeam": "Bucheon FC 1995",
+      "status": "NS",
+      "leagueId": 168203,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 250938,
       "homeTeamId": 51605,
       "awayTeamId": 203193,
@@ -1451,6 +1541,21 @@
       "awayTeam": "Shimizu S-Pulse",
       "status": "NS",
       "leagueId": 124357,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1819660,
+      "homeTeamId": 252674,
+      "awayTeamId": 245466,
+      "competition": "K League 1",
+      "country": "South Korea",
+      "date": "2026-12-05T07:30:00.000Z",
+      "homeTeam": "Seoul E-Land FC",
+      "awayTeam": "Daegu FC",
+      "status": "NS",
+      "leagueId": 168203,
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_global_domestic_tier_1_or_2"
@@ -2341,6 +2446,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1318697,
+      "homeTeamId": 176798,
+      "awayTeamId": 164139,
+      "competition": "UAE Pro League",
+      "country": "United Arab Emirates",
+      "date": "2026-12-05T12:45:00.000Z",
+      "homeTeam": "Hatta",
+      "awayTeam": "Al-Ittihad Kalba",
+      "status": "NS",
+      "leagueId": 164165,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 237345,
       "homeTeamId": 124311,
       "awayTeamId": 133029,
@@ -2579,6 +2699,36 @@
       "leagueTier": 2,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1318770,
+      "homeTeamId": 177563,
+      "awayTeamId": 224799,
+      "competition": "South African Premier Division",
+      "country": "South Africa",
+      "date": "2026-12-05T13:30:00.000Z",
+      "homeTeam": "Lamontville Golden Arrows",
+      "awayTeam": "Kruger United",
+      "status": "NS",
+      "leagueId": 169833,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1318773,
+      "homeTeamId": 231133,
+      "awayTeamId": 169928,
+      "competition": "South African Premier Division",
+      "country": "South Africa",
+      "date": "2026-12-05T13:30:00.000Z",
+      "homeTeam": "Milford FC",
+      "awayTeam": "Kaizer Chiefs",
+      "status": "NS",
+      "leagueId": 169833,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 665215,
@@ -3811,6 +3961,36 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1318698,
+      "homeTeamId": 169930,
+      "awayTeamId": 267674,
+      "competition": "UAE Pro League",
+      "country": "United Arab Emirates",
+      "date": "2026-12-05T15:25:00.000Z",
+      "homeTeam": "Al-Dhafra",
+      "awayTeam": "Baniyas",
+      "status": "NS",
+      "leagueId": 164165,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1318699,
+      "homeTeamId": 38175,
+      "awayTeamId": 32967,
+      "competition": "UAE Pro League",
+      "country": "United Arab Emirates",
+      "date": "2026-12-05T15:25:00.000Z",
+      "homeTeam": "Al-Sharjah",
+      "awayTeam": "Khor Fakkan",
+      "status": "NS",
+      "leagueId": 164165,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 668480,
       "homeTeamId": 176865,
       "awayTeamId": 4123,
@@ -3974,6 +4154,36 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1318771,
+      "homeTeamId": 32971,
+      "awayTeamId": 132888,
+      "competition": "South African Premier Division",
+      "country": "South Africa",
+      "date": "2026-12-05T16:00:00.000Z",
+      "homeTeam": "Mamelodi Sundowns",
+      "awayTeam": "Polokwane City",
+      "status": "NS",
+      "leagueId": 169833,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1318772,
+      "homeTeamId": 138001,
+      "awayTeamId": 138000,
+      "competition": "South African Premier Division",
+      "country": "South Africa",
+      "date": "2026-12-05T16:00:00.000Z",
+      "homeTeam": "Sekhukhune United",
+      "awayTeam": "AmaZulu FC",
+      "status": "NS",
+      "leagueId": 169833,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 665216,
