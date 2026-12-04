@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 2,
+  "provider": "Oddsbunch",
+  "generatedAt": "2026-12-04T03:43:29+00:00",
+  "request": {
+    "league": 2,
+    "hours": 168,
+    "limit": 5,
+    "markets": [
+      "1x2"
+    ],
+    "mainOnly": true,
+    "buy": true,
+    "maxCharge": 0,
+    "maxPages": 20
+  },
+  "quote": {
+    "product": "odds",
+    "tier": "free",
+    "matches_in_scope": 10,
+    "with_pass": 0,
+    "new_matches": 10,
+    "price": 0,
+    "cost": 0,
+    "free_left_today": 20,
+    "affordable_matches": 10,
+    "would_be_unpaid": 0,
+    "skipped": {
+      "no_odds": 0,
+      "filtered_out": 0,
+      "started": 0,
+      "free_daily_limit": 0
+    }
+  },
+  "pagesFetched": 2,
+  "billing": {
+    "charged": 0,
+    "new_matches": 5,
+    "kind": "odds_free",
+    "unpaid_matches": [],
+    "balance": null,
+    "month": null,
+    "month_spent": null,
+    "month_cap": null,
+    "cap_reached": null,
+    "budget_month": null,
+    "budget_spent": null,
+    "free_left_today": 10
+  },
+  "responseMeta": {
+    "generated_at": "2026-12-04T03:43:29Z",
+    "data_as_of": "2026-12-04T03:35:42Z",
+    "delay_sec": 467,
+    "tier": "free",
+    "cursor": "c1.eyJ0IjoxNzk2MzU1MzM5MTY1LCJ2IjoiZnJlZSJ9.XyYjigGQ",
+    "next_page": null,
+    "applied": {
+      "main_only": true,
+      "markets": [
+        "1x2"
+      ],
+      "bookmakers": "all",
+      "hours": 168,
+      "buy": true,
+      "max_charge": 0
+    },
+    "notice_url": "https://oddsbunch.com/api/data/v1/notice",
+    "docs": "https://oddsbunch.com/api/data/v1/docs.md",
+    "docs_html": "https://oddsbunch.com/en/api/docs",
+    "request_id": "r_l2yycldwjb",
+    "api_version": "1.0.0"
+  },
+  "responseDiagnostics": {
+    "returnedDataCount": 10,
+    "returnedDataRemovedCount": 0,
+    "pages": [
+      {
+        "page": 1,
+        "dataCount": 5,
+        "dataRemovedCount": 0,
+        "dataSampleKeys": [
+          "markets",
+          "match",
+          "pass",
+          "source"
+        ],
+        "removedSampleKeys": []
+      },
+      {
+        "page": 2,
+        "dataCount": 5,
+        "dataRemovedCount": 0,
+        "dataSampleKeys": [
+          "markets",
+          "match",
+          "pass",
+          "source"
+        ],
+        "removedSampleKeys": []
+      }
+    ]
+  },
+  "normalizedFixtureCount": 10,
+  "skippedFixtureCount": 0,
+  "consensusFixtureCount": 7,
+  "consensus": [
+    {
+      "fixtureId": "9380419",
+      "provider": "Oddsbunch",
+      "competition": "England: Premier League",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "homeTeam": "Bournemouth",
+      "awayTeam": "Hull",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 2,
+      "bookmakerEvidence": [
+        {
+          "identity": "name:pinnacle",
+          "bookmakerId": null,
+          "bookmaker": "pinnacle",
+          "ageSec": 1349.0,
+          "overroundPercent": 3.562,
+          "odds": {
+            "Home": 1.39,
+            "Draw": 5.16,
+            "Away": 8.17
+          }
+        },
+        {
+          "identity": "name:betano",
+          "bookmakerId": null,
+          "bookmaker": "betano",
+          "ageSec": 2969.0,
+          "overroundPercent": 5.205,
+          "odds": {
+            "Home": 1.4,
+            "Draw": 4.85,
+            "Away": 7.6
+          }
+        }
+      ],
+      "staleBookmakerCount": 6,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 467.0,
+      "freshnessStatus": "partial",
+      "dataQuality": "limited",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers",
+        "stale_bookmakers_present"
+      ],
+      "averageBookmakerOverroundPercent": 4.384,
+      "averageOdds": {
+        "Home": 1.395,
+        "Draw": 5.005,
+        "Away": 7.885
+      },
+      "fairOdds": {
+        "Home": 1.456,
+        "Draw": 5.2203,
+        "Away": 8.2217
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 68.681,
+        "Draw": 19.156,
+        "Away": 12.163
+      }
+    },
+    {
+      "fixtureId": "9380420",
+      "provider": "Oddsbunch",
+      "competition": "England: Premier League",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Crystal Palace",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "name:betano",
+          "bookmakerId": null,
+          "bookmaker": "betano",
+          "ageSec": 689.0,
+          "overroundPercent": 4.719,
+          "odds": {
+            "Home": 1.7,
+            "Draw": 4.1,
+            "Away": 4.65
+          }
+        }
+      ],
+      "staleBookmakerCount": 7,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 467.0,
+      "freshnessStatus": "partial",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers",
+        "stale_bookmakers_present"
+      ],
+      "averageBookmakerOverroundPercent": 4.719,
+      "averageOdds": {
+        "Home": 1.7,
+        "Draw": 4.1,
+        "Away": 4.65
+      },
+      "fairOdds": {
+        "Home": 1.7802,
+        "Draw": 4.2935,
+        "Away": 4.8694
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 56.173,
+        "Draw": 23.291,
+        "Away": 20.536
+      }
+    },
+    {
+      "fixtureId": "9502766",
+      "provider": "Oddsbunch",
+      "competition": "England: Premier League",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "homeTeam": "Manchester Utd",
+      "awayTeam": "Coventry",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 2,
+      "bookmakerEvidence": [
+        {
+          "identity": "name:pinnacle",
+          "bookmakerId": null,
+          "bookmaker": "pinnacle",
+          "ageSec": 3149.0,
+          "overroundPercent": 3.423,
+          "odds": {
+            "Home": 1.54,
+            "Draw": 4.74,
+            "Away": 5.75
+          }
+        },
+        {
+          "identity": "name:betano",
+          "bookmakerId": null,
+          "bookmaker": "betano",
+          "ageSec": 689.0,
+          "overroundPercent": 4.956,
+          "odds": {
+            "Home": 1.53,
+            "Draw": 4.6,
+            "Away": 5.6
+          }
+        }
+      ],
+      "staleBookmakerCount": 6,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 467.0,
+      "freshnessStatus": "partial",
+      "dataQuality": "limited",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers",
+        "stale_bookmakers_present"
+      ],
+      "averageBookmakerOverroundPercent": 4.19,
+      "averageOdds": {
+        "Home": 1.535,
+        "Draw": 4.67,
+        "Away": 5.675
+      },
+      "fairOdds": {
+        "Home": 1.5992,
+        "Draw": 4.8648,
+        "Away": 5.912
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 62.53,
+        "Draw": 20.556,
+        "Away": 16.915
+      }
+    },
+    {
+      "fixtureId": "9502765",
+      "provider": "Oddsbunch",
+      "competition": "England: Premier League",
+      "kickoff": "2026-12-05T17:30:00Z",
+      "homeTeam": "Nottingham",
+      "awayTeam": "Brighton",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "name:betvictor",
+          "bookmakerId": null,
+          "bookmaker": "betvictor",
+          "ageSec": 1047.0,
+          "overroundPercent": 7.143,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.4,
+            "Away": 2.38
+          }
+        }
+      ],
+      "staleBookmakerCount": 7,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 467.0,
+      "freshnessStatus": "partial",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers",
+        "stale_bookmakers_present"
+      ],
+      "averageBookmakerOverroundPercent": 7.143,
+      "averageOdds": {
+        "Home": 2.8,
+        "Draw": 3.4,
+        "Away": 2.38
+      },
+      "fairOdds": {
+        "Home": 3.0,
+        "Draw": 3.6429,
+        "Away": 2.55
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 33.333,
+        "Draw": 27.451,
+        "Away": 39.216
+      }
+    },
+    {
+      "fixtureId": "9502769",
+      "provider": "Oddsbunch",
+      "competition": "England: Premier League",
+      "kickoff": "2026-12-05T20:00:00Z",
+      "homeTeam": "Brentford",
+      "awayTeam": "Manchester City",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "name:betvictor",
+          "bookmakerId": null,
+          "bookmaker": "betvictor",
+          "ageSec": 1949.0,
+          "overroundPercent": 7.226,
+          "odds": {
+            "Home": 3.3,
+            "Draw": 3.9,
+            "Away": 1.95
+          }
+        }
+      ],
+      "staleBookmakerCount": 7,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 467.0,
+      "freshnessStatus": "partial",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers",
+        "stale_bookmakers_present"
+      ],
+      "averageBookmakerOverroundPercent": 7.226,
+      "averageOdds": {
+        "Home": 3.3,
+        "Draw": 3.9,
+        "Away": 1.95
+      },
+      "fairOdds": {
+        "Home": 3.5385,
+        "Draw": 4.1818,
+        "Away": 2.0909
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 28.261,
+        "Draw": 23.913,
+        "Away": 47.826
+      }
+    },
+    {
+      "fixtureId": "9501987",
+      "provider": "Oddsbunch",
+      "competition": "England: Premier League",
+      "kickoff": "2026-12-06T14:00:00Z",
+      "homeTeam": "Newcastle",
+      "awayTeam": "Sunderland",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "name:betvictor",
+          "bookmakerId": null,
+          "bookmaker": "betvictor",
+          "ageSec": 1047.0,
+          "overroundPercent": 7.265,
+          "odds": {
+            "Home": 1.75,
+            "Draw": 3.7,
+            "Away": 4.33
+          }
+        }
+      ],
+      "staleBookmakerCount": 7,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 467.0,
+      "freshnessStatus": "partial",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers",
+        "stale_bookmakers_present"
+      ],
+      "averageBookmakerOverroundPercent": 7.265,
+      "averageOdds": {
+        "Home": 1.75,
+        "Draw": 3.7,
+        "Away": 4.33
+      },
+      "fairOdds": {
+        "Home": 1.8771,
+        "Draw": 3.9688,
+        "Away": 4.6446
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 53.273,
+        "Draw": 25.197,
+        "Away": 21.531
+      }
+    },
+    {
+      "fixtureId": "9502767",
+      "provider": "Oddsbunch",
+      "competition": "England: Premier League",
+      "kickoff": "2026-12-06T14:00:00Z",
+      "homeTeam": "Everton",
+      "awayTeam": "Fulham",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "name:betvictor",
+          "bookmakerId": null,
+          "bookmaker": "betvictor",
+          "ageSec": 1047.0,
+          "overroundPercent": 7.115,
+          "odds": {
+            "Home": 2.3,
+            "Draw": 3.3,
+            "Away": 3.0
+          }
+        }
+      ],
+      "staleBookmakerCount": 7,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 467.0,
+      "freshnessStatus": "partial",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers",
+        "stale_bookmakers_present"
+      ],
+      "averageBookmakerOverroundPercent": 7.115,
+      "averageOdds": {
+        "Home": 2.3,
+        "Draw": 3.3,
+        "Away": 3.0
+      },
+      "fairOdds": {
+        "Home": 2.4636,
+        "Draw": 3.5348,
+        "Away": 3.2134
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 40.59,
+        "Draw": 28.29,
+        "Away": 31.119
+      }
+    }
+  ],
+  "safety": {
+    "quoteIsFreePreview": true,
+    "charged": 0,
+    "paidRequestAllowed": false,
+    "recommendationsGenerated": false,
+    "betsPlaced": false
+  }
+}
