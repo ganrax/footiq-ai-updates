@@ -3,15 +3,33 @@
   "generatedAt": "2026-12-04T05:18:24+00:00",
   "from": "2026-12-04",
   "to": "2026-12-05",
-  "fixtureCount": 301,
+  "fixtureCount": 314,
   "catalogue": {
     "complete": false,
     "profiledLeagueCount": 2791,
     "candidateLeagueCount": 4563,
     "verifiedLeagueCount": 154,
-    "updatedAt": "2026-12-04T03:49:10.058527+00:00"
+    "updatedAt": "2026-12-04T03:49:10.058527+00:00",
+    "globalDomesticComplete": false,
+    "globalDomesticVerifiedLeagueCount": 4,
+    "globalDomesticUpdatedAt": "2026-12-04"
   },
   "fixtures": [
+    {
+      "id": 1315356,
+      "homeTeamId": 198126,
+      "awayTeamId": 198119,
+      "competition": "J1 League",
+      "country": "Japan",
+      "date": "2026-12-04T09:30:00.000Z",
+      "homeTeam": "FC Tokyo",
+      "awayTeam": "Kawasaki Frontale",
+      "status": "NS",
+      "leagueId": 124357,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
     {
       "id": 1314905,
       "homeTeamId": 177751,
@@ -223,6 +241,36 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1085956,
+      "homeTeamId": 199768,
+      "awayTeamId": 231369,
+      "competition": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "date": "2026-12-04T12:40:00.000Z",
+      "homeTeam": "Neom SC",
+      "awayTeam": "Al-Kholood",
+      "status": "NS",
+      "leagueId": 195250,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1085957,
+      "homeTeamId": 224377,
+      "awayTeamId": 81685,
+      "competition": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "date": "2026-12-04T12:55:00.000Z",
+      "homeTeam": "Al-Khaleej",
+      "awayTeam": "Al-Ittihad",
+      "status": "NS",
+      "leagueId": 195250,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 1314889,
       "homeTeamId": 106771,
       "awayTeamId": 106757,
@@ -403,6 +451,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1085958,
+      "homeTeamId": 231366,
+      "awayTeamId": 199767,
+      "competition": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "date": "2026-12-04T15:15:00.000Z",
+      "homeTeam": "Al-Ahli",
+      "awayTeam": "Al Faisaly",
+      "status": "NS",
+      "leagueId": 195250,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 663966,
       "homeTeamId": 17028,
       "awayTeamId": 137771,
@@ -551,6 +614,21 @@
       "leagueTier": 2,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1085959,
+      "homeTeamId": 112244,
+      "awayTeamId": 199769,
+      "competition": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "date": "2026-12-04T17:30:00.000Z",
+      "homeTeam": "Al-Nassr",
+      "awayTeam": "Al-Qadsiah",
+      "status": "NS",
+      "leagueId": 195250,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 1315153,
@@ -1198,6 +1276,81 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1118512,
+      "homeTeamId": 228286,
+      "awayTeamId": 124309,
+      "competition": "J1 League",
+      "country": "Japan",
+      "date": "2026-12-05T04:00:00.000Z",
+      "homeTeam": "JEF United Chiba",
+      "awayTeam": "Kashima Antlers",
+      "status": "NS",
+      "leagueId": 124357,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1318641,
+      "homeTeamId": 162969,
+      "awayTeamId": 136734,
+      "competition": "J1 League",
+      "country": "Japan",
+      "date": "2026-12-05T05:00:00.000Z",
+      "homeTeam": "Tokyo Verdy",
+      "awayTeam": "Kyoto Sanga FC",
+      "status": "NS",
+      "leagueId": 124357,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1318642,
+      "homeTeamId": 91716,
+      "awayTeamId": 51629,
+      "competition": "J1 League",
+      "country": "Japan",
+      "date": "2026-12-05T05:00:00.000Z",
+      "homeTeam": "Urawa Red Diamonds",
+      "awayTeam": "Nagoya Grampus",
+      "status": "NS",
+      "leagueId": 124357,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 250732,
+      "homeTeamId": 198121,
+      "awayTeamId": 198124,
+      "competition": "J1 League",
+      "country": "Japan",
+      "date": "2026-12-05T06:00:00.000Z",
+      "homeTeam": "Cerezo Osaka",
+      "awayTeam": "Mito Hollyhock",
+      "status": "NS",
+      "leagueId": 124357,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1318643,
+      "homeTeamId": 136733,
+      "awayTeamId": 198123,
+      "competition": "J1 League",
+      "country": "Japan",
+      "date": "2026-12-05T06:00:00.000Z",
+      "homeTeam": "V-Varen Nagasaki",
+      "awayTeam": "Shimizu S-Pulse",
+      "status": "NS",
+      "leagueId": 124357,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 1317668,
       "homeTeamId": 91810,
       "awayTeamId": 91812,
@@ -1811,6 +1964,21 @@
       "leagueTier": 2,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1085960,
+      "homeTeamId": 195275,
+      "awayTeamId": 230145,
+      "competition": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "date": "2026-12-05T12:15:00.000Z",
+      "homeTeam": "Al-Fayha",
+      "awayTeam": "Al-Fateh",
+      "status": "NS",
+      "leagueId": 195250,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 234950,
@@ -2996,6 +3164,21 @@
       "leagueTier": 2,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1085961,
+      "homeTeamId": 225106,
+      "awayTeamId": 219557,
+      "competition": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "date": "2026-12-05T14:40:00.000Z",
+      "homeTeam": "Al-Riyadh",
+      "awayTeam": "Al-Hazem",
+      "status": "NS",
+      "leagueId": 195250,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 235387,
@@ -4526,6 +4709,21 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1794233,
+      "homeTeamId": 134829,
+      "awayTeamId": 232952,
+      "competition": "Primera A",
+      "country": "Colombia",
+      "date": "2026-12-05T21:45:00.000Z",
+      "homeTeam": "Deportivo Cali",
+      "awayTeam": "América de Cali",
+      "status": "NS",
+      "leagueId": 57443,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     }
   ]
 }
