@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-04T05:18:24+00:00",
   "from": "2026-12-04",
   "to": "2026-12-05",
-  "fixtureCount": 335,
+  "fixtureCount": 342,
   "catalogue": {
     "complete": false,
     "profiledLeagueCount": 2791,
@@ -11,7 +11,7 @@
     "verifiedLeagueCount": 154,
     "updatedAt": "2026-12-04T03:49:10.058527+00:00",
     "globalDomesticComplete": false,
-    "globalDomesticVerifiedLeagueCount": 9,
+    "globalDomesticVerifiedLeagueCount": 11,
     "globalDomesticUpdatedAt": "2026-12-04"
   },
   "fixtures": [
@@ -136,6 +136,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1315095,
+      "homeTeamId": 1018195,
+      "awayTeamId": 1044802,
+      "competition": "Indian Women's League",
+      "country": "India",
+      "date": "2026-12-04T09:30:00.000Z",
+      "homeTeam": "Gokulam Kerala FC",
+      "awayTeam": "Nita FA",
+      "status": "NS",
+      "leagueId": 999700,
+      "leagueTier": 1,
+      "gender": "female",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 1315303,
       "homeTeamId": 212690,
       "awayTeamId": 130955,
@@ -179,6 +194,21 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1315094,
+      "homeTeamId": 706404,
+      "awayTeamId": 800480,
+      "competition": "Indian Super League",
+      "country": "India",
+      "date": "2026-12-04T11:30:00.000Z",
+      "homeTeam": "Odisha FC",
+      "awayTeam": "Bengaluru FC",
+      "status": "NS",
+      "leagueId": 285989,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 1318449,
@@ -389,6 +419,36 @@
       "leagueTier": 2,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1315096,
+      "homeTeamId": 1062466,
+      "awayTeamId": 1037475,
+      "competition": "Indian Women's League",
+      "country": "India",
+      "date": "2026-12-04T13:30:00.000Z",
+      "homeTeam": "Juba Sangha FC",
+      "awayTeam": "Kickstart Karnataka FC",
+      "status": "NS",
+      "leagueId": 999700,
+      "leagueTier": 1,
+      "gender": "female",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1190851,
+      "homeTeamId": 176562,
+      "awayTeamId": 627380,
+      "competition": "Indian Super League",
+      "country": "India",
+      "date": "2026-12-04T14:00:00.000Z",
+      "homeTeam": "East Bengal FC",
+      "awayTeam": "Punjab FC",
+      "status": "NS",
+      "leagueId": 285989,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 234107,
@@ -1936,6 +1996,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1319429,
+      "homeTeamId": 634900,
+      "awayTeamId": 288709,
+      "competition": "Indian Super League",
+      "country": "India",
+      "date": "2026-12-05T11:30:00.000Z",
+      "homeTeam": "FC Goa",
+      "awayTeam": "Mumbai City FC",
+      "status": "NS",
+      "leagueId": 285989,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 1318445,
       "homeTeamId": 233840,
       "awayTeamId": 91713,
@@ -2746,6 +2821,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1319431,
+      "homeTeamId": 1044803,
+      "awayTeamId": 883914,
+      "competition": "Indian Women's League",
+      "country": "India",
+      "date": "2026-12-05T13:30:00.000Z",
+      "homeTeam": "Garhwal United FC",
+      "awayTeam": "Hops FC",
+      "status": "NS",
+      "leagueId": 999700,
+      "leagueTier": 1,
+      "gender": "female",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 665764,
       "homeTeamId": 56751,
       "awayTeamId": 172704,
@@ -2879,6 +2969,21 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1319430,
+      "homeTeamId": 684835,
+      "awayTeamId": 181847,
+      "competition": "Indian Super League",
+      "country": "India",
+      "date": "2026-12-05T14:00:00.000Z",
+      "homeTeam": "Inter Kashi FC",
+      "awayTeam": "Mohun Bagan Super Giant",
+      "status": "NS",
+      "leagueId": 285989,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 1319506,
