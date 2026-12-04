@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T19:43:41.819303+00:00",
+  "status": "blocked",
+  "blockerCount": 4,
+  "blockers": [
+    "androidFixtureFeed",
+    "dataSportsSource",
+    "oddsSource",
+    "modelApproval"
+  ],
+  "checks": {
+    "androidFixtureFeed": {
+      "status": "blocked",
+      "reason": "stale_or_future_timestamp",
+      "ageSeconds": 51917.8,
+      "maxAgeSeconds": 900,
+      "path": "fixtures.json"
+    },
+    "dataSportsSource": {
+      "status": "blocked",
+      "reason": "stale_or_future_timestamp",
+      "ageSeconds": 51917.8,
+      "maxAgeSeconds": 900,
+      "path": "datasports-fixtures-source.json"
+    },
+    "oddsSource": {
+      "status": "blocked",
+      "reason": "stale_or_future_timestamp",
+      "ageSeconds": 15113.8,
+      "maxAgeSeconds": 900,
+      "path": "oddsbunch-free-diagnostic.json"
+    },
+    "modelApproval": {
+      "status": "blocked",
+      "reason": "model_evidence_missing",
+      "missing": "model-approval.json"
+    }
+  },
+  "providerRequestsMade": 0,
+  "publishesFeeds": false
+}
