@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-04T05:18:24+00:00",
   "from": "2026-12-04",
   "to": "2026-12-05",
-  "fixtureCount": 292,
+  "fixtureCount": 301,
   "catalogue": {
     "complete": false,
     "profiledLeagueCount": 2791,
@@ -418,6 +418,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1314988,
+      "homeTeamId": 130915,
+      "awayTeamId": 170344,
+      "competition": "CAF Confederations Cup",
+      "country": "Africa",
+      "date": "2026-12-04T16:00:00.000Z",
+      "homeTeam": "Durban City FC",
+      "awayTeam": "Azam FC",
+      "status": "NS",
+      "leagueId": 616413,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
+    },
+    {
       "id": 667818,
       "homeTeamId": 176701,
       "awayTeamId": 136864,
@@ -656,6 +671,21 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1314982,
+      "homeTeamId": 288556,
+      "awayTeamId": 199765,
+      "competition": "CAF Champions League",
+      "country": "Africa",
+      "date": "2026-12-04T19:00:00.000Z",
+      "homeTeam": "MC Alger",
+      "awayTeam": "Zamalek SC",
+      "status": "NS",
+      "leagueId": 195889,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
     },
     {
       "id": 1315089,
@@ -2068,6 +2098,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1319504,
+      "homeTeamId": 130914,
+      "awayTeamId": 703106,
+      "competition": "CAF Champions League",
+      "country": "Africa",
+      "date": "2026-12-05T13:00:00.000Z",
+      "homeTeam": "Orlando Pirates",
+      "awayTeam": "RS Berkane",
+      "status": "NS",
+      "leagueId": 195889,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
+    },
+    {
       "id": 1221742,
       "homeTeamId": 132707,
       "awayTeamId": 73342,
@@ -2126,6 +2171,36 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1314989,
+      "homeTeamId": 693650,
+      "awayTeamId": 725889,
+      "competition": "CAF Confederations Cup",
+      "country": "Africa",
+      "date": "2026-12-05T13:00:00.000Z",
+      "homeTeam": "Red Arrows",
+      "awayTeam": "Maniema Union",
+      "status": "NS",
+      "leagueId": 616413,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
+    },
+    {
+      "id": 1818088,
+      "homeTeamId": 253061,
+      "awayTeamId": 711001,
+      "competition": "CAF Confederations Cup",
+      "country": "Africa",
+      "date": "2026-12-05T13:00:00.000Z",
+      "homeTeam": "Singida Black Stars SC",
+      "awayTeam": "CR Belouizdad",
+      "status": "NS",
+      "leagueId": 616413,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
     },
     {
       "id": 1319182,
@@ -3538,6 +3613,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1319503,
+      "homeTeamId": 256134,
+      "awayTeamId": 194771,
+      "competition": "CAF Champions League",
+      "country": "Africa",
+      "date": "2026-12-05T16:00:00.000Z",
+      "homeTeam": "Club Africain",
+      "awayTeam": "Young Africans SC",
+      "status": "NS",
+      "leagueId": 195889,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
+    },
+    {
       "id": 732620,
       "homeTeamId": 130320,
       "awayTeamId": 246924,
@@ -3611,6 +3701,21 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1314986,
+      "homeTeamId": 238908,
+      "awayTeamId": 253047,
+      "competition": "CAF Confederations Cup",
+      "country": "Africa",
+      "date": "2026-12-05T16:00:00.000Z",
+      "homeTeam": "Primeiro de Agosto",
+      "awayTeam": "Raja Club Athletic",
+      "status": "NS",
+      "leagueId": 616413,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
     },
     {
       "id": 1318505,
@@ -3836,6 +3941,21 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1314987,
+      "homeTeamId": 288317,
+      "awayTeamId": 271665,
+      "competition": "CAF Confederations Cup",
+      "country": "Africa",
+      "date": "2026-12-05T17:00:00.000Z",
+      "homeTeam": "Al Ahli Tripoli",
+      "awayTeam": "AS FAR Rabat",
+      "status": "NS",
+      "leagueId": 616413,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
     },
     {
       "id": 1318730,
@@ -4166,6 +4286,21 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1314984,
+      "homeTeamId": 620585,
+      "awayTeamId": 288299,
+      "competition": "CAF Champions League",
+      "country": "Africa",
+      "date": "2026-12-05T19:00:00.000Z",
+      "homeTeam": "Maghreb Fes",
+      "awayTeam": "Al-Hilal Omdurman",
+      "status": "NS",
+      "leagueId": 195889,
+      "leagueTier": null,
+      "gender": null,
+      "competitionVerification": "approved_international"
     },
     {
       "id": 665763,
