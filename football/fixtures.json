@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-04T05:18:24+00:00",
   "from": "2026-12-04",
   "to": "2026-12-05",
-  "fixtureCount": 342,
+  "fixtureCount": 349,
   "catalogue": {
     "complete": false,
     "profiledLeagueCount": 2791,
@@ -11,7 +11,7 @@
     "verifiedLeagueCount": 154,
     "updatedAt": "2026-12-04T03:49:10.058527+00:00",
     "globalDomesticComplete": false,
-    "globalDomesticVerifiedLeagueCount": 11,
+    "globalDomesticVerifiedLeagueCount": 13,
     "globalDomesticUpdatedAt": "2026-12-04"
   },
   "fixtures": [
@@ -196,6 +196,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1315387,
+      "homeTeamId": 263892,
+      "awayTeamId": 712046,
+      "competition": "V-League 1",
+      "country": "Vietnam",
+      "date": "2026-12-04T11:00:00.000Z",
+      "homeTeam": "Công An Hồ Chí Minh City",
+      "awayTeam": "Thép Xanh Nam Định",
+      "status": "NS",
+      "leagueId": 233887,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 1315094,
       "homeTeamId": 706404,
       "awayTeamId": 800480,
@@ -206,6 +221,21 @@
       "awayTeam": "Bengaluru FC",
       "status": "NS",
       "leagueId": 285989,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1298758,
+      "homeTeamId": 641567,
+      "awayTeamId": 632685,
+      "competition": "Thai League 1",
+      "country": "Thailand",
+      "date": "2026-12-04T12:00:00.000Z",
+      "homeTeam": "Rayong FC",
+      "awayTeam": "Sukhothai",
+      "status": "NS",
+      "leagueId": 621564,
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_global_domestic_tier_1_or_2"
@@ -1741,6 +1771,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1319301,
+      "homeTeamId": 692893,
+      "awayTeamId": 712045,
+      "competition": "V-League 1",
+      "country": "Vietnam",
+      "date": "2026-12-05T10:00:00.000Z",
+      "homeTeam": "Hoàng Anh Gia Lai",
+      "awayTeam": "Trường Tươi Đồng Nai",
+      "status": "NS",
+      "leagueId": 233887,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 661757,
       "homeTeamId": 250300,
       "awayTeamId": 73341,
@@ -1844,6 +1889,21 @@
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1319249,
+      "homeTeamId": 633923,
+      "awayTeamId": 203125,
+      "competition": "Thai League 1",
+      "country": "Thailand",
+      "date": "2026-12-05T11:00:00.000Z",
+      "homeTeam": "Chonburi FC",
+      "awayTeam": "Rasisalai United",
+      "status": "NS",
+      "leagueId": 621564,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 1318543,
@@ -1996,6 +2056,21 @@
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
     },
     {
+      "id": 1319302,
+      "homeTeamId": 693628,
+      "awayTeamId": 712044,
+      "competition": "V-League 1",
+      "country": "Vietnam",
+      "date": "2026-12-05T11:00:00.000Z",
+      "homeTeam": "Bắc Ninh FC",
+      "awayTeam": "Hồng Lĩnh Hà Tĩnh",
+      "status": "NS",
+      "leagueId": 233887,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
       "id": 1319429,
       "homeTeamId": 634900,
       "awayTeamId": 288709,
@@ -2006,6 +2081,21 @@
       "awayTeam": "Mumbai City FC",
       "status": "NS",
       "leagueId": 285989,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1319250,
+      "homeTeamId": 245870,
+      "awayTeamId": 633928,
+      "competition": "Thai League 1",
+      "country": "Thailand",
+      "date": "2026-12-05T11:30:00.000Z",
+      "homeTeam": "Sisaket United FC",
+      "awayTeam": "Lamphun Warrior",
+      "status": "NS",
+      "leagueId": 621564,
       "leagueTier": 1,
       "gender": "male",
       "competitionVerification": "verified_global_domestic_tier_1_or_2"
@@ -2069,6 +2159,21 @@
       "leagueTier": 2,
       "gender": "male",
       "competitionVerification": "verified_uefa_domestic_tier_1_or_2"
+    },
+    {
+      "id": 1101440,
+      "homeTeamId": 250875,
+      "awayTeamId": 642167,
+      "competition": "Thai League 1",
+      "country": "Thailand",
+      "date": "2026-12-05T12:00:00.000Z",
+      "homeTeam": "True Bangkok United",
+      "awayTeam": "Pattani FC",
+      "status": "NS",
+      "leagueId": 621564,
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionVerification": "verified_global_domestic_tier_1_or_2"
     },
     {
       "id": 1319185,
