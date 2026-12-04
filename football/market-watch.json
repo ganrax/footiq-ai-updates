@@ -1,0 +1,18 @@
+{
+  "feedType": "footiq-ai-market-watch-feed",
+  "schemaVersion": 1,
+  "provider": "FootIQ-AI",
+  "oddsProvider": "DinoMarkets",
+  "generatedAt": "2026-12-04T23:53:28+00:00",
+  "status": "empty",
+  "candidateCount": 0,
+  "candidates": [],
+  "predictionBasis": "bookmaker_market_consensus_only",
+  "isModelPrediction": false,
+  "isBettingRecommendation": false,
+  "notes": [
+    "This is a bookmaker-market favourite watchlist, not an AI prediction.",
+    "It is not SAFE, TOP1 or DUPLAZÓ and must not be treated as a betting recommendation.",
+    "Only scheduled senior-scope football events with at least four fresh eligible bookmakers are included."
+  ]
+}
