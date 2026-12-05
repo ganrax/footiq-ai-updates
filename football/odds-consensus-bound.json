@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "calculation": "equal-weight bookmaker mean after per-bookmaker vig removal",
   "label": "market_estimate_not_prediction",
-  "generatedAt": "2026-12-05T00:53:47+01:00",
-  "fixtureCount": 62,
-  "skippedFixtureCount": 37,
+  "generatedAt": "2026-12-05T01:03:01+01:00",
+  "fixtureCount": 57,
+  "skippedFixtureCount": 42,
   "staleFixtureCount": 0,
   "freshnessPolicy": {
     "maxBookmakerAgeSec": 3600,
@@ -28,7 +28,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 872.0,
+          "ageSec": 1428.411,
           "overroundPercent": 3.236,
           "odds": {
             "Home": 1.971,
@@ -37,16 +37,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 50,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 3.236,
       "averageOdds": {
@@ -64,6 +63,7 @@
         "Draw": 26.759,
         "Away": 24.096
       },
+      "excludedStaleBookmakerCount": 50,
       "providerIds": {
         "dino": "e9e683571452fa74340afec729635694"
       },
@@ -92,25 +92,13 @@
       "awayTeam": "Liverpool",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 16,
+      "bookmakerCount": 6,
       "bookmakerEvidence": [
-        {
-          "identity": "id:20bet",
-          "bookmakerId": "20bet",
-          "bookmaker": "20Bet",
-          "ageSec": 3259.0,
-          "overroundPercent": 5.304,
-          "odds": {
-            "Home": 3.4,
-            "Draw": 3.9,
-            "Away": 1.99
-          }
-        },
         {
           "identity": "id:bet3000_de",
           "bookmakerId": "bet3000_de",
           "bookmaker": "Bet3000",
-          "ageSec": 2597.0,
+          "ageSec": 3153.411,
           "overroundPercent": 3.005,
           "odds": {
             "Home": 3.4,
@@ -122,7 +110,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 3.563,
           "odds": {
             "Home": 3.3,
@@ -134,7 +122,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2482.0,
+          "ageSec": 3038.411,
           "overroundPercent": 0.339,
           "odds": {
             "Home": 3.55,
@@ -146,7 +134,7 @@
           "identity": "id:danskespil_dk",
           "bookmakerId": "danskespil_dk",
           "bookmaker": "Danske Spil",
-          "ageSec": 2848.0,
+          "ageSec": 3404.411,
           "overroundPercent": 5.513,
           "odds": {
             "Home": 3.3,
@@ -155,118 +143,10 @@
           }
         },
         {
-          "identity": "id:fortuna_cz",
-          "bookmakerId": "fortuna_cz",
-          "bookmaker": "Fortuna Czechia",
-          "ageSec": 3299.0,
-          "overroundPercent": 3.888,
-          "odds": {
-            "Home": 3.45,
-            "Draw": 3.9,
-            "Away": 2.03
-          }
-        },
-        {
-          "identity": "id:fortuna_pl",
-          "bookmakerId": "fortuna_pl",
-          "bookmaker": "Fortuna Poland",
-          "ageSec": 3207.0,
-          "overroundPercent": 5.75,
-          "odds": {
-            "Home": 3.3,
-            "Draw": 3.75,
-            "Away": 2.05
-          }
-        },
-        {
-          "identity": "id:fortuna_sk",
-          "bookmakerId": "fortuna_sk",
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 3224.0,
-          "overroundPercent": 3.13,
-          "odds": {
-            "Home": 3.4,
-            "Draw": 3.9,
-            "Away": 2.08
-          }
-        },
-        {
-          "identity": "id:ivibet",
-          "bookmakerId": "ivibet",
-          "bookmaker": "Ivibet",
-          "ageSec": 3291.0,
-          "overroundPercent": 5.304,
-          "odds": {
-            "Home": 3.4,
-            "Draw": 3.9,
-            "Away": 1.99
-          }
-        },
-        {
-          "identity": "id:superbet_gr",
-          "bookmakerId": "superbet_gr",
-          "bookmaker": "Superbet GR",
-          "ageSec": 3295.0,
-          "overroundPercent": 5.279,
-          "odds": {
-            "Home": 3.3,
-            "Draw": 3.75,
-            "Away": 2.07
-          }
-        },
-        {
-          "identity": "id:superbet_pl",
-          "bookmakerId": "superbet_pl",
-          "bookmaker": "Superbet PL",
-          "ageSec": 3287.0,
-          "overroundPercent": 5.639,
-          "odds": {
-            "Home": 3.3,
-            "Draw": 3.7,
-            "Away": 2.07
-          }
-        },
-        {
-          "identity": "id:superbet_ro",
-          "bookmakerId": "superbet_ro",
-          "bookmaker": "Superbet RO",
-          "ageSec": 3295.0,
-          "overroundPercent": 5.279,
-          "odds": {
-            "Home": 3.3,
-            "Draw": 3.75,
-            "Away": 2.07
-          }
-        },
-        {
-          "identity": "id:superbet_rs",
-          "bookmakerId": "superbet_rs",
-          "bookmaker": "Superbet RS",
-          "ageSec": 3291.0,
-          "overroundPercent": 5.279,
-          "odds": {
-            "Home": 3.3,
-            "Draw": 3.75,
-            "Away": 2.07
-          }
-        },
-        {
-          "identity": "id:tonybet",
-          "bookmakerId": "tonybet",
-          "bookmaker": "TonyBet",
-          "ageSec": 3295.0,
-          "overroundPercent": 5.304,
-          "odds": {
-            "Home": 3.4,
-            "Draw": 3.9,
-            "Away": 1.99
-          }
-        },
-        {
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 2880.0,
+          "ageSec": 3436.411,
           "overroundPercent": 6.022,
           "odds": {
             "Home": 3.35,
@@ -278,7 +158,7 @@
           "identity": "id:wettarena_de",
           "bookmakerId": "wettarena_de",
           "bookmaker": "WettArena",
-          "ageSec": 2597.0,
+          "ageSec": 3153.411,
           "overroundPercent": 3.005,
           "odds": {
             "Home": 3.4,
@@ -287,32 +167,31 @@
           }
         }
       ],
-      "staleBookmakerCount": 52,
-      "highOverroundBookmakerCount": 4,
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 4.475,
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 3.575,
       "averageOdds": {
-        "Home": 3.3656,
-        "Draw": 3.8312,
-        "Away": 2.0569
+        "Home": 3.3833,
+        "Draw": 3.85,
+        "Away": 2.0833
       },
       "fairOdds": {
-        "Home": 3.5148,
-        "Draw": 4.0009,
-        "Away": 2.148
+        "Home": 3.5023,
+        "Draw": 3.9859,
+        "Away": 2.1571
       },
       "marketProbabilitiesPercent": {
-        "Home": 28.451,
-        "Draw": 24.995,
-        "Away": 46.554
+        "Home": 28.553,
+        "Draw": 25.089,
+        "Away": 46.359
       },
+      "excludedStaleBookmakerCount": 66,
       "providerIds": {
         "dino": "555af282c7030e6840ed8ad30ff25d4b"
       },
@@ -347,7 +226,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 2416.0,
+          "ageSec": 2972.411,
           "overroundPercent": 5.116,
           "odds": {
             "Home": 2.34,
@@ -359,7 +238,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1265.0,
+          "ageSec": 1821.411,
           "overroundPercent": 0.446,
           "odds": {
             "Home": 2.48,
@@ -371,7 +250,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 2445.0,
+          "ageSec": 3001.411,
           "overroundPercent": 5.116,
           "odds": {
             "Home": 2.34,
@@ -383,7 +262,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 1461.0,
+          "ageSec": 2017.411,
           "overroundPercent": 0.446,
           "odds": {
             "Home": 2.48,
@@ -395,7 +274,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 978.0,
+          "ageSec": 1534.411,
           "overroundPercent": 6.22,
           "odds": {
             "Home": 2.3,
@@ -407,7 +286,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 2359.0,
+          "ageSec": 2915.411,
           "overroundPercent": 5.116,
           "odds": {
             "Home": 2.34,
@@ -416,16 +295,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 67,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 3.743,
       "averageOdds": {
         "Home": 2.38,
@@ -442,6 +319,7 @@
         "Draw": 25.434,
         "Away": 34.035
       },
+      "excludedStaleBookmakerCount": 67,
       "providerIds": {
         "dino": "946f0508f7f313995adb7f4456f96176"
       },
@@ -476,7 +354,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2513.0,
+          "ageSec": 3069.411,
           "overroundPercent": 0.456,
           "odds": {
             "Home": 7.8,
@@ -488,7 +366,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2355.0,
+          "ageSec": 2911.411,
           "overroundPercent": 0.456,
           "odds": {
             "Home": 7.8,
@@ -500,7 +378,7 @@
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 139.0,
+          "ageSec": 695.411,
           "overroundPercent": 5.588,
           "odds": {
             "Home": 7.2,
@@ -509,16 +387,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 70,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 2.166,
       "averageOdds": {
@@ -536,6 +413,7 @@
         "Draw": 19.729,
         "Away": 67.378
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "2924a70b8bb68718777f68b223c3fa30"
       },
@@ -570,7 +448,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 2936.0,
+          "ageSec": 3492.411,
           "overroundPercent": 4.59,
           "odds": {
             "Home": 1.53,
@@ -582,7 +460,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1288.0,
+          "ageSec": 1844.411,
           "overroundPercent": 4.166,
           "odds": {
             "Home": 1.54,
@@ -594,7 +472,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2281.0,
+          "ageSec": 2837.411,
           "overroundPercent": 1.038,
           "odds": {
             "Home": 1.61,
@@ -606,7 +484,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 2901.0,
+          "ageSec": 3457.411,
           "overroundPercent": 4.59,
           "odds": {
             "Home": 1.53,
@@ -618,7 +496,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2357.0,
+          "ageSec": 2913.411,
           "overroundPercent": 0.702,
           "odds": {
             "Home": 1.61,
@@ -630,7 +508,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 2922.0,
+          "ageSec": 3478.411,
           "overroundPercent": 3.411,
           "odds": {
             "Home": 1.575,
@@ -642,7 +520,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 2849.0,
+          "ageSec": 3405.411,
           "overroundPercent": 4.59,
           "odds": {
             "Home": 1.53,
@@ -654,7 +532,7 @@
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 139.0,
+          "ageSec": 695.411,
           "overroundPercent": 6.193,
           "odds": {
             "Home": 1.53,
@@ -663,16 +541,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 66,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 3.66,
       "averageOdds": {
         "Home": 1.5569,
@@ -689,6 +565,7 @@
         "Draw": 19.568,
         "Away": 18.443
       },
+      "excludedStaleBookmakerCount": 66,
       "providerIds": {
         "dino": "3e3553d03a4b2e89348b47db460dc945"
       },
@@ -723,7 +600,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 1831.0,
+          "ageSec": 2387.411,
           "overroundPercent": 5.102,
           "odds": {
             "Home": 1.99,
@@ -735,7 +612,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1288.0,
+          "ageSec": 1844.411,
           "overroundPercent": 4.564,
           "odds": {
             "Home": 2.03,
@@ -747,7 +624,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 404.0,
+          "ageSec": 960.411,
           "overroundPercent": 0.998,
           "odds": {
             "Home": 2.04,
@@ -759,7 +636,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 1861.0,
+          "ageSec": 2417.411,
           "overroundPercent": 5.102,
           "odds": {
             "Home": 1.99,
@@ -771,7 +648,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 145.0,
+          "ageSec": 701.411,
           "overroundPercent": 0.998,
           "odds": {
             "Home": 2.04,
@@ -783,7 +660,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 1854.0,
+          "ageSec": 2410.411,
           "overroundPercent": 5.102,
           "odds": {
             "Home": 1.99,
@@ -792,16 +669,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 68,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 3.644,
       "averageOdds": {
         "Home": 2.0133,
@@ -818,6 +693,7 @@
         "Draw": 23.736,
         "Away": 28.328
       },
+      "excludedStaleBookmakerCount": 68,
       "providerIds": {
         "dino": "7d1af7338a9fc5465d02873c379cbd95"
       },
@@ -846,25 +722,13 @@
       "awayTeam": "Borussia Monchengladbach",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 12,
+      "bookmakerCount": 8,
       "bookmakerEvidence": [
-        {
-          "identity": "id:20bet",
-          "bookmakerId": "20bet",
-          "bookmaker": "20Bet",
-          "ageSec": 3518.0,
-          "overroundPercent": 4.866,
-          "odds": {
-            "Home": 1.29,
-            "Draw": 6.6,
-            "Away": 8.2
-          }
-        },
         {
           "identity": "id:bet3000_de",
           "bookmakerId": "bet3000_de",
           "bookmaker": "Bet3000",
-          "ageSec": 2830.0,
+          "ageSec": 3386.411,
           "overroundPercent": 3.337,
           "odds": {
             "Home": 1.32,
@@ -876,7 +740,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1288.0,
+          "ageSec": 1844.411,
           "overroundPercent": 4.161,
           "odds": {
             "Home": 1.28,
@@ -888,31 +752,19 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1732.0,
+          "ageSec": 2288.411,
           "overroundPercent": 0.095,
           "odds": {
             "Home": 1.35,
             "Draw": 6.6,
             "Away": 9.2
-          }
-        },
-        {
-          "identity": "id:ivibet",
-          "bookmakerId": "ivibet",
-          "bookmaker": "Ivibet",
-          "ageSec": 3484.0,
-          "overroundPercent": 4.866,
-          "odds": {
-            "Home": 1.29,
-            "Draw": 6.6,
-            "Away": 8.2
           }
         },
         {
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 1701.0,
+          "ageSec": 2257.411,
           "overroundPercent": 0.095,
           "odds": {
             "Home": 1.35,
@@ -921,22 +773,10 @@
           }
         },
         {
-          "identity": "id:maxbet_rs",
-          "bookmakerId": "maxbet_rs",
-          "bookmaker": "MaxBet",
-          "ageSec": 3560.0,
-          "overroundPercent": 5.081,
-          "odds": {
-            "Home": 1.3,
-            "Draw": 6.1,
-            "Away": 8.5
-          }
-        },
-        {
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 1935.0,
+          "ageSec": 2491.411,
           "overroundPercent": 4.153,
           "odds": {
             "Home": 1.298,
@@ -948,7 +788,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 1265.0,
+          "ageSec": 1821.411,
           "overroundPercent": 5.705,
           "odds": {
             "Home": 1.28,
@@ -957,22 +797,10 @@
           }
         },
         {
-          "identity": "id:tonybet",
-          "bookmakerId": "tonybet",
-          "bookmaker": "TonyBet",
-          "ageSec": 3514.0,
-          "overroundPercent": 4.866,
-          "odds": {
-            "Home": 1.29,
-            "Draw": 6.6,
-            "Away": 8.2
-          }
-        },
-        {
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 139.0,
+          "ageSec": 695.411,
           "overroundPercent": 6.159,
           "odds": {
             "Home": 1.28,
@@ -984,7 +812,7 @@
           "identity": "id:wettarena_de",
           "bookmakerId": "wettarena_de",
           "bookmaker": "WettArena",
-          "ageSec": 2830.0,
+          "ageSec": 3386.411,
           "overroundPercent": 3.337,
           "odds": {
             "Home": 1.32,
@@ -993,32 +821,31 @@
           }
         }
       ],
-      "staleBookmakerCount": 62,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 3.894,
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 3.38,
       "averageOdds": {
-        "Home": 1.304,
-        "Draw": 6.5008,
-        "Away": 8.5008
+        "Home": 1.3097,
+        "Draw": 6.5137,
+        "Away": 8.6137
       },
       "fairOdds": {
-        "Home": 1.3543,
-        "Draw": 6.7484,
-        "Away": 8.8167
+        "Home": 1.3534,
+        "Draw": 6.7298,
+        "Away": 8.8868
       },
       "marketProbabilitiesPercent": {
-        "Home": 73.839,
-        "Draw": 14.818,
-        "Away": 11.342
+        "Home": 73.888,
+        "Draw": 14.859,
+        "Away": 11.253
       },
+      "excludedStaleBookmakerCount": 66,
       "providerIds": {
         "dino": "7fd5199fbb2336714ae9d34682ec89b1"
       },
@@ -1053,7 +880,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 461.0,
+          "ageSec": 1017.411,
           "overroundPercent": 4.977,
           "odds": {
             "Home": 2.4,
@@ -1065,7 +892,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1288.0,
+          "ageSec": 1844.411,
           "overroundPercent": 4.145,
           "odds": {
             "Home": 2.47,
@@ -1077,7 +904,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 491.0,
+          "ageSec": 1047.411,
           "overroundPercent": 4.977,
           "odds": {
             "Home": 2.4,
@@ -1089,7 +916,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 421.0,
+          "ageSec": 977.411,
           "overroundPercent": 4.977,
           "odds": {
             "Home": 2.4,
@@ -1098,16 +925,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 4.769,
       "averageOdds": {
         "Home": 2.4175,
@@ -1124,6 +949,7 @@
         "Draw": 27.872,
         "Away": 32.641
       },
+      "excludedStaleBookmakerCount": 69,
       "providerIds": {
         "dino": "781e5077066c1a479b9fe0472bd1a3e2"
       },
@@ -1158,7 +984,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 2026.0,
+          "ageSec": 2582.411,
           "overroundPercent": 4.955,
           "odds": {
             "Home": 1.81,
@@ -1170,7 +996,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1288.0,
+          "ageSec": 1844.411,
           "overroundPercent": 4.404,
           "odds": {
             "Home": 1.86,
@@ -1182,7 +1008,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 716.0,
+          "ageSec": 1272.411,
           "overroundPercent": 0.831,
           "odds": {
             "Home": 1.9,
@@ -1194,7 +1020,7 @@
           "identity": "id:danskespil_dk",
           "bookmakerId": "danskespil_dk",
           "bookmaker": "Danske Spil",
-          "ageSec": 1915.0,
+          "ageSec": 2471.411,
           "overroundPercent": 5.322,
           "odds": {
             "Home": 1.84,
@@ -1206,7 +1032,7 @@
           "identity": "id:fortuna_cz",
           "bookmakerId": "fortuna_cz",
           "bookmaker": "Fortuna Czechia",
-          "ageSec": 1972.0,
+          "ageSec": 2528.411,
           "overroundPercent": 3.755,
           "odds": {
             "Home": 1.82,
@@ -1218,7 +1044,7 @@
           "identity": "id:fortuna_pl",
           "bookmakerId": "fortuna_pl",
           "bookmaker": "Fortuna Poland",
-          "ageSec": 1983.0,
+          "ageSec": 2539.411,
           "overroundPercent": 5.935,
           "odds": {
             "Home": 1.83,
@@ -1230,7 +1056,7 @@
           "identity": "id:fortuna_sk",
           "bookmakerId": "fortuna_sk",
           "bookmaker": "Fortuna Slovakia",
-          "ageSec": 1966.0,
+          "ageSec": 2522.411,
           "overroundPercent": 3.15,
           "odds": {
             "Home": 1.85,
@@ -1242,7 +1068,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 1991.0,
+          "ageSec": 2547.411,
           "overroundPercent": 4.955,
           "odds": {
             "Home": 1.81,
@@ -1254,7 +1080,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 803.0,
+          "ageSec": 1359.411,
           "overroundPercent": 0.831,
           "odds": {
             "Home": 1.9,
@@ -1266,7 +1092,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 1800.0,
+          "ageSec": 2356.411,
           "overroundPercent": 5.556,
           "odds": {
             "Home": 1.8,
@@ -1278,7 +1104,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 2019.0,
+          "ageSec": 2575.411,
           "overroundPercent": 4.955,
           "odds": {
             "Home": 1.81,
@@ -1290,7 +1116,7 @@
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 1935.0,
+          "ageSec": 2491.411,
           "overroundPercent": 6.155,
           "odds": {
             "Home": 1.81,
@@ -1299,16 +1125,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 57,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 5,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 4.234,
       "averageOdds": {
         "Home": 1.8367,
@@ -1325,6 +1149,7 @@
         "Draw": 23.505,
         "Away": 24.242
       },
+      "excludedStaleBookmakerCount": 57,
       "providerIds": {
         "dino": "85ffb67892710aef0051eea056aa8ef4"
       },
@@ -1353,13 +1178,13 @@
       "awayTeam": "Coventry City",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 8,
+      "bookmakerCount": 5,
       "bookmakerEvidence": [
         {
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 2546.0,
+          "ageSec": 3102.411,
           "overroundPercent": 5.486,
           "odds": {
             "Home": 1.55,
@@ -1371,7 +1196,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 4.33,
           "odds": {
             "Home": 1.6,
@@ -1380,46 +1205,10 @@
           }
         },
         {
-          "identity": "id:fortuna_cz",
-          "bookmakerId": "fortuna_cz",
-          "bookmaker": "Fortuna Czechia",
-          "ageSec": 3171.0,
-          "overroundPercent": 3.489,
-          "odds": {
-            "Home": 1.57,
-            "Draw": 4.7,
-            "Away": 5.4
-          }
-        },
-        {
-          "identity": "id:fortuna_pl",
-          "bookmakerId": "fortuna_pl",
-          "bookmaker": "Fortuna Poland",
-          "ageSec": 3091.0,
-          "overroundPercent": 5.486,
-          "odds": {
-            "Home": 1.55,
-            "Draw": 4.6,
-            "Away": 5.2
-          }
-        },
-        {
-          "identity": "id:fortuna_sk",
-          "bookmakerId": "fortuna_sk",
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 3105.0,
-          "overroundPercent": 2.643,
-          "odds": {
-            "Home": 1.58,
-            "Draw": 4.8,
-            "Away": 5.4
-          }
-        },
-        {
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 2511.0,
+          "ageSec": 3067.411,
           "overroundPercent": 5.486,
           "odds": {
             "Home": 1.55,
@@ -1431,7 +1220,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 1222.0,
+          "ageSec": 1778.411,
           "overroundPercent": 0.63,
           "odds": {
             "Home": 1.61,
@@ -1443,7 +1232,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 2359.0,
+          "ageSec": 2915.411,
           "overroundPercent": 5.486,
           "odds": {
             "Home": 1.55,
@@ -1452,32 +1241,31 @@
           }
         }
       ],
-      "staleBookmakerCount": 61,
-      "highOverroundBookmakerCount": 3,
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 1,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 4.13,
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 4.284,
       "averageOdds": {
-        "Home": 1.57,
-        "Draw": 4.6375,
-        "Away": 5.3125
+        "Home": 1.572,
+        "Draw": 4.6,
+        "Away": 5.3
       },
       "fairOdds": {
-        "Home": 1.6344,
-        "Draw": 4.827,
-        "Away": 5.5254
+        "Home": 1.6387,
+        "Draw": 4.7953,
+        "Away": 5.5176
       },
       "marketProbabilitiesPercent": {
-        "Home": 61.185,
-        "Draw": 20.717,
-        "Away": 18.098
+        "Home": 61.022,
+        "Draw": 20.854,
+        "Away": 18.124
       },
+      "excludedStaleBookmakerCount": 66,
       "providerIds": {
         "dino": "ac75aac1febabb31188f59590f342a24"
       },
@@ -1512,7 +1300,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 4.229,
           "odds": {
             "Home": 1.47,
@@ -1524,7 +1312,7 @@
           "identity": "id:maxbet_rs",
           "bookmakerId": "maxbet_rs",
           "bookmaker": "MaxBet",
-          "ageSec": 1283.0,
+          "ageSec": 1839.411,
           "overroundPercent": 5.272,
           "odds": {
             "Home": 1.45,
@@ -1536,7 +1324,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 1148.0,
+          "ageSec": 1704.411,
           "overroundPercent": 3.512,
           "odds": {
             "Home": 1.45,
@@ -1545,16 +1333,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 4.338,
       "averageOdds": {
@@ -1572,6 +1359,7 @@
         "Draw": 20.649,
         "Away": 13.55
       },
+      "excludedStaleBookmakerCount": 69,
       "providerIds": {
         "dino": "70892d1e1043b1e02474ca48c3829a7e"
       },
@@ -1592,76 +1380,6 @@
       "competitionType": "domestic"
     },
     {
-      "fixtureId": 624960028429588617,
-      "provider": "DinoMarkets",
-      "competition": "Norwegian Eliteserien",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "homeTeam": "Aalesund",
-      "awayTeam": "Bodø/Glimt",
-      "marketId": 1,
-      "market": "Match Winner",
-      "bookmakerCount": 1,
-      "bookmakerEvidence": [
-        {
-          "identity": "id:pinnacle",
-          "bookmakerId": "pinnacle",
-          "bookmaker": "Pinnacle",
-          "ageSec": 3440.0,
-          "overroundPercent": 4.8,
-          "odds": {
-            "Home": 10.33,
-            "Draw": 8.06,
-            "Away": 1.209
-          }
-        }
-      ],
-      "staleBookmakerCount": 50,
-      "highOverroundBookmakerCount": 0,
-      "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "insufficient",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 4.8,
-      "averageOdds": {
-        "Home": 10.33,
-        "Draw": 8.06,
-        "Away": 1.209
-      },
-      "fairOdds": {
-        "Home": 10.8259,
-        "Draw": 8.4469,
-        "Away": 1.267
-      },
-      "marketProbabilitiesPercent": {
-        "Home": 9.237,
-        "Draw": 11.839,
-        "Away": 78.924
-      },
-      "providerIds": {
-        "dino": "39491233b5552126a1ad7ab14d96acbe"
-      },
-      "binding": {
-        "status": "matched",
-        "matchReason": "single_provider_event_identity",
-        "dinoSnapshot": {
-          "provider": "DinoMarkets",
-          "fixtureId": "39491233b5552126a1ad7ab14d96acbe",
-          "homeTeam": "Aalesund",
-          "awayTeam": "Bodø/Glimt",
-          "startTime": "2026-12-05T15:00:00Z"
-        }
-      },
-      "league": "norway_eliteserien",
-      "leagueTier": 1,
-      "gender": "male",
-      "competitionType": "domestic"
-    },
-    {
       "fixtureId": 753611896810155034,
       "provider": "DinoMarkets",
       "competition": "Premier League",
@@ -1676,7 +1394,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 526.0,
+          "ageSec": 1082.411,
           "overroundPercent": 4.687,
           "odds": {
             "Home": 1.39,
@@ -1688,7 +1406,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 4.209,
           "odds": {
             "Home": 1.39,
@@ -1700,7 +1418,7 @@
           "identity": "id:betmgm_nl",
           "bookmakerId": "betmgm_nl",
           "bookmaker": "BetMGM NL",
-          "ageSec": 2708.0,
+          "ageSec": 3264.411,
           "overroundPercent": 2.622,
           "odds": {
             "Home": 1.38,
@@ -1712,7 +1430,7 @@
           "identity": "id:betnation_nl",
           "bookmakerId": "betnation_nl",
           "bookmaker": "BetNation",
-          "ageSec": 2724.0,
+          "ageSec": 3280.411,
           "overroundPercent": 5.493,
           "odds": {
             "Home": 1.37,
@@ -1724,7 +1442,7 @@
           "identity": "id:danskespil_dk",
           "bookmakerId": "danskespil_dk",
           "bookmaker": "Danske Spil",
-          "ageSec": 307.0,
+          "ageSec": 863.411,
           "overroundPercent": 5.222,
           "odds": {
             "Home": 1.4,
@@ -1736,7 +1454,7 @@
           "identity": "id:fortuna_pl",
           "bookmakerId": "fortuna_pl",
           "bookmaker": "Fortuna Poland",
-          "ageSec": 2001.0,
+          "ageSec": 2557.411,
           "overroundPercent": 6.24,
           "odds": {
             "Home": 1.38,
@@ -1748,7 +1466,7 @@
           "identity": "id:fortuna_sk",
           "bookmakerId": "fortuna_sk",
           "bookmaker": "Fortuna Slovakia",
-          "ageSec": 843.0,
+          "ageSec": 1399.411,
           "overroundPercent": 2.96,
           "odds": {
             "Home": 1.38,
@@ -1760,7 +1478,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 556.0,
+          "ageSec": 1112.411,
           "overroundPercent": 4.687,
           "odds": {
             "Home": 1.39,
@@ -1772,7 +1490,7 @@
           "identity": "id:jacks_nl",
           "bookmakerId": "jacks_nl",
           "bookmaker": "Jack's NL",
-          "ageSec": 2707.0,
+          "ageSec": 3263.411,
           "overroundPercent": 2.622,
           "odds": {
             "Home": 1.38,
@@ -1784,7 +1502,7 @@
           "identity": "id:leovegas_es",
           "bookmakerId": "leovegas_es",
           "bookmaker": "LeoVegas ES",
-          "ageSec": 2798.0,
+          "ageSec": 3354.411,
           "overroundPercent": 6.982,
           "odds": {
             "Home": 1.35,
@@ -1796,7 +1514,7 @@
           "identity": "id:leovegas_nl",
           "bookmakerId": "leovegas_nl",
           "bookmaker": "LeoVegas NL",
-          "ageSec": 2835.0,
+          "ageSec": 3391.411,
           "overroundPercent": 4.365,
           "odds": {
             "Home": 1.37,
@@ -1808,7 +1526,7 @@
           "identity": "id:leovegas_se",
           "bookmakerId": "leovegas_se",
           "bookmaker": "LeoVegas SE",
-          "ageSec": 2741.0,
+          "ageSec": 3297.411,
           "overroundPercent": 6.029,
           "odds": {
             "Home": 1.36,
@@ -1820,7 +1538,7 @@
           "identity": "id:paf",
           "bookmakerId": "paf",
           "bookmaker": "Paf",
-          "ageSec": 2709.0,
+          "ageSec": 3265.411,
           "overroundPercent": 5.493,
           "odds": {
             "Home": 1.37,
@@ -1832,7 +1550,7 @@
           "identity": "id:paf_se",
           "bookmakerId": "paf_se",
           "bookmaker": "Paf SE",
-          "ageSec": 2708.0,
+          "ageSec": 3264.411,
           "overroundPercent": 2.622,
           "odds": {
             "Home": 1.38,
@@ -1844,7 +1562,7 @@
           "identity": "id:sport888",
           "bookmakerId": "sport888",
           "bookmaker": "888sport IT",
-          "ageSec": 2802.0,
+          "ageSec": 3358.411,
           "overroundPercent": 6.438,
           "odds": {
             "Home": 1.36,
@@ -1856,7 +1574,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 421.0,
+          "ageSec": 977.411,
           "overroundPercent": 4.687,
           "odds": {
             "Home": 1.39,
@@ -1868,7 +1586,7 @@
           "identity": "id:unibet_be",
           "bookmakerId": "unibet_be",
           "bookmaker": "Unibet BE",
-          "ageSec": 2708.0,
+          "ageSec": 3264.411,
           "overroundPercent": 2.622,
           "odds": {
             "Home": 1.38,
@@ -1880,7 +1598,7 @@
           "identity": "id:unibet_dk",
           "bookmakerId": "unibet_dk",
           "bookmaker": "Unibet DK",
-          "ageSec": 2752.0,
+          "ageSec": 3308.411,
           "overroundPercent": 2.622,
           "odds": {
             "Home": 1.38,
@@ -1892,7 +1610,7 @@
           "identity": "id:unibet_eu",
           "bookmakerId": "unibet_eu",
           "bookmaker": "Unibet",
-          "ageSec": 2752.0,
+          "ageSec": 3308.411,
           "overroundPercent": 5.493,
           "odds": {
             "Home": 1.37,
@@ -1904,7 +1622,7 @@
           "identity": "id:unibet_fi",
           "bookmakerId": "unibet_fi",
           "bookmaker": "Unibet Finland",
-          "ageSec": 2724.0,
+          "ageSec": 3280.411,
           "overroundPercent": 2.622,
           "odds": {
             "Home": 1.38,
@@ -1916,7 +1634,7 @@
           "identity": "id:unibet_nl",
           "bookmakerId": "unibet_nl",
           "bookmaker": "Unibet NL",
-          "ageSec": 2801.0,
+          "ageSec": 3357.411,
           "overroundPercent": 2.622,
           "odds": {
             "Home": 1.38,
@@ -1928,7 +1646,7 @@
           "identity": "id:unibet_ro",
           "bookmakerId": "unibet_ro",
           "bookmaker": "Unibet RO",
-          "ageSec": 2708.0,
+          "ageSec": 3264.411,
           "overroundPercent": 5.493,
           "odds": {
             "Home": 1.37,
@@ -1940,7 +1658,7 @@
           "identity": "id:unibet_se",
           "bookmakerId": "unibet_se",
           "bookmaker": "Unibet SE",
-          "ageSec": 2800.0,
+          "ageSec": 3356.411,
           "overroundPercent": 2.622,
           "odds": {
             "Home": 1.38,
@@ -1949,16 +1667,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 42,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 7,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 4.324,
       "averageOdds": {
         "Home": 1.3774,
@@ -1975,6 +1691,7 @@
         "Draw": 18.734,
         "Away": 11.659
       },
+      "excludedStaleBookmakerCount": 42,
       "providerIds": {
         "dino": "067bb73b5083e3b0fa54756f959ae12b"
       },
@@ -2009,7 +1726,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2080.0,
+          "ageSec": 2636.411,
           "overroundPercent": 2.287,
           "odds": {
             "Home": 1.21,
@@ -2018,16 +1735,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 51,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 2.287,
       "averageOdds": {
@@ -2045,6 +1761,7 @@
         "Draw": 12.22,
         "Away": 6.983
       },
+      "excludedStaleBookmakerCount": 51,
       "providerIds": {
         "dino": "26f8d8e87066fada1273db7889ff8170"
       },
@@ -2079,7 +1796,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 4.167,
           "odds": {
             "Home": 1.68,
@@ -2091,7 +1808,7 @@
           "identity": "id:betmgm_nl",
           "bookmakerId": "betmgm_nl",
           "bookmaker": "BetMGM NL",
-          "ageSec": 1985.0,
+          "ageSec": 2541.411,
           "overroundPercent": 2.284,
           "odds": {
             "Home": 1.68,
@@ -2103,7 +1820,7 @@
           "identity": "id:jacks_nl",
           "bookmakerId": "jacks_nl",
           "bookmaker": "Jack's NL",
-          "ageSec": 1924.0,
+          "ageSec": 2480.411,
           "overroundPercent": 2.284,
           "odds": {
             "Home": 1.68,
@@ -2115,7 +1832,7 @@
           "identity": "id:leovegas_es",
           "bookmakerId": "leovegas_es",
           "bookmaker": "LeoVegas ES",
-          "ageSec": 1897.0,
+          "ageSec": 2453.411,
           "overroundPercent": 7.183,
           "odds": {
             "Home": 1.63,
@@ -2127,7 +1844,7 @@
           "identity": "id:leovegas_nl",
           "bookmakerId": "leovegas_nl",
           "bookmaker": "LeoVegas NL",
-          "ageSec": 1935.0,
+          "ageSec": 2491.411,
           "overroundPercent": 4.239,
           "odds": {
             "Home": 1.66,
@@ -2139,7 +1856,7 @@
           "identity": "id:leovegas_se",
           "bookmakerId": "leovegas_se",
           "bookmaker": "LeoVegas SE",
-          "ageSec": 2019.0,
+          "ageSec": 2575.411,
           "overroundPercent": 5.404,
           "odds": {
             "Home": 1.65,
@@ -2151,7 +1868,7 @@
           "identity": "id:paf_se",
           "bookmakerId": "paf_se",
           "bookmaker": "Paf SE",
-          "ageSec": 1986.0,
+          "ageSec": 2542.411,
           "overroundPercent": 2.284,
           "odds": {
             "Home": 1.68,
@@ -2163,7 +1880,7 @@
           "identity": "id:sport888",
           "bookmakerId": "sport888",
           "bookmaker": "888sport IT",
-          "ageSec": 2023.0,
+          "ageSec": 2579.411,
           "overroundPercent": 6.384,
           "odds": {
             "Home": 1.64,
@@ -2175,7 +1892,7 @@
           "identity": "id:unibet_be",
           "bookmakerId": "unibet_be",
           "bookmaker": "Unibet BE",
-          "ageSec": 1941.0,
+          "ageSec": 2497.411,
           "overroundPercent": 2.284,
           "odds": {
             "Home": 1.68,
@@ -2187,7 +1904,7 @@
           "identity": "id:unibet_dk",
           "bookmakerId": "unibet_dk",
           "bookmaker": "Unibet DK",
-          "ageSec": 1977.0,
+          "ageSec": 2533.411,
           "overroundPercent": 2.284,
           "odds": {
             "Home": 1.68,
@@ -2199,7 +1916,7 @@
           "identity": "id:unibet_fi",
           "bookmakerId": "unibet_fi",
           "bookmaker": "Unibet Finland",
-          "ageSec": 2070.0,
+          "ageSec": 2626.411,
           "overroundPercent": 2.284,
           "odds": {
             "Home": 1.68,
@@ -2211,7 +1928,7 @@
           "identity": "id:unibet_nl",
           "bookmakerId": "unibet_nl",
           "bookmaker": "Unibet NL",
-          "ageSec": 2023.0,
+          "ageSec": 2579.411,
           "overroundPercent": 2.284,
           "odds": {
             "Home": 1.68,
@@ -2223,7 +1940,7 @@
           "identity": "id:unibet_se",
           "bookmakerId": "unibet_se",
           "bookmaker": "Unibet SE",
-          "ageSec": 2022.0,
+          "ageSec": 2578.411,
           "overroundPercent": 2.284,
           "odds": {
             "Home": 1.68,
@@ -2235,7 +1952,7 @@
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 1030.0,
+          "ageSec": 1586.411,
           "overroundPercent": 5.74,
           "odds": {
             "Home": 1.63,
@@ -2244,16 +1961,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 56,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 2,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 3.671,
       "averageOdds": {
         "Home": 1.6664,
@@ -2270,6 +1985,7 @@
         "Draw": 23.094,
         "Away": 19.008
       },
+      "excludedStaleBookmakerCount": 56,
       "providerIds": {
         "dino": "536df01ed54857fc740cc796e78c83d1"
       },
@@ -2298,13 +2014,13 @@
       "awayTeam": "Levante",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 3,
+      "bookmakerCount": 2,
       "bookmakerEvidence": [
         {
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2399.0,
+          "ageSec": 2955.411,
           "overroundPercent": 0.503,
           "odds": {
             "Home": 1.86,
@@ -2313,22 +2029,10 @@
           }
         },
         {
-          "identity": "id:bwin",
-          "bookmakerId": "bwin",
-          "bookmaker": "bwin",
-          "ageSec": 3048.0,
-          "overroundPercent": 6.305,
-          "odds": {
-            "Home": 1.78,
-            "Draw": 3.8,
-            "Away": 4.2
-          }
-        },
-        {
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2279.0,
+          "ageSec": 2835.411,
           "overroundPercent": 0.503,
           "odds": {
             "Home": 1.86,
@@ -2337,33 +2041,33 @@
           }
         }
       ],
-      "staleBookmakerCount": 70,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 2.437,
+      "averageBookmakerOverroundPercent": 0.503,
       "averageOdds": {
-        "Home": 1.8333,
-        "Draw": 3.9333,
-        "Away": 4.4667
+        "Home": 1.86,
+        "Draw": 4.0,
+        "Away": 4.6
       },
       "fairOdds": {
-        "Home": 1.8769,
-        "Draw": 4.0266,
-        "Away": 4.5691
+        "Home": 1.8693,
+        "Draw": 4.0201,
+        "Away": 4.6231
       },
       "marketProbabilitiesPercent": {
-        "Home": 53.279,
-        "Draw": 24.835,
-        "Away": 21.886
+        "Home": 53.495,
+        "Draw": 24.875,
+        "Away": 21.63
       },
+      "excludedStaleBookmakerCount": 71,
       "providerIds": {
         "dino": "74b04d7527c0f6c4151be230204395bf"
       },
@@ -2392,25 +2096,13 @@
       "awayTeam": "Feyenoord",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 10,
+      "bookmakerCount": 9,
       "bookmakerEvidence": [
-        {
-          "identity": "id:bwin",
-          "bookmakerId": "bwin",
-          "bookmaker": "bwin",
-          "ageSec": 3048.0,
-          "overroundPercent": 5.094,
-          "odds": {
-            "Home": 10.0,
-            "Draw": 7.25,
-            "Away": 1.23
-          }
-        },
         {
           "identity": "id:danskespil_dk",
           "bookmakerId": "danskespil_dk",
           "bookmaker": "Danske Spil",
-          "ageSec": 816.0,
+          "ageSec": 1372.411,
           "overroundPercent": 6.556,
           "odds": {
             "Home": 9.5,
@@ -2422,7 +2114,7 @@
           "identity": "id:fortuna_cz",
           "bookmakerId": "fortuna_cz",
           "bookmaker": "Fortuna Czechia",
-          "ageSec": 887.0,
+          "ageSec": 1443.411,
           "overroundPercent": 5.797,
           "odds": {
             "Home": 10.0,
@@ -2434,7 +2126,7 @@
           "identity": "id:fortuna_sk",
           "bookmakerId": "fortuna_sk",
           "bookmaker": "Fortuna Slovakia",
-          "ageSec": 950.0,
+          "ageSec": 1506.411,
           "overroundPercent": 5.797,
           "odds": {
             "Home": 10.0,
@@ -2446,7 +2138,7 @@
           "identity": "id:superbet_gr",
           "bookmakerId": "superbet_gr",
           "bookmaker": "Superbet GR",
-          "ageSec": 1000.0,
+          "ageSec": 1556.411,
           "overroundPercent": 5.79,
           "odds": {
             "Home": 9.4,
@@ -2458,7 +2150,7 @@
           "identity": "id:superbet_pl",
           "bookmakerId": "superbet_pl",
           "bookmaker": "Superbet PL",
-          "ageSec": 992.0,
+          "ageSec": 1548.411,
           "overroundPercent": 7.506,
           "odds": {
             "Home": 8.9,
@@ -2470,7 +2162,7 @@
           "identity": "id:superbet_ro",
           "bookmakerId": "superbet_ro",
           "bookmaker": "Superbet RO",
-          "ageSec": 1000.0,
+          "ageSec": 1556.411,
           "overroundPercent": 6.899,
           "odds": {
             "Home": 9.2,
@@ -2482,7 +2174,7 @@
           "identity": "id:superbet_rs",
           "bookmakerId": "superbet_rs",
           "bookmaker": "Superbet RS",
-          "ageSec": 996.0,
+          "ageSec": 1552.411,
           "overroundPercent": 6.137,
           "odds": {
             "Home": 9.3,
@@ -2494,7 +2186,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 982.0,
+          "ageSec": 1538.411,
           "overroundPercent": 4.706,
           "odds": {
             "Home": 10.0,
@@ -2506,7 +2198,7 @@
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 1030.0,
+          "ageSec": 1586.411,
           "overroundPercent": 4.706,
           "odds": {
             "Home": 10.0,
@@ -2515,32 +2207,31 @@
           }
         }
       ],
-      "staleBookmakerCount": 57,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 5,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 5.899,
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 5.988,
       "averageOdds": {
-        "Home": 9.63,
-        "Draw": 6.655,
-        "Away": 1.243
+        "Home": 9.5889,
+        "Draw": 6.5889,
+        "Away": 1.2444
       },
       "fairOdds": {
-        "Home": 10.1827,
-        "Draw": 7.0404,
-        "Away": 1.3162
+        "Home": 10.1477,
+        "Draw": 6.9814,
+        "Away": 1.3189
       },
       "marketProbabilitiesPercent": {
-        "Home": 9.821,
-        "Draw": 14.204,
-        "Away": 75.976
+        "Home": 9.854,
+        "Draw": 14.324,
+        "Away": 75.822
       },
+      "excludedStaleBookmakerCount": 58,
       "providerIds": {
         "dino": "137b0880d63bc612610e96bdf543376e"
       },
@@ -2569,13 +2260,13 @@
       "awayTeam": "Benfica",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 4,
+      "bookmakerCount": 3,
       "bookmakerEvidence": [
         {
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1765.0,
+          "ageSec": 2321.411,
           "overroundPercent": 1.207,
           "odds": {
             "Home": 20.0,
@@ -2584,22 +2275,10 @@
           }
         },
         {
-          "identity": "id:bwin",
-          "bookmakerId": "bwin",
-          "bookmaker": "bwin",
-          "ageSec": 3048.0,
-          "overroundPercent": 6.129,
-          "odds": {
-            "Home": 13.5,
-            "Draw": 8.5,
-            "Away": 1.15
-          }
-        },
-        {
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 1866.0,
+          "ageSec": 2422.411,
           "overroundPercent": 1.207,
           "odds": {
             "Home": 20.0,
@@ -2611,7 +2290,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 956.0,
+          "ageSec": 1512.411,
           "overroundPercent": 6.933,
           "odds": {
             "Home": 17.0,
@@ -2620,32 +2299,33 @@
           }
         }
       ],
-      "staleBookmakerCount": 66,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "adequate",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
+      "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 3.869,
+      "averageBookmakerOverroundPercent": 3.116,
       "averageOdds": {
-        "Home": 17.625,
-        "Draw": 9.25,
-        "Away": 1.1475
+        "Home": 19.0,
+        "Draw": 9.5,
+        "Away": 1.1467
       },
       "fairOdds": {
-        "Home": 17.888,
-        "Draw": 9.5582,
-        "Away": 1.1912
+        "Home": 19.5037,
+        "Draw": 9.7518,
+        "Away": 1.1818
       },
       "marketProbabilitiesPercent": {
-        "Home": 5.59,
-        "Draw": 10.462,
-        "Away": 83.947
+        "Home": 5.127,
+        "Draw": 10.254,
+        "Away": 84.618
       },
+      "excludedStaleBookmakerCount": 67,
       "providerIds": {
         "dino": "7c0efab2da02a8e0b5facef48c059a19"
       },
@@ -2674,25 +2354,13 @@
       "awayTeam": "Grazer AK",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 2,
+      "bookmakerCount": 1,
       "bookmakerEvidence": [
-        {
-          "identity": "id:bwin",
-          "bookmakerId": "bwin",
-          "bookmaker": "bwin",
-          "ageSec": 3048.0,
-          "overroundPercent": 7.246,
-          "odds": {
-            "Home": 1.88,
-            "Draw": 3.7,
-            "Away": 3.7
-          }
-        },
         {
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2636.0,
+          "ageSec": 3192.411,
           "overroundPercent": 4.109,
           "odds": {
             "Home": 1.87,
@@ -2701,33 +2369,33 @@
           }
         }
       ],
-      "staleBookmakerCount": 48,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "limited",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 5.677,
+      "averageBookmakerOverroundPercent": 4.109,
       "averageOdds": {
-        "Home": 1.875,
-        "Draw": 3.825,
-        "Away": 3.825
+        "Home": 1.87,
+        "Draw": 3.95,
+        "Away": 3.95
       },
       "fairOdds": {
-        "Home": 1.9809,
-        "Draw": 4.0389,
-        "Away": 4.0389
+        "Home": 1.9468,
+        "Draw": 4.1123,
+        "Away": 4.1123
       },
       "marketProbabilitiesPercent": {
-        "Home": 50.482,
-        "Draw": 24.759,
-        "Away": 24.759
+        "Home": 51.365,
+        "Draw": 24.317,
+        "Away": 24.317
       },
+      "excludedStaleBookmakerCount": 49,
       "providerIds": {
         "dino": "af83df5c4b799e7b3acea8b3cf3fa5e6"
       },
@@ -2756,13 +2424,13 @@
       "awayTeam": "Fenerbahce",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 5,
+      "bookmakerCount": 4,
       "bookmakerEvidence": [
         {
           "identity": "id:bet3000_de",
           "bookmakerId": "bet3000_de",
           "bookmaker": "Bet3000",
-          "ageSec": 2368.0,
+          "ageSec": 2924.411,
           "overroundPercent": 3.688,
           "odds": {
             "Home": 3.75,
@@ -2771,22 +2439,10 @@
           }
         },
         {
-          "identity": "id:bwin",
-          "bookmakerId": "bwin",
-          "bookmaker": "bwin",
-          "ageSec": 3048.0,
-          "overroundPercent": 6.895,
-          "odds": {
-            "Home": 3.6,
-            "Draw": 3.9,
-            "Away": 1.87
-          }
-        },
-        {
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 677.0,
+          "ageSec": 1233.411,
           "overroundPercent": 1.764,
           "odds": {
             "Home": 3.95,
@@ -2798,7 +2454,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 2649.0,
+          "ageSec": 3205.411,
           "overroundPercent": 3.875,
           "odds": {
             "Home": 3.71,
@@ -2810,7 +2466,7 @@
           "identity": "id:wettarena_de",
           "bookmakerId": "wettarena_de",
           "bookmaker": "WettArena",
-          "ageSec": 2366.0,
+          "ageSec": 2922.411,
           "overroundPercent": 3.688,
           "odds": {
             "Home": 3.75,
@@ -2819,32 +2475,31 @@
           }
         }
       ],
-      "staleBookmakerCount": 48,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 3.982,
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 3.254,
       "averageOdds": {
-        "Home": 3.752,
-        "Draw": 4.166,
-        "Away": 1.878
+        "Home": 3.79,
+        "Draw": 4.2325,
+        "Away": 1.88
       },
       "fairOdds": {
-        "Home": 3.8987,
-        "Draw": 4.3246,
-        "Away": 1.9521
+        "Home": 3.9115,
+        "Draw": 4.3654,
+        "Away": 1.9407
       },
       "marketProbabilitiesPercent": {
-        "Home": 25.65,
-        "Draw": 23.123,
-        "Away": 51.227
+        "Home": 25.566,
+        "Draw": 22.907,
+        "Away": 51.527
       },
+      "excludedStaleBookmakerCount": 49,
       "providerIds": {
         "dino": "8e8f5935d84bf4a6dc206d9fc5af263a"
       },
@@ -2873,13 +2528,13 @@
       "awayTeam": "Auxerre",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 20,
+      "bookmakerCount": 19,
       "bookmakerEvidence": [
         {
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 1831.0,
+          "ageSec": 2387.411,
           "overroundPercent": 4.72,
           "odds": {
             "Home": 1.43,
@@ -2891,7 +2546,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1651.0,
+          "ageSec": 2207.411,
           "overroundPercent": 0.485,
           "odds": {
             "Home": 1.45,
@@ -2903,7 +2558,7 @@
           "identity": "id:betmgm_nl",
           "bookmakerId": "betmgm_nl",
           "bookmaker": "BetMGM NL",
-          "ageSec": 2158.0,
+          "ageSec": 2714.411,
           "overroundPercent": 6.508,
           "odds": {
             "Home": 1.45,
@@ -2915,7 +2570,7 @@
           "identity": "id:betnation_nl",
           "bookmakerId": "betnation_nl",
           "bookmaker": "BetNation",
-          "ageSec": 2189.0,
+          "ageSec": 2745.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -2924,22 +2579,10 @@
           }
         },
         {
-          "identity": "id:bwin",
-          "bookmakerId": "bwin",
-          "bookmaker": "bwin",
-          "ageSec": 3048.0,
-          "overroundPercent": 6.484,
-          "odds": {
-            "Home": 1.43,
-            "Draw": 4.6,
-            "Away": 6.75
-          }
-        },
-        {
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 1861.0,
+          "ageSec": 2417.411,
           "overroundPercent": 4.72,
           "odds": {
             "Home": 1.43,
@@ -2951,7 +2594,7 @@
           "identity": "id:jacks_nl",
           "bookmakerId": "jacks_nl",
           "bookmaker": "Jack's NL",
-          "ageSec": 2121.0,
+          "ageSec": 2677.411,
           "overroundPercent": 6.508,
           "odds": {
             "Home": 1.45,
@@ -2963,7 +2606,7 @@
           "identity": "id:leovegas_nl",
           "bookmakerId": "leovegas_nl",
           "bookmaker": "LeoVegas NL",
-          "ageSec": 2107.0,
+          "ageSec": 2663.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -2975,7 +2618,7 @@
           "identity": "id:leovegas_se",
           "bookmakerId": "leovegas_se",
           "bookmaker": "LeoVegas SE",
-          "ageSec": 2194.0,
+          "ageSec": 2750.411,
           "overroundPercent": 2.177,
           "odds": {
             "Home": 1.48,
@@ -2987,7 +2630,7 @@
           "identity": "id:paf",
           "bookmakerId": "paf",
           "bookmaker": "Paf",
-          "ageSec": 2159.0,
+          "ageSec": 2715.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -2999,7 +2642,7 @@
           "identity": "id:paf_se",
           "bookmakerId": "paf_se",
           "bookmaker": "Paf SE",
-          "ageSec": 2159.0,
+          "ageSec": 2715.411,
           "overroundPercent": 5.473,
           "odds": {
             "Home": 1.45,
@@ -3011,7 +2654,7 @@
           "identity": "id:sport888",
           "bookmakerId": "sport888",
           "bookmaker": "888sport IT",
-          "ageSec": 2189.0,
+          "ageSec": 2745.411,
           "overroundPercent": 6.508,
           "odds": {
             "Home": 1.45,
@@ -3023,7 +2666,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 1854.0,
+          "ageSec": 2410.411,
           "overroundPercent": 4.72,
           "odds": {
             "Home": 1.43,
@@ -3035,7 +2678,7 @@
           "identity": "id:unibet_be",
           "bookmakerId": "unibet_be",
           "bookmaker": "Unibet BE",
-          "ageSec": 2122.0,
+          "ageSec": 2678.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -3047,7 +2690,7 @@
           "identity": "id:unibet_dk",
           "bookmakerId": "unibet_dk",
           "bookmaker": "Unibet DK",
-          "ageSec": 2151.0,
+          "ageSec": 2707.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -3059,7 +2702,7 @@
           "identity": "id:unibet_eu",
           "bookmakerId": "unibet_eu",
           "bookmaker": "Unibet",
-          "ageSec": 2163.0,
+          "ageSec": 2719.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -3071,7 +2714,7 @@
           "identity": "id:unibet_fi",
           "bookmakerId": "unibet_fi",
           "bookmaker": "Unibet Finland",
-          "ageSec": 2189.0,
+          "ageSec": 2745.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -3083,7 +2726,7 @@
           "identity": "id:unibet_nl",
           "bookmakerId": "unibet_nl",
           "bookmaker": "Unibet NL",
-          "ageSec": 2242.0,
+          "ageSec": 2798.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -3095,7 +2738,7 @@
           "identity": "id:unibet_ro",
           "bookmakerId": "unibet_ro",
           "bookmaker": "Unibet RO",
-          "ageSec": 2122.0,
+          "ageSec": 2678.411,
           "overroundPercent": 6.987,
           "odds": {
             "Home": 1.44,
@@ -3107,7 +2750,7 @@
           "identity": "id:unibet_se",
           "bookmakerId": "unibet_se",
           "bookmaker": "Unibet SE",
-          "ageSec": 2242.0,
+          "ageSec": 2798.411,
           "overroundPercent": 2.177,
           "odds": {
             "Home": 1.48,
@@ -3116,32 +2759,31 @@
           }
         }
       ],
-      "staleBookmakerCount": 47,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 5,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 5.668,
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 5.625,
       "averageOdds": {
-        "Home": 1.4445,
-        "Draw": 4.515,
-        "Away": 7.0475
+        "Home": 1.4453,
+        "Draw": 4.5105,
+        "Away": 7.0632
       },
       "fairOdds": {
-        "Home": 1.5259,
-        "Draw": 4.7665,
-        "Away": 7.4162
+        "Home": 1.526,
+        "Draw": 4.7597,
+        "Away": 7.4286
       },
       "marketProbabilitiesPercent": {
-        "Home": 65.536,
-        "Draw": 20.98,
-        "Away": 13.484
+        "Home": 65.529,
+        "Draw": 21.01,
+        "Away": 13.462
       },
+      "excludedStaleBookmakerCount": 48,
       "providerIds": {
         "dino": "fa3788acd9c7eb01f36275afa255c2c4"
       },
@@ -3162,76 +2804,6 @@
       "competitionType": "domestic"
     },
     {
-      "fixtureId": 969453890505666812,
-      "provider": "DinoMarkets",
-      "competition": "Polish Ekstraklasa",
-      "kickoff": "2026-12-05T16:30:00Z",
-      "homeTeam": "Motor Lublin",
-      "awayTeam": "Lech Poznan",
-      "marketId": 1,
-      "market": "Match Winner",
-      "bookmakerCount": 1,
-      "bookmakerEvidence": [
-        {
-          "identity": "id:bwin",
-          "bookmakerId": "bwin",
-          "bookmaker": "bwin",
-          "ageSec": 3048.0,
-          "overroundPercent": 7.835,
-          "odds": {
-            "Home": 2.75,
-            "Draw": 3.7,
-            "Away": 2.25
-          }
-        }
-      ],
-      "staleBookmakerCount": 21,
-      "highOverroundBookmakerCount": 0,
-      "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "insufficient",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 7.835,
-      "averageOdds": {
-        "Home": 2.75,
-        "Draw": 3.7,
-        "Away": 2.25
-      },
-      "fairOdds": {
-        "Home": 2.9655,
-        "Draw": 3.9899,
-        "Away": 2.4263
-      },
-      "marketProbabilitiesPercent": {
-        "Home": 33.722,
-        "Draw": 25.063,
-        "Away": 41.215
-      },
-      "providerIds": {
-        "dino": "1900002cda600762af6eb498959204c8"
-      },
-      "binding": {
-        "status": "matched",
-        "matchReason": "single_provider_event_identity",
-        "dinoSnapshot": {
-          "provider": "DinoMarkets",
-          "fixtureId": "1900002cda600762af6eb498959204c8",
-          "homeTeam": "Motor Lublin",
-          "awayTeam": "Lech Poznan",
-          "startTime": "2026-12-05T16:30:00Z"
-        }
-      },
-      "league": "poland_ekstraklasa",
-      "leagueTier": 1,
-      "gender": "male",
-      "competitionType": "domestic"
-    },
-    {
       "fixtureId": 367380287200111508,
       "provider": "DinoMarkets",
       "competition": "Swiss Super League",
@@ -3246,7 +2818,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2960.0,
+          "ageSec": 3516.411,
           "overroundPercent": 2.078,
           "odds": {
             "Home": 2.46,
@@ -3255,16 +2827,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 25,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 2.078,
       "averageOdds": {
@@ -3282,6 +2853,7 @@
         "Draw": 23.894,
         "Away": 36.283
       },
+      "excludedStaleBookmakerCount": 25,
       "providerIds": {
         "dino": "2adee14d134c4ecc14ab5c142d7dbda4"
       },
@@ -3316,7 +2888,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2460.0,
+          "ageSec": 3016.411,
           "overroundPercent": 2.466,
           "odds": {
             "Home": 4.3,
@@ -3325,16 +2897,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 48,
-      "highOverroundBookmakerCount": 1,
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 2.466,
       "averageOdds": {
@@ -3352,6 +2923,7 @@
         "Draw": 21.216,
         "Away": 56.088
       },
+      "excludedStaleBookmakerCount": 49,
       "providerIds": {
         "dino": "76fd4df5925ce84d34edfb67a5ce1d03"
       },
@@ -3386,7 +2958,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 1488.0,
+          "ageSec": 2044.411,
           "overroundPercent": 1.744,
           "odds": {
             "Home": 4.9,
@@ -3398,7 +2970,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 1485.0,
+          "ageSec": 2041.411,
           "overroundPercent": 7.031,
           "odds": {
             "Home": 4.9,
@@ -3407,16 +2979,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 24,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 4.388,
       "averageOdds": {
@@ -3434,6 +3005,7 @@
         "Draw": 19.368,
         "Away": 61.069
       },
+      "excludedStaleBookmakerCount": 24,
       "providerIds": {
         "dino": "42283e4d56de5c4956a5f08cbb0d6494"
       },
@@ -3468,7 +3040,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 2919.0,
+          "ageSec": 3475.411,
           "overroundPercent": 3.493,
           "odds": {
             "Home": 5.39,
@@ -3477,16 +3049,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 72,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 3.493,
       "averageOdds": {
@@ -3504,6 +3075,7 @@
         "Draw": 17.441,
         "Away": 64.632
       },
+      "excludedStaleBookmakerCount": 72,
       "providerIds": {
         "dino": "490ff28f90f507b0bfcc4a5b9547291f"
       },
@@ -3538,7 +3110,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 366.0,
+          "ageSec": 922.411,
           "overroundPercent": 0.788,
           "odds": {
             "Home": 1.98,
@@ -3550,7 +3122,7 @@
           "identity": "id:betmgm_nl",
           "bookmakerId": "betmgm_nl",
           "bookmaker": "BetMGM NL",
-          "ageSec": 1802.0,
+          "ageSec": 2358.411,
           "overroundPercent": 4.25,
           "odds": {
             "Home": 1.85,
@@ -3562,7 +3134,7 @@
           "identity": "id:betnation_nl",
           "bookmakerId": "betnation_nl",
           "bookmaker": "BetNation",
-          "ageSec": 1711.0,
+          "ageSec": 2267.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3574,7 +3146,7 @@
           "identity": "id:jacks_nl",
           "bookmakerId": "jacks_nl",
           "bookmaker": "Jack's NL",
-          "ageSec": 1716.0,
+          "ageSec": 2272.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3586,7 +3158,7 @@
           "identity": "id:leovegas_nl",
           "bookmakerId": "leovegas_nl",
           "bookmaker": "LeoVegas NL",
-          "ageSec": 1751.0,
+          "ageSec": 2307.411,
           "overroundPercent": 7.417,
           "odds": {
             "Home": 1.81,
@@ -3598,7 +3170,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 805.0,
+          "ageSec": 1361.411,
           "overroundPercent": 0.534,
           "odds": {
             "Home": 1.99,
@@ -3610,7 +3182,7 @@
           "identity": "id:paf",
           "bookmakerId": "paf",
           "bookmaker": "Paf",
-          "ageSec": 1802.0,
+          "ageSec": 2358.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3622,7 +3194,7 @@
           "identity": "id:paf_se",
           "bookmakerId": "paf_se",
           "bookmaker": "Paf SE",
-          "ageSec": 1802.0,
+          "ageSec": 2358.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3634,7 +3206,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 2925.0,
+          "ageSec": 3481.411,
           "overroundPercent": 3.33,
           "odds": {
             "Home": 1.917,
@@ -3646,7 +3218,7 @@
           "identity": "id:sport888",
           "bookmakerId": "sport888",
           "bookmaker": "888sport IT",
-          "ageSec": 1817.0,
+          "ageSec": 2373.411,
           "overroundPercent": 6.432,
           "odds": {
             "Home": 1.83,
@@ -3658,7 +3230,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 2630.0,
+          "ageSec": 3186.411,
           "overroundPercent": 6.222,
           "odds": {
             "Home": 1.85,
@@ -3670,7 +3242,7 @@
           "identity": "id:unibet_be",
           "bookmakerId": "unibet_be",
           "bookmaker": "Unibet BE",
-          "ageSec": 1761.0,
+          "ageSec": 2317.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3682,7 +3254,7 @@
           "identity": "id:unibet_dk",
           "bookmakerId": "unibet_dk",
           "bookmaker": "Unibet DK",
-          "ageSec": 1761.0,
+          "ageSec": 2317.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3694,7 +3266,7 @@
           "identity": "id:unibet_eu",
           "bookmakerId": "unibet_eu",
           "bookmaker": "Unibet",
-          "ageSec": 1790.0,
+          "ageSec": 2346.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3706,7 +3278,7 @@
           "identity": "id:unibet_fi",
           "bookmakerId": "unibet_fi",
           "bookmaker": "Unibet Finland",
-          "ageSec": 1711.0,
+          "ageSec": 2267.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3718,7 +3290,7 @@
           "identity": "id:unibet_nl",
           "bookmakerId": "unibet_nl",
           "bookmaker": "Unibet NL",
-          "ageSec": 1665.0,
+          "ageSec": 2221.411,
           "overroundPercent": 2.726,
           "odds": {
             "Home": 1.86,
@@ -3730,7 +3302,7 @@
           "identity": "id:unibet_ro",
           "bookmakerId": "unibet_ro",
           "bookmaker": "Unibet RO",
-          "ageSec": 1761.0,
+          "ageSec": 2317.411,
           "overroundPercent": 5.481,
           "odds": {
             "Home": 1.83,
@@ -3742,7 +3314,7 @@
           "identity": "id:unibet_se",
           "bookmakerId": "unibet_se",
           "bookmaker": "Unibet SE",
-          "ageSec": 1816.0,
+          "ageSec": 2372.411,
           "overroundPercent": 2.154,
           "odds": {
             "Home": 1.88,
@@ -3754,7 +3326,7 @@
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 2440.0,
+          "ageSec": 2996.411,
           "overroundPercent": 6.153,
           "odds": {
             "Home": 1.88,
@@ -3763,16 +3335,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 48,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 6,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 4.702,
       "averageOdds": {
         "Home": 1.8588,
@@ -3789,6 +3359,7 @@
         "Draw": 22.68,
         "Away": 25.906
       },
+      "excludedStaleBookmakerCount": 48,
       "providerIds": {
         "dino": "21f73cc41d4c55a95efdbfc0e109b3d7"
       },
@@ -3823,7 +3394,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 4.499,
           "odds": {
             "Home": 2.85,
@@ -3832,16 +3403,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 70,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 4.499,
       "averageOdds": {
@@ -3859,6 +3429,7 @@
         "Draw": 28.145,
         "Away": 38.278
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "b510d960885dbfd96536818e575b6e1c"
       },
@@ -3893,7 +3464,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1288.0,
+          "ageSec": 1844.411,
           "overroundPercent": 4.084,
           "odds": {
             "Home": 2.05,
@@ -3902,16 +3473,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 73,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 4.084,
       "averageOdds": {
@@ -3929,6 +3499,7 @@
         "Draw": 24.019,
         "Away": 29.114
       },
+      "excludedStaleBookmakerCount": 73,
       "providerIds": {
         "dino": "d87a8b6b59a020e54a3a5b0ed892b361"
       },
@@ -3957,60 +3528,48 @@
       "awayTeam": "NEC Nijmegen",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 2,
+      "bookmakerCount": 1,
       "bookmakerEvidence": [
         {
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2606.0,
+          "ageSec": 3162.411,
           "overroundPercent": 3.132,
           "odds": {
             "Home": 3.3,
             "Draw": 4.2,
             "Away": 2.04
           }
-        },
-        {
-          "identity": "id:pinnacle",
-          "bookmakerId": "pinnacle",
-          "bookmaker": "Pinnacle",
-          "ageSec": 3112.0,
-          "overroundPercent": 3.837,
-          "odds": {
-            "Home": 3.27,
-            "Draw": 4.3,
-            "Away": 2.0
-          }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "limited",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 3.485,
+      "averageBookmakerOverroundPercent": 3.132,
       "averageOdds": {
-        "Home": 3.285,
-        "Draw": 4.25,
-        "Away": 2.02
+        "Home": 3.3,
+        "Draw": 4.2,
+        "Away": 2.04
       },
       "fairOdds": {
-        "Home": 3.3994,
-        "Draw": 4.3973,
-        "Away": 2.0902
+        "Home": 3.4034,
+        "Draw": 4.3316,
+        "Away": 2.1039
       },
       "marketProbabilitiesPercent": {
-        "Home": 29.417,
-        "Draw": 22.741,
-        "Away": 47.842
+        "Home": 29.383,
+        "Draw": 23.086,
+        "Away": 47.531
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "42a5614238e46fd6f10f1a667f87fedb"
       },
@@ -4039,13 +3598,13 @@
       "awayTeam": "Porto",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 3,
+      "bookmakerCount": 2,
       "bookmakerEvidence": [
         {
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 3017.0,
+          "ageSec": 3573.411,
           "overroundPercent": 0.91,
           "odds": {
             "Home": 9.0,
@@ -4054,22 +3613,10 @@
           }
         },
         {
-          "identity": "id:matchbook",
-          "bookmakerId": "matchbook",
-          "bookmaker": "Matchbook",
-          "ageSec": 3086.0,
-          "overroundPercent": 0.668,
-          "odds": {
-            "Home": 9.2,
-            "Draw": 4.8,
-            "Away": 1.45
-          }
-        },
-        {
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 333.0,
+          "ageSec": 889.411,
           "overroundPercent": 4.167,
           "odds": {
             "Home": 8.27,
@@ -4078,33 +3625,33 @@
           }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 1.915,
+      "averageBookmakerOverroundPercent": 2.539,
       "averageOdds": {
-        "Home": 8.8233,
-        "Draw": 4.6667,
-        "Away": 1.4473
+        "Home": 8.635,
+        "Draw": 4.6,
+        "Away": 1.446
       },
       "fairOdds": {
-        "Home": 8.9776,
-        "Draw": 4.75,
-        "Away": 1.4747
+        "Home": 8.8421,
+        "Draw": 4.7099,
+        "Away": 1.4824
       },
       "marketProbabilitiesPercent": {
-        "Home": 11.139,
-        "Draw": 21.053,
-        "Away": 67.808
+        "Home": 11.31,
+        "Draw": 21.232,
+        "Away": 67.459
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "44581cb95765bac65cc1049e96e30e42"
       },
@@ -4139,7 +3686,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 243.0,
+          "ageSec": 799.411,
           "overroundPercent": 1.345,
           "odds": {
             "Home": 2.78,
@@ -4151,7 +3698,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2272.0,
+          "ageSec": 2828.411,
           "overroundPercent": 3.172,
           "odds": {
             "Home": 2.72,
@@ -4163,7 +3710,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 336.0,
+          "ageSec": 892.411,
           "overroundPercent": 3.495,
           "odds": {
             "Home": 2.75,
@@ -4175,7 +3722,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 1509.0,
+          "ageSec": 2065.411,
           "overroundPercent": 7.123,
           "odds": {
             "Home": 2.7,
@@ -4184,16 +3731,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 68,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 3.784,
       "averageOdds": {
         "Home": 2.7375,
@@ -4210,6 +3755,7 @@
         "Draw": 23.935,
         "Away": 40.856
       },
+      "excludedStaleBookmakerCount": 68,
       "providerIds": {
         "dino": "e1b7d063fc3c27c4d09800f09e439438"
       },
@@ -4244,7 +3790,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 479.0,
+          "ageSec": 1035.411,
           "overroundPercent": 1.456,
           "odds": {
             "Home": 1.48,
@@ -4256,7 +3802,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 140.0,
+          "ageSec": 696.411,
           "overroundPercent": 1.081,
           "odds": {
             "Home": 1.48,
@@ -4268,7 +3814,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 2807.0,
+          "ageSec": 3363.411,
           "overroundPercent": 6.991,
           "odds": {
             "Home": 1.4,
@@ -4277,16 +3823,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 3.176,
       "averageOdds": {
@@ -4304,6 +3849,7 @@
         "Draw": 19.795,
         "Away": 13.47
       },
+      "excludedStaleBookmakerCount": 69,
       "providerIds": {
         "dino": "91f21a457618fc88944f757d742eabdd"
       },
@@ -4338,7 +3884,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 2741.0,
+          "ageSec": 3297.411,
           "overroundPercent": 5.072,
           "odds": {
             "Home": 2.07,
@@ -4350,7 +3896,7 @@
           "identity": "id:bet3000_de",
           "bookmakerId": "bet3000_de",
           "bookmaker": "Bet3000",
-          "ageSec": 1442.0,
+          "ageSec": 1998.411,
           "overroundPercent": 3.588,
           "odds": {
             "Home": 2.1,
@@ -4362,7 +3908,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2395.0,
+          "ageSec": 2951.411,
           "overroundPercent": 0.417,
           "odds": {
             "Home": 2.18,
@@ -4374,7 +3920,7 @@
           "identity": "id:danskespil_dk",
           "bookmakerId": "danskespil_dk",
           "bookmaker": "Danske Spil",
-          "ageSec": 2348.0,
+          "ageSec": 2904.411,
           "overroundPercent": 5.036,
           "odds": {
             "Home": 2.09,
@@ -4386,7 +3932,7 @@
           "identity": "id:fortuna_cz",
           "bookmakerId": "fortuna_cz",
           "bookmaker": "Fortuna Czechia",
-          "ageSec": 2678.0,
+          "ageSec": 3234.411,
           "overroundPercent": 3.977,
           "odds": {
             "Home": 2.05,
@@ -4398,7 +3944,7 @@
           "identity": "id:fortuna_pl",
           "bookmakerId": "fortuna_pl",
           "bookmaker": "Fortuna Poland",
-          "ageSec": 2702.0,
+          "ageSec": 3258.411,
           "overroundPercent": 6.329,
           "odds": {
             "Home": 2.07,
@@ -4410,7 +3956,7 @@
           "identity": "id:fortuna_sk",
           "bookmakerId": "fortuna_sk",
           "bookmaker": "Fortuna Slovakia",
-          "ageSec": 2690.0,
+          "ageSec": 3246.411,
           "overroundPercent": 3.218,
           "odds": {
             "Home": 2.1,
@@ -4422,7 +3968,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 2706.0,
+          "ageSec": 3262.411,
           "overroundPercent": 5.072,
           "odds": {
             "Home": 2.07,
@@ -4434,7 +3980,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2526.0,
+          "ageSec": 3082.411,
           "overroundPercent": 0.417,
           "odds": {
             "Home": 2.18,
@@ -4446,7 +3992,7 @@
           "identity": "id:maxbet_rs",
           "bookmakerId": "maxbet_rs",
           "bookmaker": "MaxBet",
-          "ageSec": 2342.0,
+          "ageSec": 2898.411,
           "overroundPercent": 5.45,
           "odds": {
             "Home": 2.15,
@@ -4458,7 +4004,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 1929.0,
+          "ageSec": 2485.411,
           "overroundPercent": 3.187,
           "odds": {
             "Home": 2.1,
@@ -4470,7 +4016,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 1235.0,
+          "ageSec": 1791.411,
           "overroundPercent": 7.19,
           "odds": {
             "Home": 2.0,
@@ -4482,7 +4028,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 2729.0,
+          "ageSec": 3285.411,
           "overroundPercent": 5.072,
           "odds": {
             "Home": 2.07,
@@ -4494,7 +4040,7 @@
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 2550.0,
+          "ageSec": 3106.411,
           "overroundPercent": 5.904,
           "odds": {
             "Home": 2.04,
@@ -4506,7 +4052,7 @@
           "identity": "id:wettarena_de",
           "bookmakerId": "wettarena_de",
           "bookmaker": "WettArena",
-          "ageSec": 1441.0,
+          "ageSec": 1997.411,
           "overroundPercent": 3.588,
           "odds": {
             "Home": 2.1,
@@ -4515,16 +4061,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 56,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 4.234,
       "averageOdds": {
         "Home": 2.0913,
@@ -4541,6 +4085,7 @@
         "Draw": 27.872,
         "Away": 26.231
       },
+      "excludedStaleBookmakerCount": 56,
       "providerIds": {
         "dino": "d2e28b19703c411e264bdda257a068c6"
       },
@@ -4575,7 +4120,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 2741.0,
+          "ageSec": 3297.411,
           "overroundPercent": 4.679,
           "odds": {
             "Home": 1.34,
@@ -4587,7 +4132,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 441.0,
+          "ageSec": 997.411,
           "overroundPercent": 0.741,
           "odds": {
             "Home": 1.37,
@@ -4599,7 +4144,7 @@
           "identity": "id:betmgm_nl",
           "bookmakerId": "betmgm_nl",
           "bookmaker": "BetMGM NL",
-          "ageSec": 2524.0,
+          "ageSec": 3080.411,
           "overroundPercent": 4.233,
           "odds": {
             "Home": 1.33,
@@ -4611,7 +4156,7 @@
           "identity": "id:betnation_nl",
           "bookmakerId": "betnation_nl",
           "bookmaker": "BetNation",
-          "ageSec": 2602.0,
+          "ageSec": 3158.411,
           "overroundPercent": 6.477,
           "odds": {
             "Home": 1.32,
@@ -4623,7 +4168,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 2706.0,
+          "ageSec": 3262.411,
           "overroundPercent": 4.679,
           "odds": {
             "Home": 1.34,
@@ -4635,7 +4180,7 @@
           "identity": "id:jacks_nl",
           "bookmakerId": "jacks_nl",
           "bookmaker": "Jack's NL",
-          "ageSec": 2499.0,
+          "ageSec": 3055.411,
           "overroundPercent": 2.256,
           "odds": {
             "Home": 1.35,
@@ -4647,7 +4192,7 @@
           "identity": "id:leovegas_nl",
           "bookmakerId": "leovegas_nl",
           "bookmaker": "LeoVegas NL",
-          "ageSec": 2472.0,
+          "ageSec": 3028.411,
           "overroundPercent": 6.477,
           "odds": {
             "Home": 1.32,
@@ -4659,7 +4204,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 467.0,
+          "ageSec": 1023.411,
           "overroundPercent": 0.741,
           "odds": {
             "Home": 1.37,
@@ -4671,7 +4216,7 @@
           "identity": "id:maxbet_rs",
           "bookmakerId": "maxbet_rs",
           "bookmaker": "MaxBet",
-          "ageSec": 2831.0,
+          "ageSec": 3387.411,
           "overroundPercent": 4.958,
           "odds": {
             "Home": 1.36,
@@ -4683,7 +4228,7 @@
           "identity": "id:paf",
           "bookmakerId": "paf",
           "bookmaker": "Paf",
-          "ageSec": 2525.0,
+          "ageSec": 3081.411,
           "overroundPercent": 6.477,
           "odds": {
             "Home": 1.32,
@@ -4695,7 +4240,7 @@
           "identity": "id:paf_se",
           "bookmakerId": "paf_se",
           "bookmaker": "Paf SE",
-          "ageSec": 2524.0,
+          "ageSec": 3080.411,
           "overroundPercent": 5.916,
           "odds": {
             "Home": 1.32,
@@ -4707,7 +4252,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 2919.0,
+          "ageSec": 3475.411,
           "overroundPercent": 3.552,
           "odds": {
             "Home": 1.348,
@@ -4719,7 +4264,7 @@
           "identity": "id:sport888",
           "bookmakerId": "sport888",
           "bookmaker": "888sport IT",
-          "ageSec": 2598.0,
+          "ageSec": 3154.411,
           "overroundPercent": 6.099,
           "odds": {
             "Home": 1.32,
@@ -4731,7 +4276,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 2729.0,
+          "ageSec": 3285.411,
           "overroundPercent": 4.679,
           "odds": {
             "Home": 1.34,
@@ -4743,7 +4288,7 @@
           "identity": "id:unibet_be",
           "bookmakerId": "unibet_be",
           "bookmaker": "Unibet BE",
-          "ageSec": 2519.0,
+          "ageSec": 3075.411,
           "overroundPercent": 6.477,
           "odds": {
             "Home": 1.32,
@@ -4755,7 +4300,7 @@
           "identity": "id:unibet_dk",
           "bookmakerId": "unibet_dk",
           "bookmaker": "Unibet DK",
-          "ageSec": 2552.0,
+          "ageSec": 3108.411,
           "overroundPercent": 6.477,
           "odds": {
             "Home": 1.32,
@@ -4767,7 +4312,7 @@
           "identity": "id:unibet_eu",
           "bookmakerId": "unibet_eu",
           "bookmaker": "Unibet",
-          "ageSec": 2552.0,
+          "ageSec": 3108.411,
           "overroundPercent": 6.477,
           "odds": {
             "Home": 1.32,
@@ -4779,7 +4324,7 @@
           "identity": "id:unibet_fi",
           "bookmakerId": "unibet_fi",
           "bookmaker": "Unibet Finland",
-          "ageSec": 2602.0,
+          "ageSec": 3158.411,
           "overroundPercent": 6.477,
           "odds": {
             "Home": 1.32,
@@ -4791,7 +4336,7 @@
           "identity": "id:unibet_nl",
           "bookmakerId": "unibet_nl",
           "bookmaker": "Unibet NL",
-          "ageSec": 2597.0,
+          "ageSec": 3153.411,
           "overroundPercent": 4.582,
           "odds": {
             "Home": 1.33,
@@ -4803,7 +4348,7 @@
           "identity": "id:unibet_ro",
           "bookmakerId": "unibet_ro",
           "bookmaker": "Unibet RO",
-          "ageSec": 2499.0,
+          "ageSec": 3055.411,
           "overroundPercent": 6.477,
           "odds": {
             "Home": 1.32,
@@ -4815,7 +4360,7 @@
           "identity": "id:unibet_se",
           "bookmakerId": "unibet_se",
           "bookmaker": "Unibet SE",
-          "ageSec": 2597.0,
+          "ageSec": 3153.411,
           "overroundPercent": 2.256,
           "odds": {
             "Home": 1.35,
@@ -4824,16 +4369,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 46,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 6,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 4.818,
       "averageOdds": {
         "Home": 1.3347,
@@ -4850,6 +4393,7 @@
         "Draw": 17.955,
         "Away": 10.545
       },
+      "excludedStaleBookmakerCount": 46,
       "providerIds": {
         "dino": "44952de620141526a97c168268f303ec"
       },
@@ -4878,13 +4422,13 @@
       "awayTeam": "Le Havre",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 7,
+      "bookmakerCount": 3,
       "bookmakerEvidence": [
         {
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1260.0,
+          "ageSec": 1816.411,
           "overroundPercent": 0.834,
           "odds": {
             "Home": 1.36,
@@ -4893,22 +4437,10 @@
           }
         },
         {
-          "identity": "id:leovegas_nl",
-          "bookmakerId": "leovegas_nl",
-          "bookmaker": "LeoVegas NL",
-          "ageSec": 3558.0,
-          "overroundPercent": 7.191,
-          "odds": {
-            "Home": 1.34,
-            "Draw": 5.2,
-            "Away": 7.5
-          }
-        },
-        {
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2930.0,
+          "ageSec": 3486.411,
           "overroundPercent": 0.834,
           "odds": {
             "Home": 1.36,
@@ -4920,77 +4452,42 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 933.0,
+          "ageSec": 1489.411,
           "overroundPercent": 3.485,
           "odds": {
             "Home": 1.337,
             "Draw": 5.78,
             "Away": 8.78
           }
-        },
-        {
-          "identity": "id:sport888",
-          "bookmakerId": "sport888",
-          "bookmaker": "888sport IT",
-          "ageSec": 3566.0,
-          "overroundPercent": 5.442,
-          "odds": {
-            "Home": 1.35,
-            "Draw": 5.3,
-            "Away": 8.0
-          }
-        },
-        {
-          "identity": "id:tipico_de",
-          "bookmakerId": "tipico_de",
-          "bookmaker": "Tipico",
-          "ageSec": 3220.0,
-          "overroundPercent": 7.131,
-          "odds": {
-            "Home": 1.28,
-            "Draw": 5.8,
-            "Away": 8.5
-          }
-        },
-        {
-          "identity": "id:unibet_eu",
-          "bookmakerId": "unibet_eu",
-          "bookmaker": "Unibet",
-          "ageSec": 3540.0,
-          "overroundPercent": 7.191,
-          "odds": {
-            "Home": 1.34,
-            "Draw": 5.2,
-            "Away": 7.5
-          }
         }
       ],
-      "staleBookmakerCount": 63,
-      "highOverroundBookmakerCount": 2,
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "adequate",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
+      "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 4.587,
+      "averageBookmakerOverroundPercent": 1.718,
       "averageOdds": {
-        "Home": 1.3381,
-        "Draw": 5.6114,
-        "Away": 8.44
+        "Home": 1.3523,
+        "Draw": 5.9267,
+        "Away": 9.1933
       },
       "fairOdds": {
-        "Home": 1.3985,
-        "Draw": 5.8506,
-        "Away": 8.7697
+        "Home": 1.3754,
+        "Draw": 6.027,
+        "Away": 9.3439
       },
       "marketProbabilitiesPercent": {
-        "Home": 71.505,
-        "Draw": 17.092,
-        "Away": 11.403
+        "Home": 72.706,
+        "Draw": 16.592,
+        "Away": 10.702
       },
+      "excludedStaleBookmakerCount": 69,
       "providerIds": {
         "dino": "bf5163e5e40fa979a275ad3d332f67cd"
       },
@@ -5002,76 +4499,6 @@
           "fixtureId": "bf5163e5e40fa979a275ad3d332f67cd",
           "homeTeam": "Lens",
           "awayTeam": "Le Havre",
-          "startTime": "2026-12-05T19:45:00Z"
-        }
-      },
-      "league": "france_ligue_one",
-      "leagueTier": 1,
-      "gender": "male",
-      "competitionType": "domestic"
-    },
-    {
-      "fixtureId": 998376813857593338,
-      "provider": "DinoMarkets",
-      "competition": "Ligue 1",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "homeTeam": "Monaco",
-      "awayTeam": "Angers",
-      "marketId": 1,
-      "market": "Match Winner",
-      "bookmakerCount": 1,
-      "bookmakerEvidence": [
-        {
-          "identity": "id:betfair_ex_eu",
-          "bookmakerId": "betfair_ex_eu",
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 3567.0,
-          "overroundPercent": 0.831,
-          "odds": {
-            "Home": 1.28,
-            "Draw": 6.8,
-            "Away": 12.5
-          }
-        }
-      ],
-      "staleBookmakerCount": 71,
-      "highOverroundBookmakerCount": 0,
-      "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "insufficient",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 0.831,
-      "averageOdds": {
-        "Home": 1.28,
-        "Draw": 6.8,
-        "Away": 12.5
-      },
-      "fairOdds": {
-        "Home": 1.2906,
-        "Draw": 6.8565,
-        "Away": 12.6039
-      },
-      "marketProbabilitiesPercent": {
-        "Home": 77.481,
-        "Draw": 14.585,
-        "Away": 7.934
-      },
-      "providerIds": {
-        "dino": "d5fa29d60ce2ba21eeb6d1eb870f11bf"
-      },
-      "binding": {
-        "status": "matched",
-        "matchReason": "single_provider_event_identity",
-        "dinoSnapshot": {
-          "provider": "DinoMarkets",
-          "fixtureId": "d5fa29d60ce2ba21eeb6d1eb870f11bf",
-          "homeTeam": "Monaco",
-          "awayTeam": "Angers",
           "startTime": "2026-12-05T19:45:00Z"
         }
       },
@@ -5095,7 +4522,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 4.412,
           "odds": {
             "Home": 3.4,
@@ -5107,7 +4534,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2755.0,
+          "ageSec": 3311.411,
           "overroundPercent": 1.141,
           "odds": {
             "Home": 3.4,
@@ -5119,7 +4546,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 395.0,
+          "ageSec": 951.411,
           "overroundPercent": 1.141,
           "odds": {
             "Home": 3.4,
@@ -5128,16 +4555,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 2.231,
       "averageOdds": {
@@ -5155,6 +4581,7 @@
         "Draw": 24.46,
         "Away": 46.764
       },
+      "excludedStaleBookmakerCount": 69,
       "providerIds": {
         "dino": "e10e9448d205f5b9cc925d8c7fd0e644"
       },
@@ -5189,7 +4616,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 679.0,
+          "ageSec": 1235.411,
           "overroundPercent": 0.488,
           "odds": {
             "Home": 1.19,
@@ -5201,7 +4628,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2773.0,
+          "ageSec": 3329.411,
           "overroundPercent": 0.284,
           "odds": {
             "Home": 1.19,
@@ -5210,16 +4637,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 70,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 0.386,
       "averageOdds": {
@@ -5237,6 +4663,7 @@
         "Draw": 10.063,
         "Away": 6.226
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "e50d840e7bc1ab35b775b94cb8113738"
       },
@@ -5271,7 +4698,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 751.0,
+          "ageSec": 1307.411,
           "overroundPercent": 2.343,
           "odds": {
             "Home": 2.24,
@@ -5283,7 +4710,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 797.0,
+          "ageSec": 1353.411,
           "overroundPercent": 3.592,
           "odds": {
             "Home": 2.22,
@@ -5292,16 +4719,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 2.968,
       "averageOdds": {
@@ -5319,6 +4745,7 @@
         "Draw": 26.792,
         "Away": 29.656
       },
+      "excludedStaleBookmakerCount": 69,
       "providerIds": {
         "dino": "b14a5ce1d033edf5acd2512773a7053d"
       },
@@ -5353,7 +4780,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1218.0,
+          "ageSec": 1774.411,
           "overroundPercent": 1.163,
           "odds": {
             "Home": 1.62,
@@ -5365,7 +4792,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 1037.0,
+          "ageSec": 1593.411,
           "overroundPercent": 1.163,
           "odds": {
             "Home": 1.62,
@@ -5377,7 +4804,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 1326.0,
+          "ageSec": 1882.411,
           "overroundPercent": 4.087,
           "odds": {
             "Home": 1.613,
@@ -5386,16 +4813,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 68,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 2.137,
       "averageOdds": {
@@ -5413,6 +4839,7 @@
         "Draw": 23.677,
         "Away": 15.79
       },
+      "excludedStaleBookmakerCount": 68,
       "providerIds": {
         "dino": "3c667cd9aa3e7f4629ea74d5ba831936"
       },
@@ -5447,7 +4874,7 @@
           "identity": "id:tipico_de",
           "bookmakerId": "tipico_de",
           "bookmaker": "Tipico",
-          "ageSec": 356.0,
+          "ageSec": 912.411,
           "overroundPercent": 6.783,
           "odds": {
             "Home": 2.8,
@@ -5456,16 +4883,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 50,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 6.783,
       "averageOdds": {
@@ -5483,6 +4909,7 @@
         "Draw": 31.216,
         "Away": 35.339
       },
+      "excludedStaleBookmakerCount": 50,
       "providerIds": {
         "dino": "d4e8e745c1d9e30255eb62ce63194885"
       },
@@ -5517,7 +4944,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 1428.0,
+          "ageSec": 1984.411,
           "overroundPercent": 5.476,
           "odds": {
             "Home": 3.38,
@@ -5526,16 +4953,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 20,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 5.476,
       "averageOdds": {
@@ -5553,6 +4979,7 @@
         "Draw": 25.015,
         "Away": 46.935
       },
+      "excludedStaleBookmakerCount": 20,
       "providerIds": {
         "dino": "afb1899ac9a6d263e8df61d487316035"
       },
@@ -5587,7 +5014,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 396.0,
+          "ageSec": 952.411,
           "overroundPercent": 5.918,
           "odds": {
             "Home": 2.26,
@@ -5599,7 +5026,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 361.0,
+          "ageSec": 917.411,
           "overroundPercent": 5.918,
           "odds": {
             "Home": 2.26,
@@ -5611,7 +5038,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 1377.0,
+          "ageSec": 1933.411,
           "overroundPercent": 0.65,
           "odds": {
             "Home": 2.36,
@@ -5623,7 +5050,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 421.0,
+          "ageSec": 977.411,
           "overroundPercent": 5.918,
           "odds": {
             "Home": 2.26,
@@ -5632,16 +5059,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 68,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 4.601,
       "averageOdds": {
         "Home": 2.285,
@@ -5658,6 +5083,7 @@
         "Draw": 30.604,
         "Away": 27.54
       },
+      "excludedStaleBookmakerCount": 68,
       "providerIds": {
         "dino": "9d3cba9f6f8f8d9033bedfee702c6f16"
       },
@@ -5686,25 +5112,13 @@
       "awayTeam": "Eyupspor",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 2,
+      "bookmakerCount": 1,
       "bookmakerEvidence": [
         {
           "identity": "id:bwin_de",
           "bookmakerId": "bwin_de",
           "bookmaker": "bwin Germany",
-          "ageSec": 2839.0,
-          "overroundPercent": 6.481,
-          "odds": {
-            "Home": 1.44,
-            "Draw": 4.5,
-            "Away": 6.75
-          }
-        },
-        {
-          "identity": "id:sportingbet_de",
-          "bookmakerId": "sportingbet_de",
-          "bookmaker": "Sportingbet",
-          "ageSec": 3044.0,
+          "ageSec": 3395.411,
           "overroundPercent": 6.481,
           "odds": {
             "Home": 1.44,
@@ -5713,16 +5127,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 49,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "limited",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 6.481,
       "averageOdds": {
@@ -5740,6 +5153,7 @@
         "Draw": 20.87,
         "Away": 13.913
       },
+      "excludedStaleBookmakerCount": 50,
       "providerIds": {
         "dino": "bf1a64c52c6b398a3e3ba354982303e6"
       },
@@ -5768,13 +5182,13 @@
       "awayTeam": "Elche",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 3,
+      "bookmakerCount": 2,
       "bookmakerEvidence": [
         {
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1460.0,
+          "ageSec": 2016.411,
           "overroundPercent": 1.292,
           "odds": {
             "Home": 2.02,
@@ -5786,19 +5200,7 @@
           "identity": "id:bwin_de",
           "bookmakerId": "bwin_de",
           "bookmaker": "bwin Germany",
-          "ageSec": 2839.0,
-          "overroundPercent": 5.97,
-          "odds": {
-            "Home": 2.05,
-            "Draw": 3.4,
-            "Away": 3.6
-          }
-        },
-        {
-          "identity": "id:sportingbet_de",
-          "bookmakerId": "sportingbet_de",
-          "bookmaker": "Sportingbet",
-          "ageSec": 3044.0,
+          "ageSec": 3395.411,
           "overroundPercent": 5.97,
           "odds": {
             "Home": 2.05,
@@ -5807,33 +5209,33 @@
           }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 4.411,
+      "averageBookmakerOverroundPercent": 3.631,
       "averageOdds": {
-        "Home": 2.04,
-        "Draw": 3.4833,
-        "Away": 3.7667
+        "Home": 2.035,
+        "Draw": 3.525,
+        "Away": 3.85
       },
       "fairOdds": {
-        "Home": 2.1286,
-        "Draw": 3.6338,
-        "Away": 3.9213
+        "Home": 2.1074,
+        "Draw": 3.6495,
+        "Away": 3.9768
       },
       "marketProbabilitiesPercent": {
-        "Home": 46.979,
-        "Draw": 27.519,
-        "Away": 25.502
+        "Home": 47.453,
+        "Draw": 27.401,
+        "Away": 25.146
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "2c3ef14dedd0c1674bbe176fb006c0dd"
       },
@@ -5862,60 +5264,48 @@
       "awayTeam": "Samsunspor",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 2,
+      "bookmakerCount": 1,
       "bookmakerEvidence": [
         {
           "identity": "id:bwin_de",
           "bookmakerId": "bwin_de",
           "bookmaker": "bwin Germany",
-          "ageSec": 2839.0,
+          "ageSec": 3395.411,
           "overroundPercent": 5.621,
           "odds": {
             "Home": 1.26,
             "Draw": 6.25,
             "Away": 9.75
           }
-        },
-        {
-          "identity": "id:sportingbet_de",
-          "bookmakerId": "sportingbet_de",
-          "bookmaker": "Sportingbet",
-          "ageSec": 3044.0,
-          "overroundPercent": 6.558,
-          "odds": {
-            "Home": 1.26,
-            "Draw": 6.0,
-            "Away": 9.5
-          }
         }
       ],
-      "staleBookmakerCount": 50,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "limited",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 6.09,
+      "averageBookmakerOverroundPercent": 5.621,
       "averageOdds": {
         "Home": 1.26,
-        "Draw": 6.125,
-        "Away": 9.625
+        "Draw": 6.25,
+        "Away": 9.75
       },
       "fairOdds": {
-        "Home": 1.3367,
-        "Draw": 6.4958,
-        "Away": 10.2098
+        "Home": 1.3308,
+        "Draw": 6.6013,
+        "Away": 10.2981
       },
       "marketProbabilitiesPercent": {
-        "Home": 74.811,
-        "Draw": 15.395,
-        "Away": 9.795
+        "Home": 75.141,
+        "Draw": 15.148,
+        "Away": 9.711
       },
+      "excludedStaleBookmakerCount": 51,
       "providerIds": {
         "dino": "43f8e6be1f8429ccecfb52c32e3f12e1"
       },
@@ -5936,76 +5326,6 @@
       "competitionType": "domestic"
     },
     {
-      "fixtureId": 114031653633453702,
-      "provider": "DinoMarkets",
-      "competition": "Norwegian Eliteserien",
-      "kickoff": "2026-12-06T13:30:00Z",
-      "homeTeam": "Sarpsborg FK",
-      "awayTeam": "Brann",
-      "marketId": 1,
-      "market": "Match Winner",
-      "bookmakerCount": 1,
-      "bookmakerEvidence": [
-        {
-          "identity": "id:sportingbet_de",
-          "bookmakerId": "sportingbet_de",
-          "bookmaker": "Sportingbet",
-          "ageSec": 3044.0,
-          "overroundPercent": 7.867,
-          "odds": {
-            "Home": 2.15,
-            "Draw": 3.9,
-            "Away": 2.8
-          }
-        }
-      ],
-      "staleBookmakerCount": 49,
-      "highOverroundBookmakerCount": 0,
-      "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "insufficient",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 7.867,
-      "averageOdds": {
-        "Home": 2.15,
-        "Draw": 3.9,
-        "Away": 2.8
-      },
-      "fairOdds": {
-        "Home": 2.3191,
-        "Draw": 4.2068,
-        "Away": 3.0203
-      },
-      "marketProbabilitiesPercent": {
-        "Home": 43.119,
-        "Draw": 23.771,
-        "Away": 33.11
-      },
-      "providerIds": {
-        "dino": "7ea0e36eefd56fd9dcf9326dd91f619b"
-      },
-      "binding": {
-        "status": "matched",
-        "matchReason": "single_provider_event_identity",
-        "dinoSnapshot": {
-          "provider": "DinoMarkets",
-          "fixtureId": "7ea0e36eefd56fd9dcf9326dd91f619b",
-          "homeTeam": "Sarpsborg FK",
-          "awayTeam": "Brann",
-          "startTime": "2026-12-06T13:30:00Z"
-        }
-      },
-      "league": "norway_eliteserien",
-      "leagueTier": 1,
-      "gender": "male",
-      "competitionType": "domestic"
-    },
-    {
       "fixtureId": 473093085876286416,
       "provider": "DinoMarkets",
       "competition": "Eredivisie",
@@ -6020,7 +5340,7 @@
           "identity": "id:leovegas_nl",
           "bookmakerId": "leovegas_nl",
           "bookmaker": "LeoVegas NL",
-          "ageSec": 130.0,
+          "ageSec": 686.411,
           "overroundPercent": 2.421,
           "odds": {
             "Home": 5.5,
@@ -6029,16 +5349,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 65,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 4,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 2.421,
       "averageOdds": {
@@ -6056,6 +5375,7 @@
         "Draw": 21.225,
         "Away": 61.023
       },
+      "excludedStaleBookmakerCount": 65,
       "providerIds": {
         "dino": "0ada53b2e930e2c38adc5455de1a90bf"
       },
@@ -6084,60 +5404,48 @@
       "awayTeam": "FC Utrecht",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 2,
+      "bookmakerCount": 1,
       "bookmakerEvidence": [
         {
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 516.0,
+          "ageSec": 1072.411,
           "overroundPercent": 2.101,
           "odds": {
             "Home": 1.36,
             "Draw": 6.0,
             "Away": 8.4
           }
-        },
-        {
-          "identity": "id:sportingbet_de",
-          "bookmakerId": "sportingbet_de",
-          "bookmaker": "Sportingbet",
-          "ageSec": 3044.0,
-          "overroundPercent": 5.811,
-          "odds": {
-            "Home": 1.34,
-            "Draw": 5.75,
-            "Away": 7.25
-          }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "limited",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
-      "averageBookmakerOverroundPercent": 3.956,
+      "averageBookmakerOverroundPercent": 2.101,
       "averageOdds": {
-        "Home": 1.35,
-        "Draw": 5.875,
-        "Away": 7.825
+        "Home": 1.36,
+        "Draw": 6.0,
+        "Away": 8.4
       },
       "fairOdds": {
-        "Home": 1.4031,
-        "Draw": 6.105,
-        "Away": 8.0987
+        "Home": 1.3886,
+        "Draw": 6.1261,
+        "Away": 8.5765
       },
       "marketProbabilitiesPercent": {
-        "Home": 71.272,
-        "Draw": 16.38,
-        "Away": 12.348
+        "Home": 72.016,
+        "Draw": 16.324,
+        "Away": 11.66
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "35c8a2b524bebb62ba80f634f9c0cf18"
       },
@@ -6172,7 +5480,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 4.194,
           "odds": {
             "Home": 1.82,
@@ -6184,7 +5492,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2208.0,
+          "ageSec": 2764.411,
           "overroundPercent": 0.727,
           "odds": {
             "Home": 1.87,
@@ -6196,7 +5504,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 2284.0,
+          "ageSec": 2840.411,
           "overroundPercent": 0.727,
           "odds": {
             "Home": 1.87,
@@ -6205,16 +5513,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 68,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 1.882,
       "averageOdds": {
@@ -6232,6 +5539,7 @@
         "Draw": 25.837,
         "Away": 21.191
       },
+      "excludedStaleBookmakerCount": 68,
       "providerIds": {
         "dino": "983a28ce34a29644287b2e07d375c207"
       },
@@ -6266,7 +5574,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 1571.0,
+          "ageSec": 2127.411,
           "overroundPercent": 6.122,
           "odds": {
             "Home": 2.36,
@@ -6278,7 +5586,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 3.864,
           "odds": {
             "Home": 2.37,
@@ -6290,7 +5598,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 722.0,
+          "ageSec": 1278.411,
           "overroundPercent": 1.219,
           "odds": {
             "Home": 2.44,
@@ -6302,7 +5610,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 1536.0,
+          "ageSec": 2092.411,
           "overroundPercent": 6.122,
           "odds": {
             "Home": 2.36,
@@ -6314,7 +5622,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 808.0,
+          "ageSec": 1364.411,
           "overroundPercent": 0.738,
           "odds": {
             "Home": 2.44,
@@ -6326,7 +5634,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 1578.0,
+          "ageSec": 2134.411,
           "overroundPercent": 6.122,
           "odds": {
             "Home": 2.36,
@@ -6335,16 +5643,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 65,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 4.031,
       "averageOdds": {
         "Home": 2.3883,
@@ -6361,6 +5667,7 @@
         "Draw": 28.352,
         "Away": 31.384
       },
+      "excludedStaleBookmakerCount": 65,
       "providerIds": {
         "dino": "eb771f3bff8d061666ff3688c9664ccb"
       },
@@ -6395,7 +5702,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1288.0,
+          "ageSec": 1844.411,
           "overroundPercent": 4.27,
           "odds": {
             "Home": 4.9,
@@ -6404,16 +5711,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 73,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 4.27,
       "averageOdds": {
@@ -6431,6 +5737,7 @@
         "Draw": 22.303,
         "Away": 58.124
       },
+      "excludedStaleBookmakerCount": 73,
       "providerIds": {
         "dino": "8db44e2db0a02ad2720d9024dbf88b44"
       },
@@ -6465,7 +5772,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 757.0,
+          "ageSec": 1313.411,
           "overroundPercent": 0.941,
           "odds": {
             "Home": 5.8,
@@ -6477,7 +5784,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 886.0,
+          "ageSec": 1442.411,
           "overroundPercent": 0.941,
           "odds": {
             "Home": 5.8,
@@ -6486,16 +5793,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 71,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 0.941,
       "averageOdds": {
@@ -6513,6 +5819,7 @@
         "Draw": 20.218,
         "Away": 62.701
       },
+      "excludedStaleBookmakerCount": 71,
       "providerIds": {
         "dino": "c2faa4783ec71a30e3e9bc519d7db41a"
       },
@@ -6547,7 +5854,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 715.0,
+          "ageSec": 1271.411,
           "overroundPercent": 2.62,
           "odds": {
             "Home": 2.98,
@@ -6559,7 +5866,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 416.0,
+          "ageSec": 972.411,
           "overroundPercent": 6.017,
           "odds": {
             "Home": 2.8,
@@ -6571,7 +5878,7 @@
           "identity": "id:vave",
           "bookmakerId": "vave",
           "bookmaker": "Vave",
-          "ageSec": 530.0,
+          "ageSec": 1086.411,
           "overroundPercent": 6.017,
           "odds": {
             "Home": 2.8,
@@ -6580,16 +5887,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 69,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 4.885,
       "averageOdds": {
@@ -6607,6 +5913,7 @@
         "Draw": 28.899,
         "Away": 37.743
       },
+      "excludedStaleBookmakerCount": 69,
       "providerIds": {
         "dino": "8fb9ff2f3e3437f75abaf1b451ad0f7c"
       },
@@ -6627,76 +5934,6 @@
       "competitionType": "domestic"
     },
     {
-      "fixtureId": 348178821746045665,
-      "provider": "DinoMarkets",
-      "competition": "Swiss Super League",
-      "kickoff": "2026-12-06T15:30:00Z",
-      "homeTeam": "St. Gallen",
-      "awayTeam": "Grasshopper Club Zurich",
-      "marketId": 1,
-      "market": "Match Winner",
-      "bookmakerCount": 1,
-      "bookmakerEvidence": [
-        {
-          "identity": "id:tipico_de",
-          "bookmakerId": "tipico_de",
-          "bookmaker": "Tipico",
-          "ageSec": 3463.0,
-          "overroundPercent": 6.923,
-          "odds": {
-            "Home": 1.3,
-            "Draw": 6.0,
-            "Away": 7.5
-          }
-        }
-      ],
-      "staleBookmakerCount": 24,
-      "highOverroundBookmakerCount": 0,
-      "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
-      "dataQuality": "insufficient",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 6.923,
-      "averageOdds": {
-        "Home": 1.3,
-        "Draw": 6.0,
-        "Away": 7.5
-      },
-      "fairOdds": {
-        "Home": 1.39,
-        "Draw": 6.4154,
-        "Away": 8.0192
-      },
-      "marketProbabilitiesPercent": {
-        "Home": 71.942,
-        "Draw": 15.588,
-        "Away": 12.47
-      },
-      "providerIds": {
-        "dino": "996e05ee63aca50a8baff9e5ff9a44c5"
-      },
-      "binding": {
-        "status": "matched",
-        "matchReason": "single_provider_event_identity",
-        "dinoSnapshot": {
-          "provider": "DinoMarkets",
-          "fixtureId": "996e05ee63aca50a8baff9e5ff9a44c5",
-          "homeTeam": "St. Gallen",
-          "awayTeam": "Grasshopper Club Zurich",
-          "startTime": "2026-12-06T15:30:00Z"
-        }
-      },
-      "league": "switzerland_superleague",
-      "leagueTier": 1,
-      "gender": "male",
-      "competitionType": "domestic"
-    },
-    {
       "fixtureId": 148225197318006152,
       "provider": "DinoMarkets",
       "competition": "Bundesliga",
@@ -6711,7 +5948,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1288.0,
+          "ageSec": 1844.411,
           "overroundPercent": 4.225,
           "odds": {
             "Home": 3.6,
@@ -6720,16 +5957,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 72,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 4.225,
       "averageOdds": {
@@ -6747,6 +5983,7 @@
         "Draw": 22.313,
         "Away": 51.035
       },
+      "excludedStaleBookmakerCount": 72,
       "providerIds": {
         "dino": "297edf40ac0c77f26bb66837730d5322"
       },
@@ -6775,13 +6012,13 @@
       "awayTeam": "Arsenal",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 7,
+      "bookmakerCount": 6,
       "bookmakerEvidence": [
         {
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 590.0,
+          "ageSec": 1146.411,
           "overroundPercent": 5.957,
           "odds": {
             "Home": 3.85,
@@ -6793,7 +6030,7 @@
           "identity": "id:betcity_ru",
           "bookmakerId": "betcity_ru",
           "bookmaker": "Betcity",
-          "ageSec": 1289.0,
+          "ageSec": 1845.411,
           "overroundPercent": 3.539,
           "odds": {
             "Home": 4.0,
@@ -6805,7 +6042,7 @@
           "identity": "id:fortuna_cz",
           "bookmakerId": "fortuna_cz",
           "bookmaker": "Fortuna Czechia",
-          "ageSec": 2363.0,
+          "ageSec": 2919.411,
           "overroundPercent": 4.904,
           "odds": {
             "Home": 3.85,
@@ -6817,7 +6054,7 @@
           "identity": "id:fortuna_sk",
           "bookmakerId": "fortuna_sk",
           "bookmaker": "Fortuna Slovakia",
-          "ageSec": 2324.0,
+          "ageSec": 2880.411,
           "overroundPercent": 3.734,
           "odds": {
             "Home": 3.95,
@@ -6829,7 +6066,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 621.0,
+          "ageSec": 1177.411,
           "overroundPercent": 5.957,
           "odds": {
             "Home": 3.85,
@@ -6841,53 +6078,40 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 421.0,
+          "ageSec": 977.411,
           "overroundPercent": 5.957,
           "odds": {
             "Home": 3.85,
             "Draw": 3.55,
             "Away": 1.93
           }
-        },
-        {
-          "identity": "id:vave",
-          "bookmakerId": "vave",
-          "bookmaker": "Vave",
-          "ageSec": 3494.0,
-          "overroundPercent": 5.968,
-          "odds": {
-            "Home": 3.96,
-            "Draw": 3.46,
-            "Away": 1.93
-          }
         }
       ],
-      "staleBookmakerCount": 64,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
-      "averageBookmakerOverroundPercent": 5.145,
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 5.008,
       "averageOdds": {
-        "Home": 3.9014,
-        "Draw": 3.5586,
-        "Away": 1.9457
+        "Home": 3.8917,
+        "Draw": 3.575,
+        "Away": 1.9483
       },
       "fairOdds": {
-        "Home": 4.1012,
-        "Draw": 3.7409,
-        "Away": 2.0456
+        "Home": 4.0858,
+        "Draw": 3.7536,
+        "Away": 2.0457
       },
       "marketProbabilitiesPercent": {
-        "Home": 24.383,
-        "Draw": 26.732,
-        "Away": 48.885
+        "Home": 24.475,
+        "Draw": 26.641,
+        "Away": 48.883
       },
+      "excludedStaleBookmakerCount": 65,
       "providerIds": {
         "dino": "f591422a4328cf5278d5ac91834f5ac7"
       },
@@ -6922,7 +6146,7 @@
           "identity": "id:20bet",
           "bookmakerId": "20bet",
           "bookmaker": "20Bet",
-          "ageSec": 526.0,
+          "ageSec": 1082.411,
           "overroundPercent": 5.893,
           "odds": {
             "Home": 2.49,
@@ -6934,7 +6158,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2282.0,
+          "ageSec": 2838.411,
           "overroundPercent": 0.221,
           "odds": {
             "Home": 2.7,
@@ -6946,7 +6170,7 @@
           "identity": "id:ivibet",
           "bookmakerId": "ivibet",
           "bookmaker": "Ivibet",
-          "ageSec": 556.0,
+          "ageSec": 1112.411,
           "overroundPercent": 5.893,
           "odds": {
             "Home": 2.49,
@@ -6958,7 +6182,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 1957.0,
+          "ageSec": 2513.411,
           "overroundPercent": 0.221,
           "odds": {
             "Home": 2.7,
@@ -6970,7 +6194,7 @@
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 2925.0,
+          "ageSec": 3481.411,
           "overroundPercent": 3.011,
           "odds": {
             "Home": 2.6,
@@ -6982,7 +6206,7 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 421.0,
+          "ageSec": 977.411,
           "overroundPercent": 5.893,
           "odds": {
             "Home": 2.49,
@@ -6991,16 +6215,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 66,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 3.522,
       "averageOdds": {
         "Home": 2.5783,
@@ -7017,6 +6239,7 @@
         "Draw": 32.909,
         "Away": 29.587
       },
+      "excludedStaleBookmakerCount": 66,
       "providerIds": {
         "dino": "031ac5a3f72ba1b75e2b878b2f3274df"
       },
@@ -7051,7 +6274,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 515.0,
+          "ageSec": 1071.411,
           "overroundPercent": 3.078,
           "odds": {
             "Home": 3.5,
@@ -7063,7 +6286,7 @@
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 634.0,
+          "ageSec": 1190.411,
           "overroundPercent": 3.078,
           "odds": {
             "Home": 3.5,
@@ -7072,16 +6295,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 70,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "limited",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 3.078,
       "averageOdds": {
@@ -7099,6 +6321,7 @@
         "Draw": 26.948,
         "Away": 45.334
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "5d1717e0035ae53766dd8f83bcb779aa"
       },
@@ -7133,7 +6356,7 @@
           "identity": "id:betmgm_nl",
           "bookmakerId": "betmgm_nl",
           "bookmaker": "BetMGM NL",
-          "ageSec": 2702.0,
+          "ageSec": 3258.411,
           "overroundPercent": 6.662,
           "odds": {
             "Home": 1.89,
@@ -7145,7 +6368,7 @@
           "identity": "id:betnation_nl",
           "bookmakerId": "betnation_nl",
           "bookmaker": "BetNation",
-          "ageSec": 2721.0,
+          "ageSec": 3277.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7157,7 +6380,7 @@
           "identity": "id:jacks_nl",
           "bookmakerId": "jacks_nl",
           "bookmaker": "Jack's NL",
-          "ageSec": 2701.0,
+          "ageSec": 3257.411,
           "overroundPercent": 6.662,
           "odds": {
             "Home": 1.89,
@@ -7169,7 +6392,7 @@
           "identity": "id:leovegas_nl",
           "bookmakerId": "leovegas_nl",
           "bookmaker": "LeoVegas NL",
-          "ageSec": 2651.0,
+          "ageSec": 3207.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7181,7 +6404,7 @@
           "identity": "id:leovegas_se",
           "bookmakerId": "leovegas_se",
           "bookmaker": "LeoVegas SE",
-          "ageSec": 2736.0,
+          "ageSec": 3292.411,
           "overroundPercent": 2.598,
           "odds": {
             "Home": 1.95,
@@ -7193,7 +6416,7 @@
           "identity": "id:paf",
           "bookmakerId": "paf",
           "bookmaker": "Paf",
-          "ageSec": 2703.0,
+          "ageSec": 3259.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7205,7 +6428,7 @@
           "identity": "id:paf_se",
           "bookmakerId": "paf_se",
           "bookmaker": "Paf SE",
-          "ageSec": 2702.0,
+          "ageSec": 3258.411,
           "overroundPercent": 5.67,
           "odds": {
             "Home": 1.9,
@@ -7217,7 +6440,7 @@
           "identity": "id:sport888",
           "bookmakerId": "sport888",
           "bookmaker": "888sport IT",
-          "ageSec": 2597.0,
+          "ageSec": 3153.411,
           "overroundPercent": 6.662,
           "odds": {
             "Home": 1.89,
@@ -7229,7 +6452,7 @@
           "identity": "id:unibet_be",
           "bookmakerId": "unibet_be",
           "bookmaker": "Unibet BE",
-          "ageSec": 2702.0,
+          "ageSec": 3258.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7241,7 +6464,7 @@
           "identity": "id:unibet_dk",
           "bookmakerId": "unibet_dk",
           "bookmaker": "Unibet DK",
-          "ageSec": 2746.0,
+          "ageSec": 3302.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7253,7 +6476,7 @@
           "identity": "id:unibet_eu",
           "bookmakerId": "unibet_eu",
           "bookmaker": "Unibet",
-          "ageSec": 2746.0,
+          "ageSec": 3302.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7265,7 +6488,7 @@
           "identity": "id:unibet_fi",
           "bookmakerId": "unibet_fi",
           "bookmaker": "Unibet Finland",
-          "ageSec": 2721.0,
+          "ageSec": 3277.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7277,7 +6500,7 @@
           "identity": "id:unibet_nl",
           "bookmakerId": "unibet_nl",
           "bookmaker": "Unibet NL",
-          "ageSec": 2596.0,
+          "ageSec": 3152.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7289,7 +6512,7 @@
           "identity": "id:unibet_ro",
           "bookmakerId": "unibet_ro",
           "bookmaker": "Unibet RO",
-          "ageSec": 2702.0,
+          "ageSec": 3258.411,
           "overroundPercent": 7.285,
           "odds": {
             "Home": 1.88,
@@ -7301,7 +6524,7 @@
           "identity": "id:unibet_se",
           "bookmakerId": "unibet_se",
           "bookmaker": "Unibet SE",
-          "ageSec": 2596.0,
+          "ageSec": 3152.411,
           "overroundPercent": 2.598,
           "odds": {
             "Home": 1.95,
@@ -7310,16 +6533,14 @@
           }
         }
       ],
-      "staleBookmakerCount": 51,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 5,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "adequate",
-      "recommendationEligible": false,
-      "recommendationIneligibilityReasons": [
-        "stale_bookmakers_present"
-      ],
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
       "averageBookmakerOverroundPercent": 6.428,
       "averageOdds": {
         "Home": 1.8927,
@@ -7336,6 +6557,7 @@
         "Draw": 24.454,
         "Away": 25.892
       },
+      "excludedStaleBookmakerCount": 51,
       "providerIds": {
         "dino": "f52b23077d1d3a5e9a65b75fbfdacf1e"
       },
@@ -7370,7 +6592,7 @@
           "identity": "id:betfair_ex_eu",
           "bookmakerId": "betfair_ex_eu",
           "bookmaker": "Betfair Exchange",
-          "ageSec": 398.0,
+          "ageSec": 954.411,
           "overroundPercent": 3.307,
           "odds": {
             "Home": 2.02,
@@ -7379,16 +6601,15 @@
           }
         }
       ],
-      "staleBookmakerCount": 70,
+      "staleBookmakerCount": 0,
       "highOverroundBookmakerCount": 0,
       "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "partial",
+      "responseDelaySec": 556.411,
+      "freshnessStatus": "fresh",
       "dataQuality": "insufficient",
       "recommendationEligible": false,
       "recommendationIneligibilityReasons": [
-        "fewer_than_4_fresh_bookmakers",
-        "stale_bookmakers_present"
+        "fewer_than_4_fresh_bookmakers"
       ],
       "averageBookmakerOverroundPercent": 3.307,
       "averageOdds": {
@@ -7406,6 +6627,7 @@
         "Draw": 28.47,
         "Away": 23.609
       },
+      "excludedStaleBookmakerCount": 70,
       "providerIds": {
         "dino": "aba661b0c602a3553427ec30795e9166"
       },
@@ -7427,10 +6649,23 @@
     }
   ],
   "provider": "DinoMarkets",
+  "rawFixtureCount": 99,
+  "bookmakerFreshnessPolicy": {
+    "maxAgeSeconds": 3600,
+    "staleQuotesExcludedFromConsensus": 5472,
+    "rawSnapshotPreservesExcludedQuotes": true,
+    "unknownAgeQuotesRetainedAndBlocked": true
+  },
   "sourceFreshness": {
     "generatedAt": "2026-12-04T23:53:45+00:00",
-    "sourceAgeSeconds": -16.043,
+    "sourceAgeSeconds": 556.411,
     "maxSourceAgeSeconds": 600
   },
-  "providerRequestsMade": 0
+  "providerRequestsMade": 0,
+  "reprocessing": {
+    "mode": "offline_raw_snapshot_rebuild",
+    "sourceFetchedAt": "2026-12-04T23:53:28+00:00",
+    "rawSnapshotAgeSeconds": 556.411,
+    "providerRequestsMade": 0
+  }
 }
