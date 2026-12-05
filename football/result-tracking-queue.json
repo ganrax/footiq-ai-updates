@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "result_tracking_queue",
   "provider": "DataSportsAPI",
-  "generatedAt": "2026-12-05T07:59:46.137688+00:00",
+  "generatedAt": "2026-12-05T11:27:45.909882+00:00",
   "maxFixturesPerRun": 10,
   "candidateFixtureCount": 0,
   "selectedFixtureCount": 0,

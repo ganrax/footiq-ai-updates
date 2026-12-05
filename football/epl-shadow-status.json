@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "feedType": "footiq-ai-epl-shadow-status",
+  "provider": "FootIQ-AI",
+  "generatedAt": "2026-12-05T11:27:46.146011+00:00",
+  "status": "waiting_for_history",
+  "nextStep": "Töltsd be a 2022, 2023 és 2024-es teljes angol Premier League szezont (szezononként 380 lezárt mérkőzés).",
+  "checks": {
+    "historicalData": {
+      "status": "blocked",
+      "reason": "file_missing",
+      "expectedSeasons": [
+        2022,
+        2023,
+        2024
+      ],
+      "seasonFixtureCounts": {},
+      "fixtureCount": 0,
+      "expectedFixtureCount": 1140
+    },
+    "fixtureSource": {
+      "status": "blocked",
+      "reason": "stale_or_future_timestamp",
+      "fixtureCount": 5781,
+      "ageSeconds": 108562.1,
+      "generatedAt": "2026-12-04T05:18:24+00:00"
+    },
+    "marketSource": {
+      "status": "blocked",
+      "reason": "stale_or_future_timestamp",
+      "fixtureCount": 64,
+      "ageSeconds": 12535.1,
+      "generatedAt": "2026-12-05T08:58:51+01:00"
+    },
+    "shadowArchive": {
+      "status": "waiting_for_predictions",
+      "reason": "archive_empty",
+      "snapshotCount": 0,
+      "forecastObservationCount": 0,
+      "uniqueFixtureCount": 0
+    },
+    "results": {
+      "status": "empty",
+      "reason": "results_store_empty",
+      "fixtureCount": 0,
+      "finishedCount": 0,
+      "pendingCount": 0,
+      "canceledCount": 0,
+      "awardedCount": 0
+    },
+    "evaluation": {
+      "status": "not_run",
+      "reason": "evaluation_report_missing",
+      "scoredFixtureCount": 0
+    }
+  },
+  "providerRequestsMade": 0,
+  "productionApproved": false,
+  "recommendationsGenerated": false,
+  "betsPlaced": false,
+  "note": "Fejlesztési/kiértékelési állapotjelentés. Nem modelljóváhagyás, nem fogadási ajánlás."
+}
