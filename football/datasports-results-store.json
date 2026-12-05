@@ -3,5 +3,14 @@
   "provider": "DataSportsAPI",
   "sport": "football",
   "fixtureCount": 0,
-  "results": []
+  "results": [],
+  "mergedAt": "2026-12-05T07:59:46.145640+00:00",
+  "mergeSummary": {
+    "existingFixtureCount": 0,
+    "incomingFixtureCount": 0,
+    "updatedFixtureCount": 0,
+    "retainedTerminalFixtureCount": 0,
+    "totalFixtureCount": 0
+  },
+  "mergePolicy": "new_terminal_results_replace_previous; pending_never_overwrites_terminal"
 }

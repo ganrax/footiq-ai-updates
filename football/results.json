@@ -2,13 +2,22 @@
   "feedType": "footiq-ai-result-tracking-feed",
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
-  "generatedAt": "2026-12-05T07:53:30.946615+00:00",
+  "generatedAt": "2026-12-05T07:59:46.137688+00:00",
   "results": {
     "schemaVersion": 1,
     "provider": "DataSportsAPI",
     "sport": "football",
     "fixtureCount": 0,
-    "results": []
+    "results": [],
+    "mergedAt": "2026-12-05T07:59:46.145640+00:00",
+    "mergeSummary": {
+      "existingFixtureCount": 0,
+      "incomingFixtureCount": 0,
+      "updatedFixtureCount": 0,
+      "retainedTerminalFixtureCount": 0,
+      "totalFixtureCount": 0
+    },
+    "mergePolicy": "new_terminal_results_replace_previous; pending_never_overwrites_terminal"
   },
   "settlement": {
     "schemaVersion": 1,
@@ -16,7 +25,7 @@
     "provider": "DataSportsAPI",
     "settlementBasis": "verified_90_minute_football_result",
     "resultsSnapshotId": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "archiveSnapshotCount": 1,
+    "archiveSnapshotCount": 2,
     "recommendationCount": 0,
     "summary": {
       "won": 0,
@@ -30,6 +39,20 @@
       {
         "snapshotId": "6b196d18c6e0ce769e3162797e7513ff047390919a2ed842d0ac1f1de0bf2ea4",
         "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+        "recommendationCount": 0,
+        "summary": {
+          "won": 0,
+          "lost": 0,
+          "void": 0,
+          "pending": 0,
+          "manual_review": 0,
+          "unsupported": 0
+        },
+        "settlements": []
+      },
+      {
+        "snapshotId": "123b34964649d31b022f3a1dad5e5f3b83c615a637c896d1b16da171005314f8",
+        "generatedAt": "2026-12-05T07:59:46.143091+00:00",
         "recommendationCount": 0,
         "summary": {
           "won": 0,
