@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "reportType": "dino_market_clv_diagnostics",
+  "generatedAt": "2026-12-05T00:08:41+00:00",
+  "provider": "DinoMarkets",
+  "status": "insufficient_data",
+  "archiveCount": 2,
+  "eventSnapshotCount": 48,
+  "pairedFixtureCount": 0,
+  "selectionObservationCount": 0,
+  "meanClvProxyPercent": null,
+  "thresholds": {
+    "earlyMinMinutesToKickoff": 60,
+    "closingMaxMinutesToKickoff": 30,
+    "minFreshBookmakersPerSnapshot": 4,
+    "maxBookmakerAgeSeconds": 3600,
+    "maxResponseAgeSeconds": 600,
+    "maxOverroundPercent": 8.0
+  },
+  "pairs": [],
+  "modelApprovalEvidence": false,
+  "isModelPrediction": false,
+  "isBettingRecommendation": false,
+  "providerRequestsMade": 0,
+  "limitations": [
+    "The CLV proxy compares the best observed early price with the later de-vigged market consensus, not an accepted bookmaker bet ticket.",
+    "Both snapshots must independently pass the fresh four-bookmaker and eight-percent overround gates.",
+    "This report is market-movement diagnostics only; it is not evidence of profitable model performance or approval for SAFE, TOP1 or DUPLAZÓ."
+  ]
+}
