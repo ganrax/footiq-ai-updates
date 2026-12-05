@@ -1,0 +1,4210 @@
+{
+  "model": "shrunk-team-poisson-v1",
+  "matches": 1140,
+  "evaluatedFixtures": 760,
+  "warmupFixtures": 380,
+  "evaluationWindows": [
+    {
+      "trainingFixtureCount": 380,
+      "trainingEndKickoff": "2023-05-28T15:30:00+00:00",
+      "validationKickoff": "2023-08-11T19:00:00+00:00",
+      "validationFixtureIds": [
+        8887742023472885372
+      ]
+    },
+    {
+      "trainingFixtureCount": 381,
+      "trainingEndKickoff": "2023-08-11T19:00:00+00:00",
+      "validationKickoff": "2023-08-12T12:00:00+00:00",
+      "validationFixtureIds": [
+        1796886622999097850
+      ]
+    },
+    {
+      "trainingFixtureCount": 382,
+      "trainingEndKickoff": "2023-08-12T12:00:00+00:00",
+      "validationKickoff": "2023-08-12T14:00:00+00:00",
+      "validationFixtureIds": [
+        225140201972965093,
+        1750121476067877681,
+        2844391986482695965,
+        3776656421886232966
+      ]
+    },
+    {
+      "trainingFixtureCount": 386,
+      "trainingEndKickoff": "2023-08-12T14:00:00+00:00",
+      "validationKickoff": "2023-08-12T16:30:00+00:00",
+      "validationFixtureIds": [
+        8858812819924321380
+      ]
+    },
+    {
+      "trainingFixtureCount": 387,
+      "trainingEndKickoff": "2023-08-12T16:30:00+00:00",
+      "validationKickoff": "2023-08-13T13:00:00+00:00",
+      "validationFixtureIds": [
+        4387212187308773371
+      ]
+    },
+    {
+      "trainingFixtureCount": 388,
+      "trainingEndKickoff": "2023-08-13T13:00:00+00:00",
+      "validationKickoff": "2023-08-13T15:30:00+00:00",
+      "validationFixtureIds": [
+        7529083521648041015
+      ]
+    },
+    {
+      "trainingFixtureCount": 389,
+      "trainingEndKickoff": "2023-08-13T15:30:00+00:00",
+      "validationKickoff": "2023-08-14T19:00:00+00:00",
+      "validationFixtureIds": [
+        1581702642925364473
+      ]
+    },
+    {
+      "trainingFixtureCount": 390,
+      "trainingEndKickoff": "2023-08-14T19:00:00+00:00",
+      "validationKickoff": "2023-08-18T18:45:00+00:00",
+      "validationFixtureIds": [
+        4088933601085625165
+      ]
+    },
+    {
+      "trainingFixtureCount": 391,
+      "trainingEndKickoff": "2023-08-18T18:45:00+00:00",
+      "validationKickoff": "2023-08-19T14:00:00+00:00",
+      "validationFixtureIds": [
+        277978665115976964,
+        1989871919364991233,
+        3038856622403634080
+      ]
+    },
+    {
+      "trainingFixtureCount": 394,
+      "trainingEndKickoff": "2023-08-19T14:00:00+00:00",
+      "validationKickoff": "2023-08-19T16:30:00+00:00",
+      "validationFixtureIds": [
+        6912276935509275002
+      ]
+    },
+    {
+      "trainingFixtureCount": 395,
+      "trainingEndKickoff": "2023-08-19T16:30:00+00:00",
+      "validationKickoff": "2023-08-19T19:00:00+00:00",
+      "validationFixtureIds": [
+        4115140481769177956
+      ]
+    },
+    {
+      "trainingFixtureCount": 396,
+      "trainingEndKickoff": "2023-08-19T19:00:00+00:00",
+      "validationKickoff": "2023-08-20T13:00:00+00:00",
+      "validationFixtureIds": [
+        1988739246483715441
+      ]
+    },
+    {
+      "trainingFixtureCount": 397,
+      "trainingEndKickoff": "2023-08-20T13:00:00+00:00",
+      "validationKickoff": "2023-08-20T15:30:00+00:00",
+      "validationFixtureIds": [
+        1926708499074187582
+      ]
+    },
+    {
+      "trainingFixtureCount": 398,
+      "trainingEndKickoff": "2023-08-20T15:30:00+00:00",
+      "validationKickoff": "2023-08-21T19:00:00+00:00",
+      "validationFixtureIds": [
+        759541535588400863
+      ]
+    },
+    {
+      "trainingFixtureCount": 399,
+      "trainingEndKickoff": "2023-08-21T19:00:00+00:00",
+      "validationKickoff": "2023-08-25T19:00:00+00:00",
+      "validationFixtureIds": [
+        8674148962176180390
+      ]
+    },
+    {
+      "trainingFixtureCount": 400,
+      "trainingEndKickoff": "2023-08-25T19:00:00+00:00",
+      "validationKickoff": "2023-08-26T11:30:00+00:00",
+      "validationFixtureIds": [
+        8121776137517285025
+      ]
+    },
+    {
+      "trainingFixtureCount": 401,
+      "trainingEndKickoff": "2023-08-26T11:30:00+00:00",
+      "validationKickoff": "2023-08-26T14:00:00+00:00",
+      "validationFixtureIds": [
+        4040008100685903167,
+        5287907356860552061,
+        5805044253819545669,
+        6910417290558316073
+      ]
+    },
+    {
+      "trainingFixtureCount": 405,
+      "trainingEndKickoff": "2023-08-26T14:00:00+00:00",
+      "validationKickoff": "2023-08-26T16:30:00+00:00",
+      "validationFixtureIds": [
+        1612506192860567748
+      ]
+    },
+    {
+      "trainingFixtureCount": 406,
+      "trainingEndKickoff": "2023-08-26T16:30:00+00:00",
+      "validationKickoff": "2023-08-27T13:00:00+00:00",
+      "validationFixtureIds": [
+        1692458026400483001,
+        8456281316999857976
+      ]
+    },
+    {
+      "trainingFixtureCount": 408,
+      "trainingEndKickoff": "2023-08-27T13:00:00+00:00",
+      "validationKickoff": "2023-08-27T15:30:00+00:00",
+      "validationFixtureIds": [
+        3336031687004343102
+      ]
+    },
+    {
+      "trainingFixtureCount": 409,
+      "trainingEndKickoff": "2023-08-27T15:30:00+00:00",
+      "validationKickoff": "2023-09-01T19:00:00+00:00",
+      "validationFixtureIds": [
+        2849581323866011104
+      ]
+    },
+    {
+      "trainingFixtureCount": 410,
+      "trainingEndKickoff": "2023-09-01T19:00:00+00:00",
+      "validationKickoff": "2023-09-02T11:30:00+00:00",
+      "validationFixtureIds": [
+        3504956261315492697
+      ]
+    },
+    {
+      "trainingFixtureCount": 411,
+      "trainingEndKickoff": "2023-09-02T11:30:00+00:00",
+      "validationKickoff": "2023-09-02T14:00:00+00:00",
+      "validationFixtureIds": [
+        1286235990585869128,
+        2341781150976769551,
+        3963196513674917698,
+        7572528448166430873
+      ]
+    },
+    {
+      "trainingFixtureCount": 415,
+      "trainingEndKickoff": "2023-09-02T14:00:00+00:00",
+      "validationKickoff": "2023-09-02T16:30:00+00:00",
+      "validationFixtureIds": [
+        6982926551160360391
+      ]
+    },
+    {
+      "trainingFixtureCount": 416,
+      "trainingEndKickoff": "2023-09-02T16:30:00+00:00",
+      "validationKickoff": "2023-09-03T13:00:00+00:00",
+      "validationFixtureIds": [
+        1337626222782715074,
+        3681364057404589037
+      ]
+    },
+    {
+      "trainingFixtureCount": 418,
+      "trainingEndKickoff": "2023-09-03T13:00:00+00:00",
+      "validationKickoff": "2023-09-03T15:30:00+00:00",
+      "validationFixtureIds": [
+        2560892631115381601
+      ]
+    },
+    {
+      "trainingFixtureCount": 419,
+      "trainingEndKickoff": "2023-09-03T15:30:00+00:00",
+      "validationKickoff": "2023-09-16T11:30:00+00:00",
+      "validationFixtureIds": [
+        788088036788772515
+      ]
+    },
+    {
+      "trainingFixtureCount": 420,
+      "trainingEndKickoff": "2023-09-16T11:30:00+00:00",
+      "validationKickoff": "2023-09-16T14:00:00+00:00",
+      "validationFixtureIds": [
+        863601868444922135,
+        3842727763328902759,
+        5255530047236437440,
+        5680534578590236383,
+        8392231636604326094
+      ]
+    },
+    {
+      "trainingFixtureCount": 425,
+      "trainingEndKickoff": "2023-09-16T14:00:00+00:00",
+      "validationKickoff": "2023-09-16T16:30:00+00:00",
+      "validationFixtureIds": [
+        4598267323123909488
+      ]
+    },
+    {
+      "trainingFixtureCount": 426,
+      "trainingEndKickoff": "2023-09-16T16:30:00+00:00",
+      "validationKickoff": "2023-09-17T13:00:00+00:00",
+      "validationFixtureIds": [
+        3383520966544102613
+      ]
+    },
+    {
+      "trainingFixtureCount": 427,
+      "trainingEndKickoff": "2023-09-17T13:00:00+00:00",
+      "validationKickoff": "2023-09-17T15:30:00+00:00",
+      "validationFixtureIds": [
+        6850613634888753935
+      ]
+    },
+    {
+      "trainingFixtureCount": 428,
+      "trainingEndKickoff": "2023-09-17T15:30:00+00:00",
+      "validationKickoff": "2023-09-18T18:45:00+00:00",
+      "validationFixtureIds": [
+        6583881380341416605
+      ]
+    },
+    {
+      "trainingFixtureCount": 429,
+      "trainingEndKickoff": "2023-09-18T18:45:00+00:00",
+      "validationKickoff": "2023-09-23T14:00:00+00:00",
+      "validationFixtureIds": [
+        6322266874477991827,
+        7461842514673442955,
+        7835788090381239022
+      ]
+    },
+    {
+      "trainingFixtureCount": 432,
+      "trainingEndKickoff": "2023-09-23T14:00:00+00:00",
+      "validationKickoff": "2023-09-23T16:30:00+00:00",
+      "validationFixtureIds": [
+        5886429151515734621
+      ]
+    },
+    {
+      "trainingFixtureCount": 433,
+      "trainingEndKickoff": "2023-09-23T16:30:00+00:00",
+      "validationKickoff": "2023-09-23T19:00:00+00:00",
+      "validationFixtureIds": [
+        5660763867262234949
+      ]
+    },
+    {
+      "trainingFixtureCount": 434,
+      "trainingEndKickoff": "2023-09-23T19:00:00+00:00",
+      "validationKickoff": "2023-09-24T13:00:00+00:00",
+      "validationFixtureIds": [
+        4794990999017063472,
+        5916528752685649893,
+        6203375721577676721,
+        6388612638172812293
+      ]
+    },
+    {
+      "trainingFixtureCount": 438,
+      "trainingEndKickoff": "2023-09-24T13:00:00+00:00",
+      "validationKickoff": "2023-09-24T15:30:00+00:00",
+      "validationFixtureIds": [
+        4453075810564716742
+      ]
+    },
+    {
+      "trainingFixtureCount": 439,
+      "trainingEndKickoff": "2023-09-24T15:30:00+00:00",
+      "validationKickoff": "2023-09-30T11:30:00+00:00",
+      "validationFixtureIds": [
+        5614800463590210768
+      ]
+    },
+    {
+      "trainingFixtureCount": 440,
+      "trainingEndKickoff": "2023-09-30T11:30:00+00:00",
+      "validationKickoff": "2023-09-30T14:00:00+00:00",
+      "validationFixtureIds": [
+        1398029415764308383,
+        1480091708627818000,
+        4312205625972647776,
+        5710470814630614357,
+        6067316550223558491,
+        6266803275218651985
+      ]
+    },
+    {
+      "trainingFixtureCount": 446,
+      "trainingEndKickoff": "2023-09-30T14:00:00+00:00",
+      "validationKickoff": "2023-09-30T16:30:00+00:00",
+      "validationFixtureIds": [
+        1726590578665481698
+      ]
+    },
+    {
+      "trainingFixtureCount": 447,
+      "trainingEndKickoff": "2023-09-30T16:30:00+00:00",
+      "validationKickoff": "2023-10-01T13:00:00+00:00",
+      "validationFixtureIds": [
+        1719253031400795924
+      ]
+    },
+    {
+      "trainingFixtureCount": 448,
+      "trainingEndKickoff": "2023-10-01T13:00:00+00:00",
+      "validationKickoff": "2023-10-02T19:00:00+00:00",
+      "validationFixtureIds": [
+        2817588586465194007
+      ]
+    },
+    {
+      "trainingFixtureCount": 449,
+      "trainingEndKickoff": "2023-10-02T19:00:00+00:00",
+      "validationKickoff": "2023-10-03T18:30:00+00:00",
+      "validationFixtureIds": [
+        1453992668090245546
+      ]
+    },
+    {
+      "trainingFixtureCount": 450,
+      "trainingEndKickoff": "2023-10-03T18:30:00+00:00",
+      "validationKickoff": "2023-10-07T11:30:00+00:00",
+      "validationFixtureIds": [
+        823928922510299484
+      ]
+    },
+    {
+      "trainingFixtureCount": 451,
+      "trainingEndKickoff": "2023-10-07T11:30:00+00:00",
+      "validationKickoff": "2023-10-07T14:00:00+00:00",
+      "validationFixtureIds": [
+        3212631346700190098,
+        3229198880298382189,
+        3643830331214901902,
+        5580770587828962804
+      ]
+    },
+    {
+      "trainingFixtureCount": 455,
+      "trainingEndKickoff": "2023-10-07T14:00:00+00:00",
+      "validationKickoff": "2023-10-07T16:30:00+00:00",
+      "validationFixtureIds": [
+        3768326899550239202
+      ]
+    },
+    {
+      "trainingFixtureCount": 456,
+      "trainingEndKickoff": "2023-10-07T16:30:00+00:00",
+      "validationKickoff": "2023-10-08T13:00:00+00:00",
+      "validationFixtureIds": [
+        357662592461549122,
+        2684496815215115281,
+        5764955502677102906
+      ]
+    },
+    {
+      "trainingFixtureCount": 459,
+      "trainingEndKickoff": "2023-10-08T13:00:00+00:00",
+      "validationKickoff": "2023-10-08T15:30:00+00:00",
+      "validationFixtureIds": [
+        7978560119034567971
+      ]
+    },
+    {
+      "trainingFixtureCount": 460,
+      "trainingEndKickoff": "2023-10-08T15:30:00+00:00",
+      "validationKickoff": "2023-10-21T11:30:00+00:00",
+      "validationFixtureIds": [
+        7467735980003273129
+      ]
+    },
+    {
+      "trainingFixtureCount": 461,
+      "trainingEndKickoff": "2023-10-21T11:30:00+00:00",
+      "validationKickoff": "2023-10-21T14:00:00+00:00",
+      "validationFixtureIds": [
+        868557048129444758,
+        2899518382176633680,
+        4519616147342352124,
+        6650441018642671600,
+        9008950658797508754
+      ]
+    },
+    {
+      "trainingFixtureCount": 466,
+      "trainingEndKickoff": "2023-10-21T14:00:00+00:00",
+      "validationKickoff": "2023-10-21T16:30:00+00:00",
+      "validationFixtureIds": [
+        9078370002745186727
+      ]
+    },
+    {
+      "trainingFixtureCount": 467,
+      "trainingEndKickoff": "2023-10-21T16:30:00+00:00",
+      "validationKickoff": "2023-10-21T19:00:00+00:00",
+      "validationFixtureIds": [
+        5142933630503380745
+      ]
+    },
+    {
+      "trainingFixtureCount": 468,
+      "trainingEndKickoff": "2023-10-21T19:00:00+00:00",
+      "validationKickoff": "2023-10-22T15:30:00+00:00",
+      "validationFixtureIds": [
+        8058803227386205501
+      ]
+    },
+    {
+      "trainingFixtureCount": 469,
+      "trainingEndKickoff": "2023-10-22T15:30:00+00:00",
+      "validationKickoff": "2023-10-23T19:00:00+00:00",
+      "validationFixtureIds": [
+        2515073831200206259
+      ]
+    },
+    {
+      "trainingFixtureCount": 470,
+      "trainingEndKickoff": "2023-10-23T19:00:00+00:00",
+      "validationKickoff": "2023-10-27T19:00:00+00:00",
+      "validationFixtureIds": [
+        6893626009649423897
+      ]
+    },
+    {
+      "trainingFixtureCount": 471,
+      "trainingEndKickoff": "2023-10-27T19:00:00+00:00",
+      "validationKickoff": "2023-10-28T11:30:00+00:00",
+      "validationFixtureIds": [
+        2570423554366109130
+      ]
+    },
+    {
+      "trainingFixtureCount": 472,
+      "trainingEndKickoff": "2023-10-28T11:30:00+00:00",
+      "validationKickoff": "2023-10-28T14:00:00+00:00",
+      "validationFixtureIds": [
+        985163207595308818,
+        2931090566878609400
+      ]
+    },
+    {
+      "trainingFixtureCount": 474,
+      "trainingEndKickoff": "2023-10-28T14:00:00+00:00",
+      "validationKickoff": "2023-10-28T16:30:00+00:00",
+      "validationFixtureIds": [
+        3729311734920893929
+      ]
+    },
+    {
+      "trainingFixtureCount": 475,
+      "trainingEndKickoff": "2023-10-28T16:30:00+00:00",
+      "validationKickoff": "2023-10-29T13:00:00+00:00",
+      "validationFixtureIds": [
+        6902053824087735713
+      ]
+    },
+    {
+      "trainingFixtureCount": 476,
+      "trainingEndKickoff": "2023-10-29T13:00:00+00:00",
+      "validationKickoff": "2023-10-29T14:00:00+00:00",
+      "validationFixtureIds": [
+        7155724122077636459,
+        8147911589087386503,
+        8869779666500626090
+      ]
+    },
+    {
+      "trainingFixtureCount": 479,
+      "trainingEndKickoff": "2023-10-29T14:00:00+00:00",
+      "validationKickoff": "2023-10-29T15:30:00+00:00",
+      "validationFixtureIds": [
+        3451726235811630824
+      ]
+    },
+    {
+      "trainingFixtureCount": 480,
+      "trainingEndKickoff": "2023-10-29T15:30:00+00:00",
+      "validationKickoff": "2023-11-04T12:30:00+00:00",
+      "validationFixtureIds": [
+        6816220800387962413
+      ]
+    },
+    {
+      "trainingFixtureCount": 481,
+      "trainingEndKickoff": "2023-11-04T12:30:00+00:00",
+      "validationKickoff": "2023-11-04T15:00:00+00:00",
+      "validationFixtureIds": [
+        449563202034708787,
+        1433899217684873647,
+        4023898879172910081,
+        7361094565370382825,
+        9074484354925805086
+      ]
+    },
+    {
+      "trainingFixtureCount": 486,
+      "trainingEndKickoff": "2023-11-04T15:00:00+00:00",
+      "validationKickoff": "2023-11-04T17:30:00+00:00",
+      "validationFixtureIds": [
+        8439393129733543734
+      ]
+    },
+    {
+      "trainingFixtureCount": 487,
+      "trainingEndKickoff": "2023-11-04T17:30:00+00:00",
+      "validationKickoff": "2023-11-05T14:00:00+00:00",
+      "validationFixtureIds": [
+        7199166699667191844
+      ]
+    },
+    {
+      "trainingFixtureCount": 488,
+      "trainingEndKickoff": "2023-11-05T14:00:00+00:00",
+      "validationKickoff": "2023-11-05T16:30:00+00:00",
+      "validationFixtureIds": [
+        8951390536806479336
+      ]
+    },
+    {
+      "trainingFixtureCount": 489,
+      "trainingEndKickoff": "2023-11-05T16:30:00+00:00",
+      "validationKickoff": "2023-11-06T20:00:00+00:00",
+      "validationFixtureIds": [
+        4470586960763163838
+      ]
+    },
+    {
+      "trainingFixtureCount": 490,
+      "trainingEndKickoff": "2023-11-06T20:00:00+00:00",
+      "validationKickoff": "2023-11-11T12:30:00+00:00",
+      "validationFixtureIds": [
+        2705727211465089775
+      ]
+    },
+    {
+      "trainingFixtureCount": 491,
+      "trainingEndKickoff": "2023-11-11T12:30:00+00:00",
+      "validationKickoff": "2023-11-11T15:00:00+00:00",
+      "validationFixtureIds": [
+        4487310546634164232,
+        5768850011045681574,
+        6444996089608027594
+      ]
+    },
+    {
+      "trainingFixtureCount": 494,
+      "trainingEndKickoff": "2023-11-11T15:00:00+00:00",
+      "validationKickoff": "2023-11-11T17:30:00+00:00",
+      "validationFixtureIds": [
+        2752268130528733406
+      ]
+    },
+    {
+      "trainingFixtureCount": 495,
+      "trainingEndKickoff": "2023-11-11T17:30:00+00:00",
+      "validationKickoff": "2023-11-12T14:00:00+00:00",
+      "validationFixtureIds": [
+        2959672872813199570,
+        3493368375437050736,
+        6077912004756390933,
+        7333919697386604555
+      ]
+    },
+    {
+      "trainingFixtureCount": 499,
+      "trainingEndKickoff": "2023-11-12T14:00:00+00:00",
+      "validationKickoff": "2023-11-12T16:30:00+00:00",
+      "validationFixtureIds": [
+        6262866832830482942
+      ]
+    },
+    {
+      "trainingFixtureCount": 500,
+      "trainingEndKickoff": "2023-11-12T16:30:00+00:00",
+      "validationKickoff": "2023-11-25T12:30:00+00:00",
+      "validationFixtureIds": [
+        6563755709949450203
+      ]
+    },
+    {
+      "trainingFixtureCount": 501,
+      "trainingEndKickoff": "2023-11-25T12:30:00+00:00",
+      "validationKickoff": "2023-11-25T15:00:00+00:00",
+      "validationFixtureIds": [
+        20387583174921800,
+        1210333678028374020,
+        2412298862491585693,
+        4260724307581863804,
+        7137997776364799514
+      ]
+    },
+    {
+      "trainingFixtureCount": 506,
+      "trainingEndKickoff": "2023-11-25T15:00:00+00:00",
+      "validationKickoff": "2023-11-25T17:30:00+00:00",
+      "validationFixtureIds": [
+        5589062506864761988
+      ]
+    },
+    {
+      "trainingFixtureCount": 507,
+      "trainingEndKickoff": "2023-11-25T17:30:00+00:00",
+      "validationKickoff": "2023-11-26T14:00:00+00:00",
+      "validationFixtureIds": [
+        2412042982830119390
+      ]
+    },
+    {
+      "trainingFixtureCount": 508,
+      "trainingEndKickoff": "2023-11-26T14:00:00+00:00",
+      "validationKickoff": "2023-11-26T16:30:00+00:00",
+      "validationFixtureIds": [
+        746850855320865501
+      ]
+    },
+    {
+      "trainingFixtureCount": 509,
+      "trainingEndKickoff": "2023-11-26T16:30:00+00:00",
+      "validationKickoff": "2023-11-27T20:00:00+00:00",
+      "validationFixtureIds": [
+        2828979379723281875
+      ]
+    },
+    {
+      "trainingFixtureCount": 510,
+      "trainingEndKickoff": "2023-11-27T20:00:00+00:00",
+      "validationKickoff": "2023-12-02T15:00:00+00:00",
+      "validationFixtureIds": [
+        4387002530802566187,
+        7612721453071005615,
+        8841913767897849480
+      ]
+    },
+    {
+      "trainingFixtureCount": 513,
+      "trainingEndKickoff": "2023-12-02T15:00:00+00:00",
+      "validationKickoff": "2023-12-02T17:30:00+00:00",
+      "validationFixtureIds": [
+        1868845678195783171
+      ]
+    },
+    {
+      "trainingFixtureCount": 514,
+      "trainingEndKickoff": "2023-12-02T17:30:00+00:00",
+      "validationKickoff": "2023-12-02T20:00:00+00:00",
+      "validationFixtureIds": [
+        8441192369692429323
+      ]
+    },
+    {
+      "trainingFixtureCount": 515,
+      "trainingEndKickoff": "2023-12-02T20:00:00+00:00",
+      "validationKickoff": "2023-12-03T14:00:00+00:00",
+      "validationFixtureIds": [
+        1921499863655151161,
+        3530021063740360608,
+        7577903363314489430,
+        8736723905969749771
+      ]
+    },
+    {
+      "trainingFixtureCount": 519,
+      "trainingEndKickoff": "2023-12-03T14:00:00+00:00",
+      "validationKickoff": "2023-12-03T16:30:00+00:00",
+      "validationFixtureIds": [
+        1725942467453050045
+      ]
+    },
+    {
+      "trainingFixtureCount": 520,
+      "trainingEndKickoff": "2023-12-03T16:30:00+00:00",
+      "validationKickoff": "2023-12-05T19:30:00+00:00",
+      "validationFixtureIds": [
+        3551462519473682115
+      ]
+    },
+    {
+      "trainingFixtureCount": 521,
+      "trainingEndKickoff": "2023-12-05T19:30:00+00:00",
+      "validationKickoff": "2023-12-05T20:15:00+00:00",
+      "validationFixtureIds": [
+        4561221695974671995
+      ]
+    },
+    {
+      "trainingFixtureCount": 522,
+      "trainingEndKickoff": "2023-12-05T20:15:00+00:00",
+      "validationKickoff": "2023-12-06T19:30:00+00:00",
+      "validationFixtureIds": [
+        2229230255162545982,
+        3082723621128083793,
+        5802484161529695334,
+        8624763436573621519
+      ]
+    },
+    {
+      "trainingFixtureCount": 526,
+      "trainingEndKickoff": "2023-12-06T19:30:00+00:00",
+      "validationKickoff": "2023-12-06T20:15:00+00:00",
+      "validationFixtureIds": [
+        629290336689125940,
+        6430226598969959944
+      ]
+    },
+    {
+      "trainingFixtureCount": 528,
+      "trainingEndKickoff": "2023-12-06T20:15:00+00:00",
+      "validationKickoff": "2023-12-07T19:30:00+00:00",
+      "validationFixtureIds": [
+        8665264668049972665
+      ]
+    },
+    {
+      "trainingFixtureCount": 529,
+      "trainingEndKickoff": "2023-12-07T19:30:00+00:00",
+      "validationKickoff": "2023-12-07T20:15:00+00:00",
+      "validationFixtureIds": [
+        5030979479018804977
+      ]
+    },
+    {
+      "trainingFixtureCount": 530,
+      "trainingEndKickoff": "2023-12-07T20:15:00+00:00",
+      "validationKickoff": "2023-12-09T12:30:00+00:00",
+      "validationFixtureIds": [
+        1607060884672053309
+      ]
+    },
+    {
+      "trainingFixtureCount": 531,
+      "trainingEndKickoff": "2023-12-09T12:30:00+00:00",
+      "validationKickoff": "2023-12-09T15:00:00+00:00",
+      "validationFixtureIds": [
+        4231272249405701665,
+        5525370518760122244,
+        5691366247817134596,
+        8261216804287184526
+      ]
+    },
+    {
+      "trainingFixtureCount": 535,
+      "trainingEndKickoff": "2023-12-09T15:00:00+00:00",
+      "validationKickoff": "2023-12-09T17:30:00+00:00",
+      "validationFixtureIds": [
+        3193864823013848966
+      ]
+    },
+    {
+      "trainingFixtureCount": 536,
+      "trainingEndKickoff": "2023-12-09T17:30:00+00:00",
+      "validationKickoff": "2023-12-10T14:00:00+00:00",
+      "validationFixtureIds": [
+        2298629869407049153,
+        7704167580721671472,
+        8047108337727625452
+      ]
+    },
+    {
+      "trainingFixtureCount": 539,
+      "trainingEndKickoff": "2023-12-10T14:00:00+00:00",
+      "validationKickoff": "2023-12-10T16:30:00+00:00",
+      "validationFixtureIds": [
+        8311634553057195529
+      ]
+    },
+    {
+      "trainingFixtureCount": 540,
+      "trainingEndKickoff": "2023-12-10T16:30:00+00:00",
+      "validationKickoff": "2023-12-15T20:00:00+00:00",
+      "validationFixtureIds": [
+        4704475612199774483
+      ]
+    },
+    {
+      "trainingFixtureCount": 541,
+      "trainingEndKickoff": "2023-12-15T20:00:00+00:00",
+      "validationKickoff": "2023-12-16T15:00:00+00:00",
+      "validationFixtureIds": [
+        2014281999226361200,
+        6867637233308114139,
+        7999581002856556289
+      ]
+    },
+    {
+      "trainingFixtureCount": 544,
+      "trainingEndKickoff": "2023-12-16T15:00:00+00:00",
+      "validationKickoff": "2023-12-16T17:30:00+00:00",
+      "validationFixtureIds": [
+        7785056477315839540
+      ]
+    },
+    {
+      "trainingFixtureCount": 545,
+      "trainingEndKickoff": "2023-12-16T17:30:00+00:00",
+      "validationKickoff": "2023-12-17T14:00:00+00:00",
+      "validationFixtureIds": [
+        301847604884265986,
+        4147763321838380746,
+        6495599626937042693
+      ]
+    },
+    {
+      "trainingFixtureCount": 548,
+      "trainingEndKickoff": "2023-12-17T14:00:00+00:00",
+      "validationKickoff": "2023-12-17T16:30:00+00:00",
+      "validationFixtureIds": [
+        7745037057782609028
+      ]
+    },
+    {
+      "trainingFixtureCount": 549,
+      "trainingEndKickoff": "2023-12-17T16:30:00+00:00",
+      "validationKickoff": "2023-12-21T20:00:00+00:00",
+      "validationFixtureIds": [
+        4032987767476343047
+      ]
+    },
+    {
+      "trainingFixtureCount": 550,
+      "trainingEndKickoff": "2023-12-21T20:00:00+00:00",
+      "validationKickoff": "2023-12-22T20:00:00+00:00",
+      "validationFixtureIds": [
+        6741317930245873320
+      ]
+    },
+    {
+      "trainingFixtureCount": 551,
+      "trainingEndKickoff": "2023-12-22T20:00:00+00:00",
+      "validationKickoff": "2023-12-23T12:30:00+00:00",
+      "validationFixtureIds": [
+        1097891620358287690
+      ]
+    },
+    {
+      "trainingFixtureCount": 552,
+      "trainingEndKickoff": "2023-12-23T12:30:00+00:00",
+      "validationKickoff": "2023-12-23T15:00:00+00:00",
+      "validationFixtureIds": [
+        770035517106631314,
+        1623506332688370092,
+        5251102293423730580,
+        8737284687294470813
+      ]
+    },
+    {
+      "trainingFixtureCount": 556,
+      "trainingEndKickoff": "2023-12-23T15:00:00+00:00",
+      "validationKickoff": "2023-12-23T17:30:00+00:00",
+      "validationFixtureIds": [
+        1377559893223439044
+      ]
+    },
+    {
+      "trainingFixtureCount": 557,
+      "trainingEndKickoff": "2023-12-23T17:30:00+00:00",
+      "validationKickoff": "2023-12-24T13:00:00+00:00",
+      "validationFixtureIds": [
+        850563582362674890
+      ]
+    },
+    {
+      "trainingFixtureCount": 558,
+      "trainingEndKickoff": "2023-12-24T13:00:00+00:00",
+      "validationKickoff": "2023-12-26T12:30:00+00:00",
+      "validationFixtureIds": [
+        2659196993944265102
+      ]
+    },
+    {
+      "trainingFixtureCount": 559,
+      "trainingEndKickoff": "2023-12-26T12:30:00+00:00",
+      "validationKickoff": "2023-12-26T15:00:00+00:00",
+      "validationFixtureIds": [
+        1114172194079285301,
+        3424414563971296356
+      ]
+    },
+    {
+      "trainingFixtureCount": 561,
+      "trainingEndKickoff": "2023-12-26T15:00:00+00:00",
+      "validationKickoff": "2023-12-26T17:30:00+00:00",
+      "validationFixtureIds": [
+        9108664788735876504
+      ]
+    },
+    {
+      "trainingFixtureCount": 562,
+      "trainingEndKickoff": "2023-12-26T17:30:00+00:00",
+      "validationKickoff": "2023-12-26T20:00:00+00:00",
+      "validationFixtureIds": [
+        201321874793211562
+      ]
+    },
+    {
+      "trainingFixtureCount": 563,
+      "trainingEndKickoff": "2023-12-26T20:00:00+00:00",
+      "validationKickoff": "2023-12-27T19:30:00+00:00",
+      "validationFixtureIds": [
+        1946397891057885828,
+        8770876108712373877
+      ]
+    },
+    {
+      "trainingFixtureCount": 565,
+      "trainingEndKickoff": "2023-12-27T19:30:00+00:00",
+      "validationKickoff": "2023-12-27T20:15:00+00:00",
+      "validationFixtureIds": [
+        2789228518160517463
+      ]
+    },
+    {
+      "trainingFixtureCount": 566,
+      "trainingEndKickoff": "2023-12-27T20:15:00+00:00",
+      "validationKickoff": "2023-12-28T19:30:00+00:00",
+      "validationFixtureIds": [
+        3277605968705710485
+      ]
+    },
+    {
+      "trainingFixtureCount": 567,
+      "trainingEndKickoff": "2023-12-28T19:30:00+00:00",
+      "validationKickoff": "2023-12-28T20:15:00+00:00",
+      "validationFixtureIds": [
+        4316493986485642531
+      ]
+    },
+    {
+      "trainingFixtureCount": 568,
+      "trainingEndKickoff": "2023-12-28T20:15:00+00:00",
+      "validationKickoff": "2023-12-30T12:30:00+00:00",
+      "validationFixtureIds": [
+        668549355564109077
+      ]
+    },
+    {
+      "trainingFixtureCount": 569,
+      "trainingEndKickoff": "2023-12-30T12:30:00+00:00",
+      "validationKickoff": "2023-12-30T15:00:00+00:00",
+      "validationFixtureIds": [
+        2696348069912209546,
+        2812111849863176655,
+        4231317110307193060,
+        8466657744309956986
+      ]
+    },
+    {
+      "trainingFixtureCount": 573,
+      "trainingEndKickoff": "2023-12-30T15:00:00+00:00",
+      "validationKickoff": "2023-12-30T17:30:00+00:00",
+      "validationFixtureIds": [
+        3981838052013562614
+      ]
+    },
+    {
+      "trainingFixtureCount": 574,
+      "trainingEndKickoff": "2023-12-30T17:30:00+00:00",
+      "validationKickoff": "2023-12-31T14:00:00+00:00",
+      "validationFixtureIds": [
+        395893618851375723,
+        4549617166508468454
+      ]
+    },
+    {
+      "trainingFixtureCount": 576,
+      "trainingEndKickoff": "2023-12-31T14:00:00+00:00",
+      "validationKickoff": "2024-01-01T20:00:00+00:00",
+      "validationFixtureIds": [
+        5388851518046365098
+      ]
+    },
+    {
+      "trainingFixtureCount": 577,
+      "trainingEndKickoff": "2024-01-01T20:00:00+00:00",
+      "validationKickoff": "2024-01-02T19:30:00+00:00",
+      "validationFixtureIds": [
+        8827720893751774874
+      ]
+    },
+    {
+      "trainingFixtureCount": 578,
+      "trainingEndKickoff": "2024-01-02T19:30:00+00:00",
+      "validationKickoff": "2024-01-12T19:45:00+00:00",
+      "validationFixtureIds": [
+        5404387371266420091
+      ]
+    },
+    {
+      "trainingFixtureCount": 579,
+      "trainingEndKickoff": "2024-01-12T19:45:00+00:00",
+      "validationKickoff": "2024-01-13T12:30:00+00:00",
+      "validationFixtureIds": [
+        2410785943475762233
+      ]
+    },
+    {
+      "trainingFixtureCount": 580,
+      "trainingEndKickoff": "2024-01-13T12:30:00+00:00",
+      "validationKickoff": "2024-01-13T17:30:00+00:00",
+      "validationFixtureIds": [
+        8958575456131358413
+      ]
+    },
+    {
+      "trainingFixtureCount": 581,
+      "trainingEndKickoff": "2024-01-13T17:30:00+00:00",
+      "validationKickoff": "2024-01-14T14:00:00+00:00",
+      "validationFixtureIds": [
+        1232566664649174128
+      ]
+    },
+    {
+      "trainingFixtureCount": 582,
+      "trainingEndKickoff": "2024-01-14T14:00:00+00:00",
+      "validationKickoff": "2024-01-14T16:30:00+00:00",
+      "validationFixtureIds": [
+        4476650305184193834
+      ]
+    },
+    {
+      "trainingFixtureCount": 583,
+      "trainingEndKickoff": "2024-01-14T16:30:00+00:00",
+      "validationKickoff": "2024-01-20T12:30:00+00:00",
+      "validationFixtureIds": [
+        74873065258378262
+      ]
+    },
+    {
+      "trainingFixtureCount": 584,
+      "trainingEndKickoff": "2024-01-20T12:30:00+00:00",
+      "validationKickoff": "2024-01-20T17:30:00+00:00",
+      "validationFixtureIds": [
+        74040718657146439
+      ]
+    },
+    {
+      "trainingFixtureCount": 585,
+      "trainingEndKickoff": "2024-01-20T17:30:00+00:00",
+      "validationKickoff": "2024-01-21T14:00:00+00:00",
+      "validationFixtureIds": [
+        1420357034563752597
+      ]
+    },
+    {
+      "trainingFixtureCount": 586,
+      "trainingEndKickoff": "2024-01-21T14:00:00+00:00",
+      "validationKickoff": "2024-01-21T16:30:00+00:00",
+      "validationFixtureIds": [
+        454782598276026913
+      ]
+    },
+    {
+      "trainingFixtureCount": 587,
+      "trainingEndKickoff": "2024-01-21T16:30:00+00:00",
+      "validationKickoff": "2024-01-22T19:45:00+00:00",
+      "validationFixtureIds": [
+        673190291530882538
+      ]
+    },
+    {
+      "trainingFixtureCount": 588,
+      "trainingEndKickoff": "2024-01-22T19:45:00+00:00",
+      "validationKickoff": "2024-01-30T19:30:00+00:00",
+      "validationFixtureIds": [
+        2628458780180133604
+      ]
+    },
+    {
+      "trainingFixtureCount": 589,
+      "trainingEndKickoff": "2024-01-30T19:30:00+00:00",
+      "validationKickoff": "2024-01-30T19:45:00+00:00",
+      "validationFixtureIds": [
+        2218390357369358048,
+        4456198241543009907
+      ]
+    },
+    {
+      "trainingFixtureCount": 591,
+      "trainingEndKickoff": "2024-01-30T19:45:00+00:00",
+      "validationKickoff": "2024-01-30T20:00:00+00:00",
+      "validationFixtureIds": [
+        7132460872263581627
+      ]
+    },
+    {
+      "trainingFixtureCount": 592,
+      "trainingEndKickoff": "2024-01-30T20:00:00+00:00",
+      "validationKickoff": "2024-01-30T20:15:00+00:00",
+      "validationFixtureIds": [
+        726378888145396670
+      ]
+    },
+    {
+      "trainingFixtureCount": 593,
+      "trainingEndKickoff": "2024-01-30T20:15:00+00:00",
+      "validationKickoff": "2024-01-31T19:30:00+00:00",
+      "validationFixtureIds": [
+        3464509613448263387,
+        7867383622947689575
+      ]
+    },
+    {
+      "trainingFixtureCount": 595,
+      "trainingEndKickoff": "2024-01-31T19:30:00+00:00",
+      "validationKickoff": "2024-01-31T20:15:00+00:00",
+      "validationFixtureIds": [
+        2585735637307605001
+      ]
+    },
+    {
+      "trainingFixtureCount": 596,
+      "trainingEndKickoff": "2024-01-31T20:15:00+00:00",
+      "validationKickoff": "2024-02-01T19:30:00+00:00",
+      "validationFixtureIds": [
+        6801700600298990815
+      ]
+    },
+    {
+      "trainingFixtureCount": 597,
+      "trainingEndKickoff": "2024-02-01T19:30:00+00:00",
+      "validationKickoff": "2024-02-01T20:15:00+00:00",
+      "validationFixtureIds": [
+        5477518689694555463
+      ]
+    },
+    {
+      "trainingFixtureCount": 598,
+      "trainingEndKickoff": "2024-02-01T20:15:00+00:00",
+      "validationKickoff": "2024-02-03T12:30:00+00:00",
+      "validationFixtureIds": [
+        6176833823499626027
+      ]
+    },
+    {
+      "trainingFixtureCount": 599,
+      "trainingEndKickoff": "2024-02-03T12:30:00+00:00",
+      "validationKickoff": "2024-02-03T15:00:00+00:00",
+      "validationFixtureIds": [
+        1376624465182157317,
+        1807160369990069488,
+        1916396730624915843
+      ]
+    },
+    {
+      "trainingFixtureCount": 602,
+      "trainingEndKickoff": "2024-02-03T15:00:00+00:00",
+      "validationKickoff": "2024-02-03T17:30:00+00:00",
+      "validationFixtureIds": [
+        3394591112307084612
+      ]
+    },
+    {
+      "trainingFixtureCount": 603,
+      "trainingEndKickoff": "2024-02-03T17:30:00+00:00",
+      "validationKickoff": "2024-02-04T14:00:00+00:00",
+      "validationFixtureIds": [
+        1713161861442371581,
+        3144567390728952668,
+        6657336364483981064
+      ]
+    },
+    {
+      "trainingFixtureCount": 606,
+      "trainingEndKickoff": "2024-02-04T14:00:00+00:00",
+      "validationKickoff": "2024-02-04T16:30:00+00:00",
+      "validationFixtureIds": [
+        4613481445468482942
+      ]
+    },
+    {
+      "trainingFixtureCount": 607,
+      "trainingEndKickoff": "2024-02-04T16:30:00+00:00",
+      "validationKickoff": "2024-02-05T20:00:00+00:00",
+      "validationFixtureIds": [
+        7227867879758933183
+      ]
+    },
+    {
+      "trainingFixtureCount": 608,
+      "trainingEndKickoff": "2024-02-05T20:00:00+00:00",
+      "validationKickoff": "2024-02-10T12:30:00+00:00",
+      "validationFixtureIds": [
+        6412996553742094622
+      ]
+    },
+    {
+      "trainingFixtureCount": 609,
+      "trainingEndKickoff": "2024-02-10T12:30:00+00:00",
+      "validationKickoff": "2024-02-10T15:00:00+00:00",
+      "validationFixtureIds": [
+        568371342209633877,
+        5619355778409399961,
+        7937084442329535710,
+        8491504737878442659,
+        8715559007915451714
+      ]
+    },
+    {
+      "trainingFixtureCount": 614,
+      "trainingEndKickoff": "2024-02-10T15:00:00+00:00",
+      "validationKickoff": "2024-02-10T17:30:00+00:00",
+      "validationFixtureIds": [
+        2758523492893067726
+      ]
+    },
+    {
+      "trainingFixtureCount": 615,
+      "trainingEndKickoff": "2024-02-10T17:30:00+00:00",
+      "validationKickoff": "2024-02-11T14:00:00+00:00",
+      "validationFixtureIds": [
+        6018813733725934174
+      ]
+    },
+    {
+      "trainingFixtureCount": 616,
+      "trainingEndKickoff": "2024-02-11T14:00:00+00:00",
+      "validationKickoff": "2024-02-11T16:30:00+00:00",
+      "validationFixtureIds": [
+        6716292373945238363
+      ]
+    },
+    {
+      "trainingFixtureCount": 617,
+      "trainingEndKickoff": "2024-02-11T16:30:00+00:00",
+      "validationKickoff": "2024-02-12T20:00:00+00:00",
+      "validationFixtureIds": [
+        1745018962315862045
+      ]
+    },
+    {
+      "trainingFixtureCount": 618,
+      "trainingEndKickoff": "2024-02-12T20:00:00+00:00",
+      "validationKickoff": "2024-02-17T12:30:00+00:00",
+      "validationFixtureIds": [
+        7607085598171718665
+      ]
+    },
+    {
+      "trainingFixtureCount": 619,
+      "trainingEndKickoff": "2024-02-17T12:30:00+00:00",
+      "validationKickoff": "2024-02-17T15:00:00+00:00",
+      "validationFixtureIds": [
+        1959546025899916668,
+        3506507038148308811,
+        3571346887453966222,
+        4592212722613221767,
+        6111076381522665103
+      ]
+    },
+    {
+      "trainingFixtureCount": 624,
+      "trainingEndKickoff": "2024-02-17T15:00:00+00:00",
+      "validationKickoff": "2024-02-17T17:30:00+00:00",
+      "validationFixtureIds": [
+        3079979038384577107
+      ]
+    },
+    {
+      "trainingFixtureCount": 625,
+      "trainingEndKickoff": "2024-02-17T17:30:00+00:00",
+      "validationKickoff": "2024-02-18T14:00:00+00:00",
+      "validationFixtureIds": [
+        8624485951949114477
+      ]
+    },
+    {
+      "trainingFixtureCount": 626,
+      "trainingEndKickoff": "2024-02-18T14:00:00+00:00",
+      "validationKickoff": "2024-02-18T16:30:00+00:00",
+      "validationFixtureIds": [
+        3492138978708357351
+      ]
+    },
+    {
+      "trainingFixtureCount": 627,
+      "trainingEndKickoff": "2024-02-18T16:30:00+00:00",
+      "validationKickoff": "2024-02-19T20:00:00+00:00",
+      "validationFixtureIds": [
+        5626506557499020196
+      ]
+    },
+    {
+      "trainingFixtureCount": 628,
+      "trainingEndKickoff": "2024-02-19T20:00:00+00:00",
+      "validationKickoff": "2024-02-20T19:30:00+00:00",
+      "validationFixtureIds": [
+        5120076384884551159
+      ]
+    },
+    {
+      "trainingFixtureCount": 629,
+      "trainingEndKickoff": "2024-02-20T19:30:00+00:00",
+      "validationKickoff": "2024-02-21T19:30:00+00:00",
+      "validationFixtureIds": [
+        7906535327423937888
+      ]
+    },
+    {
+      "trainingFixtureCount": 630,
+      "trainingEndKickoff": "2024-02-21T19:30:00+00:00",
+      "validationKickoff": "2024-02-24T15:00:00+00:00",
+      "validationFixtureIds": [
+        1969189504717039618,
+        2123844352178828840,
+        2552796380929404136,
+        6889674938901514926
+      ]
+    },
+    {
+      "trainingFixtureCount": 634,
+      "trainingEndKickoff": "2024-02-24T15:00:00+00:00",
+      "validationKickoff": "2024-02-24T17:30:00+00:00",
+      "validationFixtureIds": [
+        2155017209726714043
+      ]
+    },
+    {
+      "trainingFixtureCount": 635,
+      "trainingEndKickoff": "2024-02-24T17:30:00+00:00",
+      "validationKickoff": "2024-02-24T20:00:00+00:00",
+      "validationFixtureIds": [
+        5834666338585254794
+      ]
+    },
+    {
+      "trainingFixtureCount": 636,
+      "trainingEndKickoff": "2024-02-24T20:00:00+00:00",
+      "validationKickoff": "2024-02-25T13:30:00+00:00",
+      "validationFixtureIds": [
+        1041523928297702773
+      ]
+    },
+    {
+      "trainingFixtureCount": 637,
+      "trainingEndKickoff": "2024-02-25T13:30:00+00:00",
+      "validationKickoff": "2024-02-26T20:00:00+00:00",
+      "validationFixtureIds": [
+        7780940724388745846
+      ]
+    },
+    {
+      "trainingFixtureCount": 638,
+      "trainingEndKickoff": "2024-02-26T20:00:00+00:00",
+      "validationKickoff": "2024-03-02T15:00:00+00:00",
+      "validationFixtureIds": [
+        1058531522566058639,
+        1528431760044506392,
+        3657532700694182628,
+        5344986928889053264,
+        5839897208624009187,
+        7274406306039958952
+      ]
+    },
+    {
+      "trainingFixtureCount": 644,
+      "trainingEndKickoff": "2024-03-02T15:00:00+00:00",
+      "validationKickoff": "2024-03-02T17:30:00+00:00",
+      "validationFixtureIds": [
+        8280448485243575611
+      ]
+    },
+    {
+      "trainingFixtureCount": 645,
+      "trainingEndKickoff": "2024-03-02T17:30:00+00:00",
+      "validationKickoff": "2024-03-03T13:00:00+00:00",
+      "validationFixtureIds": [
+        3870447337433231103
+      ]
+    },
+    {
+      "trainingFixtureCount": 646,
+      "trainingEndKickoff": "2024-03-03T13:00:00+00:00",
+      "validationKickoff": "2024-03-03T15:30:00+00:00",
+      "validationFixtureIds": [
+        2975050321236051363
+      ]
+    },
+    {
+      "trainingFixtureCount": 647,
+      "trainingEndKickoff": "2024-03-03T15:30:00+00:00",
+      "validationKickoff": "2024-03-04T20:00:00+00:00",
+      "validationFixtureIds": [
+        4997295452617773086
+      ]
+    },
+    {
+      "trainingFixtureCount": 648,
+      "trainingEndKickoff": "2024-03-04T20:00:00+00:00",
+      "validationKickoff": "2024-03-09T12:30:00+00:00",
+      "validationFixtureIds": [
+        4308066011848377691
+      ]
+    },
+    {
+      "trainingFixtureCount": 649,
+      "trainingEndKickoff": "2024-03-09T12:30:00+00:00",
+      "validationKickoff": "2024-03-09T15:00:00+00:00",
+      "validationFixtureIds": [
+        454923883756020520,
+        6846471484776926240,
+        8154617179708560850
+      ]
+    },
+    {
+      "trainingFixtureCount": 652,
+      "trainingEndKickoff": "2024-03-09T15:00:00+00:00",
+      "validationKickoff": "2024-03-09T17:30:00+00:00",
+      "validationFixtureIds": [
+        1389749277780295969
+      ]
+    },
+    {
+      "trainingFixtureCount": 653,
+      "trainingEndKickoff": "2024-03-09T17:30:00+00:00",
+      "validationKickoff": "2024-03-10T13:00:00+00:00",
+      "validationFixtureIds": [
+        7798980035278401552
+      ]
+    },
+    {
+      "trainingFixtureCount": 654,
+      "trainingEndKickoff": "2024-03-10T13:00:00+00:00",
+      "validationKickoff": "2024-03-10T14:00:00+00:00",
+      "validationFixtureIds": [
+        1748387869305617143,
+        4994516258627944657
+      ]
+    },
+    {
+      "trainingFixtureCount": 656,
+      "trainingEndKickoff": "2024-03-10T14:00:00+00:00",
+      "validationKickoff": "2024-03-10T15:45:00+00:00",
+      "validationFixtureIds": [
+        5769859461775893295
+      ]
+    },
+    {
+      "trainingFixtureCount": 657,
+      "trainingEndKickoff": "2024-03-10T15:45:00+00:00",
+      "validationKickoff": "2024-03-11T20:00:00+00:00",
+      "validationFixtureIds": [
+        4484242900662208255
+      ]
+    },
+    {
+      "trainingFixtureCount": 658,
+      "trainingEndKickoff": "2024-03-11T20:00:00+00:00",
+      "validationKickoff": "2024-03-13T19:30:00+00:00",
+      "validationFixtureIds": [
+        1983277221233161773
+      ]
+    },
+    {
+      "trainingFixtureCount": 659,
+      "trainingEndKickoff": "2024-03-13T19:30:00+00:00",
+      "validationKickoff": "2024-03-16T15:00:00+00:00",
+      "validationFixtureIds": [
+        3417641546993818907,
+        6292284537517843696
+      ]
+    },
+    {
+      "trainingFixtureCount": 661,
+      "trainingEndKickoff": "2024-03-16T15:00:00+00:00",
+      "validationKickoff": "2024-03-16T17:30:00+00:00",
+      "validationFixtureIds": [
+        8334404215187938566
+      ]
+    },
+    {
+      "trainingFixtureCount": 662,
+      "trainingEndKickoff": "2024-03-16T17:30:00+00:00",
+      "validationKickoff": "2024-03-17T14:00:00+00:00",
+      "validationFixtureIds": [
+        4496036054752947245
+      ]
+    },
+    {
+      "trainingFixtureCount": 663,
+      "trainingEndKickoff": "2024-03-17T14:00:00+00:00",
+      "validationKickoff": "2024-03-30T12:30:00+00:00",
+      "validationFixtureIds": [
+        364416397299728087
+      ]
+    },
+    {
+      "trainingFixtureCount": 664,
+      "trainingEndKickoff": "2024-03-30T12:30:00+00:00",
+      "validationKickoff": "2024-03-30T15:00:00+00:00",
+      "validationFixtureIds": [
+        3291953266677587244,
+        3811739828314195333,
+        4889733505461756420,
+        5881273791897942954,
+        6244084248700623808
+      ]
+    },
+    {
+      "trainingFixtureCount": 669,
+      "trainingEndKickoff": "2024-03-30T15:00:00+00:00",
+      "validationKickoff": "2024-03-30T17:30:00+00:00",
+      "validationFixtureIds": [
+        2071282897730720787
+      ]
+    },
+    {
+      "trainingFixtureCount": 670,
+      "trainingEndKickoff": "2024-03-30T17:30:00+00:00",
+      "validationKickoff": "2024-03-30T20:00:00+00:00",
+      "validationFixtureIds": [
+        8330771669303787212
+      ]
+    },
+    {
+      "trainingFixtureCount": 671,
+      "trainingEndKickoff": "2024-03-30T20:00:00+00:00",
+      "validationKickoff": "2024-03-31T13:00:00+00:00",
+      "validationFixtureIds": [
+        5422207280150292872
+      ]
+    },
+    {
+      "trainingFixtureCount": 672,
+      "trainingEndKickoff": "2024-03-31T13:00:00+00:00",
+      "validationKickoff": "2024-03-31T15:30:00+00:00",
+      "validationFixtureIds": [
+        222118952307710704
+      ]
+    },
+    {
+      "trainingFixtureCount": 673,
+      "trainingEndKickoff": "2024-03-31T15:30:00+00:00",
+      "validationKickoff": "2024-04-02T18:30:00+00:00",
+      "validationFixtureIds": [
+        1978574939271215915,
+        3883833294131945480
+      ]
+    },
+    {
+      "trainingFixtureCount": 675,
+      "trainingEndKickoff": "2024-04-02T18:30:00+00:00",
+      "validationKickoff": "2024-04-02T18:45:00+00:00",
+      "validationFixtureIds": [
+        6764418927255919872,
+        6773016176806989929
+      ]
+    },
+    {
+      "trainingFixtureCount": 677,
+      "trainingEndKickoff": "2024-04-02T18:45:00+00:00",
+      "validationKickoff": "2024-04-02T19:15:00+00:00",
+      "validationFixtureIds": [
+        6617616891393005591
+      ]
+    },
+    {
+      "trainingFixtureCount": 678,
+      "trainingEndKickoff": "2024-04-02T19:15:00+00:00",
+      "validationKickoff": "2024-04-03T18:30:00+00:00",
+      "validationFixtureIds": [
+        690404307930086394,
+        1923888617478858118
+      ]
+    },
+    {
+      "trainingFixtureCount": 680,
+      "trainingEndKickoff": "2024-04-03T18:30:00+00:00",
+      "validationKickoff": "2024-04-03T19:15:00+00:00",
+      "validationFixtureIds": [
+        2947601383267547902
+      ]
+    },
+    {
+      "trainingFixtureCount": 681,
+      "trainingEndKickoff": "2024-04-03T19:15:00+00:00",
+      "validationKickoff": "2024-04-04T18:30:00+00:00",
+      "validationFixtureIds": [
+        7921692377177484295
+      ]
+    },
+    {
+      "trainingFixtureCount": 682,
+      "trainingEndKickoff": "2024-04-04T18:30:00+00:00",
+      "validationKickoff": "2024-04-04T19:15:00+00:00",
+      "validationFixtureIds": [
+        8122753352422340488
+      ]
+    },
+    {
+      "trainingFixtureCount": 683,
+      "trainingEndKickoff": "2024-04-04T19:15:00+00:00",
+      "validationKickoff": "2024-04-06T11:30:00+00:00",
+      "validationFixtureIds": [
+        1517987335236598233
+      ]
+    },
+    {
+      "trainingFixtureCount": 684,
+      "trainingEndKickoff": "2024-04-06T11:30:00+00:00",
+      "validationKickoff": "2024-04-06T14:00:00+00:00",
+      "validationFixtureIds": [
+        192038643406063616,
+        3525473319233619728,
+        3647374516658689590,
+        5900192068634376459,
+        8954635624367430572
+      ]
+    },
+    {
+      "trainingFixtureCount": 689,
+      "trainingEndKickoff": "2024-04-06T14:00:00+00:00",
+      "validationKickoff": "2024-04-06T16:30:00+00:00",
+      "validationFixtureIds": [
+        8158528471120747366
+      ]
+    },
+    {
+      "trainingFixtureCount": 690,
+      "trainingEndKickoff": "2024-04-06T16:30:00+00:00",
+      "validationKickoff": "2024-04-07T14:30:00+00:00",
+      "validationFixtureIds": [
+        4672886977221911474
+      ]
+    },
+    {
+      "trainingFixtureCount": 691,
+      "trainingEndKickoff": "2024-04-07T14:30:00+00:00",
+      "validationKickoff": "2024-04-07T16:30:00+00:00",
+      "validationFixtureIds": [
+        8939045647871068020
+      ]
+    },
+    {
+      "trainingFixtureCount": 692,
+      "trainingEndKickoff": "2024-04-07T16:30:00+00:00",
+      "validationKickoff": "2024-04-07T17:00:00+00:00",
+      "validationFixtureIds": [
+        4989552235320383862
+      ]
+    },
+    {
+      "trainingFixtureCount": 693,
+      "trainingEndKickoff": "2024-04-07T17:00:00+00:00",
+      "validationKickoff": "2024-04-13T11:30:00+00:00",
+      "validationFixtureIds": [
+        2878680697766673531
+      ]
+    },
+    {
+      "trainingFixtureCount": 694,
+      "trainingEndKickoff": "2024-04-13T11:30:00+00:00",
+      "validationKickoff": "2024-04-13T14:00:00+00:00",
+      "validationFixtureIds": [
+        1132745735502608452,
+        1619037693426433644,
+        4899497917431622680,
+        7557726194527437151
+      ]
+    },
+    {
+      "trainingFixtureCount": 698,
+      "trainingEndKickoff": "2024-04-13T14:00:00+00:00",
+      "validationKickoff": "2024-04-13T16:30:00+00:00",
+      "validationFixtureIds": [
+        3356197370485655518
+      ]
+    },
+    {
+      "trainingFixtureCount": 699,
+      "trainingEndKickoff": "2024-04-13T16:30:00+00:00",
+      "validationKickoff": "2024-04-14T13:00:00+00:00",
+      "validationFixtureIds": [
+        933983962249570302,
+        1090117693328591941
+      ]
+    },
+    {
+      "trainingFixtureCount": 701,
+      "trainingEndKickoff": "2024-04-14T13:00:00+00:00",
+      "validationKickoff": "2024-04-14T15:30:00+00:00",
+      "validationFixtureIds": [
+        8102776475576276879
+      ]
+    },
+    {
+      "trainingFixtureCount": 702,
+      "trainingEndKickoff": "2024-04-14T15:30:00+00:00",
+      "validationKickoff": "2024-04-15T19:00:00+00:00",
+      "validationFixtureIds": [
+        3673965991581409520
+      ]
+    },
+    {
+      "trainingFixtureCount": 703,
+      "trainingEndKickoff": "2024-04-15T19:00:00+00:00",
+      "validationKickoff": "2024-04-20T14:00:00+00:00",
+      "validationFixtureIds": [
+        44756753704768363,
+        709522269796065044
+      ]
+    },
+    {
+      "trainingFixtureCount": 705,
+      "trainingEndKickoff": "2024-04-20T14:00:00+00:00",
+      "validationKickoff": "2024-04-20T18:30:00+00:00",
+      "validationFixtureIds": [
+        6004924459027424298
+      ]
+    },
+    {
+      "trainingFixtureCount": 706,
+      "trainingEndKickoff": "2024-04-20T18:30:00+00:00",
+      "validationKickoff": "2024-04-21T12:30:00+00:00",
+      "validationFixtureIds": [
+        8033595786760044392
+      ]
+    },
+    {
+      "trainingFixtureCount": 707,
+      "trainingEndKickoff": "2024-04-21T12:30:00+00:00",
+      "validationKickoff": "2024-04-21T14:00:00+00:00",
+      "validationFixtureIds": [
+        1899979999726458290,
+        7403281277865191485
+      ]
+    },
+    {
+      "trainingFixtureCount": 709,
+      "trainingEndKickoff": "2024-04-21T14:00:00+00:00",
+      "validationKickoff": "2024-04-21T15:30:00+00:00",
+      "validationFixtureIds": [
+        6347793767929742526
+      ]
+    },
+    {
+      "trainingFixtureCount": 710,
+      "trainingEndKickoff": "2024-04-21T15:30:00+00:00",
+      "validationKickoff": "2024-04-23T19:00:00+00:00",
+      "validationFixtureIds": [
+        2874155795136638038
+      ]
+    },
+    {
+      "trainingFixtureCount": 711,
+      "trainingEndKickoff": "2024-04-23T19:00:00+00:00",
+      "validationKickoff": "2024-04-24T18:45:00+00:00",
+      "validationFixtureIds": [
+        5747812180743218349
+      ]
+    },
+    {
+      "trainingFixtureCount": 712,
+      "trainingEndKickoff": "2024-04-24T18:45:00+00:00",
+      "validationKickoff": "2024-04-24T19:00:00+00:00",
+      "validationFixtureIds": [
+        3853566825367701964,
+        5850862803186747023,
+        8315666449149038526
+      ]
+    },
+    {
+      "trainingFixtureCount": 715,
+      "trainingEndKickoff": "2024-04-24T19:00:00+00:00",
+      "validationKickoff": "2024-04-25T19:00:00+00:00",
+      "validationFixtureIds": [
+        4297735689026980957
+      ]
+    },
+    {
+      "trainingFixtureCount": 716,
+      "trainingEndKickoff": "2024-04-25T19:00:00+00:00",
+      "validationKickoff": "2024-04-27T11:30:00+00:00",
+      "validationFixtureIds": [
+        576384210738186443
+      ]
+    },
+    {
+      "trainingFixtureCount": 717,
+      "trainingEndKickoff": "2024-04-27T11:30:00+00:00",
+      "validationKickoff": "2024-04-27T14:00:00+00:00",
+      "validationFixtureIds": [
+        2778523453786803341,
+        6800080027283871432,
+        8145174150482803071,
+        9147074970802885843
+      ]
+    },
+    {
+      "trainingFixtureCount": 721,
+      "trainingEndKickoff": "2024-04-27T14:00:00+00:00",
+      "validationKickoff": "2024-04-27T16:30:00+00:00",
+      "validationFixtureIds": [
+        3697272075874871077
+      ]
+    },
+    {
+      "trainingFixtureCount": 722,
+      "trainingEndKickoff": "2024-04-27T16:30:00+00:00",
+      "validationKickoff": "2024-04-27T19:00:00+00:00",
+      "validationFixtureIds": [
+        6516375748532855647
+      ]
+    },
+    {
+      "trainingFixtureCount": 723,
+      "trainingEndKickoff": "2024-04-27T19:00:00+00:00",
+      "validationKickoff": "2024-04-28T13:00:00+00:00",
+      "validationFixtureIds": [
+        1746546723959280976,
+        6797975527701544725
+      ]
+    },
+    {
+      "trainingFixtureCount": 725,
+      "trainingEndKickoff": "2024-04-28T13:00:00+00:00",
+      "validationKickoff": "2024-04-28T15:30:00+00:00",
+      "validationFixtureIds": [
+        806782207366926360
+      ]
+    },
+    {
+      "trainingFixtureCount": 726,
+      "trainingEndKickoff": "2024-04-28T15:30:00+00:00",
+      "validationKickoff": "2024-05-02T18:30:00+00:00",
+      "validationFixtureIds": [
+        6825713754268627552
+      ]
+    },
+    {
+      "trainingFixtureCount": 727,
+      "trainingEndKickoff": "2024-05-02T18:30:00+00:00",
+      "validationKickoff": "2024-05-03T19:00:00+00:00",
+      "validationFixtureIds": [
+        6697556428586493729
+      ]
+    },
+    {
+      "trainingFixtureCount": 728,
+      "trainingEndKickoff": "2024-05-03T19:00:00+00:00",
+      "validationKickoff": "2024-05-04T11:30:00+00:00",
+      "validationFixtureIds": [
+        6991739313618183940
+      ]
+    },
+    {
+      "trainingFixtureCount": 729,
+      "trainingEndKickoff": "2024-05-04T11:30:00+00:00",
+      "validationKickoff": "2024-05-04T14:00:00+00:00",
+      "validationFixtureIds": [
+        176192496971660778,
+        2101051494517192772,
+        2932634301720389238
+      ]
+    },
+    {
+      "trainingFixtureCount": 732,
+      "trainingEndKickoff": "2024-05-04T14:00:00+00:00",
+      "validationKickoff": "2024-05-04T16:30:00+00:00",
+      "validationFixtureIds": [
+        8262533801529435007
+      ]
+    },
+    {
+      "trainingFixtureCount": 733,
+      "trainingEndKickoff": "2024-05-04T16:30:00+00:00",
+      "validationKickoff": "2024-05-05T13:00:00+00:00",
+      "validationFixtureIds": [
+        4205039101120380246,
+        6341182700007843476
+      ]
+    },
+    {
+      "trainingFixtureCount": 735,
+      "trainingEndKickoff": "2024-05-05T13:00:00+00:00",
+      "validationKickoff": "2024-05-05T15:30:00+00:00",
+      "validationFixtureIds": [
+        3561825605430943872
+      ]
+    },
+    {
+      "trainingFixtureCount": 736,
+      "trainingEndKickoff": "2024-05-05T15:30:00+00:00",
+      "validationKickoff": "2024-05-06T19:00:00+00:00",
+      "validationFixtureIds": [
+        7402354284696073853
+      ]
+    },
+    {
+      "trainingFixtureCount": 737,
+      "trainingEndKickoff": "2024-05-06T19:00:00+00:00",
+      "validationKickoff": "2024-05-11T11:30:00+00:00",
+      "validationFixtureIds": [
+        4808140667015948751
+      ]
+    },
+    {
+      "trainingFixtureCount": 738,
+      "trainingEndKickoff": "2024-05-11T11:30:00+00:00",
+      "validationKickoff": "2024-05-11T14:00:00+00:00",
+      "validationFixtureIds": [
+        1782603330843379389,
+        2296927696222683055,
+        2695283543262792261,
+        4083682948988216125,
+        6516960787331985503,
+        7235451078382364845
+      ]
+    },
+    {
+      "trainingFixtureCount": 744,
+      "trainingEndKickoff": "2024-05-11T14:00:00+00:00",
+      "validationKickoff": "2024-05-11T16:30:00+00:00",
+      "validationFixtureIds": [
+        7914669456475116212
+      ]
+    },
+    {
+      "trainingFixtureCount": 745,
+      "trainingEndKickoff": "2024-05-11T16:30:00+00:00",
+      "validationKickoff": "2024-05-12T15:30:00+00:00",
+      "validationFixtureIds": [
+        5187335504044404143
+      ]
+    },
+    {
+      "trainingFixtureCount": 746,
+      "trainingEndKickoff": "2024-05-12T15:30:00+00:00",
+      "validationKickoff": "2024-05-13T19:00:00+00:00",
+      "validationFixtureIds": [
+        1000787027408563797
+      ]
+    },
+    {
+      "trainingFixtureCount": 747,
+      "trainingEndKickoff": "2024-05-13T19:00:00+00:00",
+      "validationKickoff": "2024-05-14T19:00:00+00:00",
+      "validationFixtureIds": [
+        5663621493732994110
+      ]
+    },
+    {
+      "trainingFixtureCount": 748,
+      "trainingEndKickoff": "2024-05-14T19:00:00+00:00",
+      "validationKickoff": "2024-05-15T18:45:00+00:00",
+      "validationFixtureIds": [
+        1399772870746541607
+      ]
+    },
+    {
+      "trainingFixtureCount": 749,
+      "trainingEndKickoff": "2024-05-15T18:45:00+00:00",
+      "validationKickoff": "2024-05-15T19:00:00+00:00",
+      "validationFixtureIds": [
+        1780772066921454889
+      ]
+    },
+    {
+      "trainingFixtureCount": 750,
+      "trainingEndKickoff": "2024-05-15T19:00:00+00:00",
+      "validationKickoff": "2024-05-19T15:00:00+00:00",
+      "validationFixtureIds": [
+        3226049476659126522,
+        4039119579911479736,
+        4853594355939355617,
+        4889467547619474705,
+        4929132394209695095,
+        5033475129519302015,
+        5456045500389626757,
+        5772268115786502059,
+        6397167459417172694,
+        8344768421184983244
+      ]
+    },
+    {
+      "trainingFixtureCount": 760,
+      "trainingEndKickoff": "2024-05-19T15:00:00+00:00",
+      "validationKickoff": "2024-08-16T19:00:00+00:00",
+      "validationFixtureIds": [
+        5195533559899738508
+      ]
+    },
+    {
+      "trainingFixtureCount": 761,
+      "trainingEndKickoff": "2024-08-16T19:00:00+00:00",
+      "validationKickoff": "2024-08-17T11:30:00+00:00",
+      "validationFixtureIds": [
+        5130755246175018925
+      ]
+    },
+    {
+      "trainingFixtureCount": 762,
+      "trainingEndKickoff": "2024-08-17T11:30:00+00:00",
+      "validationKickoff": "2024-08-17T14:00:00+00:00",
+      "validationFixtureIds": [
+        1007005205208383592,
+        6251516493582956296,
+        7059841801479756072,
+        7309404206902042000
+      ]
+    },
+    {
+      "trainingFixtureCount": 766,
+      "trainingEndKickoff": "2024-08-17T14:00:00+00:00",
+      "validationKickoff": "2024-08-17T16:30:00+00:00",
+      "validationFixtureIds": [
+        2274633063596571955
+      ]
+    },
+    {
+      "trainingFixtureCount": 767,
+      "trainingEndKickoff": "2024-08-17T16:30:00+00:00",
+      "validationKickoff": "2024-08-18T13:00:00+00:00",
+      "validationFixtureIds": [
+        1679160468265098016
+      ]
+    },
+    {
+      "trainingFixtureCount": 768,
+      "trainingEndKickoff": "2024-08-18T13:00:00+00:00",
+      "validationKickoff": "2024-08-18T15:30:00+00:00",
+      "validationFixtureIds": [
+        7333985281104984921
+      ]
+    },
+    {
+      "trainingFixtureCount": 769,
+      "trainingEndKickoff": "2024-08-18T15:30:00+00:00",
+      "validationKickoff": "2024-08-19T19:00:00+00:00",
+      "validationFixtureIds": [
+        8494817041427828725
+      ]
+    },
+    {
+      "trainingFixtureCount": 770,
+      "trainingEndKickoff": "2024-08-19T19:00:00+00:00",
+      "validationKickoff": "2024-08-24T11:30:00+00:00",
+      "validationFixtureIds": [
+        8079404267508465606
+      ]
+    },
+    {
+      "trainingFixtureCount": 771,
+      "trainingEndKickoff": "2024-08-24T11:30:00+00:00",
+      "validationKickoff": "2024-08-24T14:00:00+00:00",
+      "validationFixtureIds": [
+        181564558481404792,
+        2680909819168509029,
+        6224922862890875794,
+        6480256402234106862,
+        7223730936918025997
+      ]
+    },
+    {
+      "trainingFixtureCount": 776,
+      "trainingEndKickoff": "2024-08-24T14:00:00+00:00",
+      "validationKickoff": "2024-08-24T16:30:00+00:00",
+      "validationFixtureIds": [
+        662618074072192695
+      ]
+    },
+    {
+      "trainingFixtureCount": 777,
+      "trainingEndKickoff": "2024-08-24T16:30:00+00:00",
+      "validationKickoff": "2024-08-25T13:00:00+00:00",
+      "validationFixtureIds": [
+        2860085842927462977,
+        3797640877063987054
+      ]
+    },
+    {
+      "trainingFixtureCount": 779,
+      "trainingEndKickoff": "2024-08-25T13:00:00+00:00",
+      "validationKickoff": "2024-08-25T15:30:00+00:00",
+      "validationFixtureIds": [
+        2473404144304493681
+      ]
+    },
+    {
+      "trainingFixtureCount": 780,
+      "trainingEndKickoff": "2024-08-25T15:30:00+00:00",
+      "validationKickoff": "2024-08-31T11:30:00+00:00",
+      "validationFixtureIds": [
+        1237808819187844211
+      ]
+    },
+    {
+      "trainingFixtureCount": 781,
+      "trainingEndKickoff": "2024-08-31T11:30:00+00:00",
+      "validationKickoff": "2024-08-31T14:00:00+00:00",
+      "validationFixtureIds": [
+        657582239786211813,
+        2118207846620924016,
+        4761120143207498479,
+        5010104100139457439,
+        5380039075740060982
+      ]
+    },
+    {
+      "trainingFixtureCount": 786,
+      "trainingEndKickoff": "2024-08-31T14:00:00+00:00",
+      "validationKickoff": "2024-08-31T16:30:00+00:00",
+      "validationFixtureIds": [
+        9201544285790880026
+      ]
+    },
+    {
+      "trainingFixtureCount": 787,
+      "trainingEndKickoff": "2024-08-31T16:30:00+00:00",
+      "validationKickoff": "2024-09-01T12:30:00+00:00",
+      "validationFixtureIds": [
+        399055480904320530,
+        3261602200099804233
+      ]
+    },
+    {
+      "trainingFixtureCount": 789,
+      "trainingEndKickoff": "2024-09-01T12:30:00+00:00",
+      "validationKickoff": "2024-09-01T15:00:00+00:00",
+      "validationFixtureIds": [
+        2146891993539771070
+      ]
+    },
+    {
+      "trainingFixtureCount": 790,
+      "trainingEndKickoff": "2024-09-01T15:00:00+00:00",
+      "validationKickoff": "2024-09-14T11:30:00+00:00",
+      "validationFixtureIds": [
+        3783788510463543858
+      ]
+    },
+    {
+      "trainingFixtureCount": 791,
+      "trainingEndKickoff": "2024-09-14T11:30:00+00:00",
+      "validationKickoff": "2024-09-14T14:00:00+00:00",
+      "validationFixtureIds": [
+        2123243033303469752,
+        2301589289927252074,
+        2635363346968403788,
+        8204500645351238376,
+        8695972745436034027
+      ]
+    },
+    {
+      "trainingFixtureCount": 796,
+      "trainingEndKickoff": "2024-09-14T14:00:00+00:00",
+      "validationKickoff": "2024-09-14T16:30:00+00:00",
+      "validationFixtureIds": [
+        177878531569954027
+      ]
+    },
+    {
+      "trainingFixtureCount": 797,
+      "trainingEndKickoff": "2024-09-14T16:30:00+00:00",
+      "validationKickoff": "2024-09-14T19:00:00+00:00",
+      "validationFixtureIds": [
+        1643533540250503978
+      ]
+    },
+    {
+      "trainingFixtureCount": 798,
+      "trainingEndKickoff": "2024-09-14T19:00:00+00:00",
+      "validationKickoff": "2024-09-15T13:00:00+00:00",
+      "validationFixtureIds": [
+        7568559472048842758
+      ]
+    },
+    {
+      "trainingFixtureCount": 799,
+      "trainingEndKickoff": "2024-09-15T13:00:00+00:00",
+      "validationKickoff": "2024-09-15T15:30:00+00:00",
+      "validationFixtureIds": [
+        3564904031180896691
+      ]
+    },
+    {
+      "trainingFixtureCount": 800,
+      "trainingEndKickoff": "2024-09-15T15:30:00+00:00",
+      "validationKickoff": "2024-09-21T11:30:00+00:00",
+      "validationFixtureIds": [
+        8897943813870800892
+      ]
+    },
+    {
+      "trainingFixtureCount": 801,
+      "trainingEndKickoff": "2024-09-21T11:30:00+00:00",
+      "validationKickoff": "2024-09-21T14:00:00+00:00",
+      "validationFixtureIds": [
+        4123125428771504742,
+        4628253587503125932,
+        7200034640923506889,
+        7472924853935362207,
+        7483308611577450208,
+        8787564043165129318
+      ]
+    },
+    {
+      "trainingFixtureCount": 807,
+      "trainingEndKickoff": "2024-09-21T14:00:00+00:00",
+      "validationKickoff": "2024-09-21T16:30:00+00:00",
+      "validationFixtureIds": [
+        4564247168696019509
+      ]
+    },
+    {
+      "trainingFixtureCount": 808,
+      "trainingEndKickoff": "2024-09-21T16:30:00+00:00",
+      "validationKickoff": "2024-09-22T13:00:00+00:00",
+      "validationFixtureIds": [
+        5576803343136054868
+      ]
+    },
+    {
+      "trainingFixtureCount": 809,
+      "trainingEndKickoff": "2024-09-22T13:00:00+00:00",
+      "validationKickoff": "2024-09-22T15:30:00+00:00",
+      "validationFixtureIds": [
+        6402496217773575105
+      ]
+    },
+    {
+      "trainingFixtureCount": 810,
+      "trainingEndKickoff": "2024-09-22T15:30:00+00:00",
+      "validationKickoff": "2024-09-28T11:30:00+00:00",
+      "validationFixtureIds": [
+        677227382176448379
+      ]
+    },
+    {
+      "trainingFixtureCount": 811,
+      "trainingEndKickoff": "2024-09-28T11:30:00+00:00",
+      "validationKickoff": "2024-09-28T14:00:00+00:00",
+      "validationFixtureIds": [
+        393103268668503209,
+        4310987146203315426,
+        5503453887584560513,
+        6206894841022541305,
+        7565245545460872275
+      ]
+    },
+    {
+      "trainingFixtureCount": 816,
+      "trainingEndKickoff": "2024-09-28T14:00:00+00:00",
+      "validationKickoff": "2024-09-28T16:30:00+00:00",
+      "validationFixtureIds": [
+        1046752353062804453
+      ]
+    },
+    {
+      "trainingFixtureCount": 817,
+      "trainingEndKickoff": "2024-09-28T16:30:00+00:00",
+      "validationKickoff": "2024-09-29T13:00:00+00:00",
+      "validationFixtureIds": [
+        3626467653364599592
+      ]
+    },
+    {
+      "trainingFixtureCount": 818,
+      "trainingEndKickoff": "2024-09-29T13:00:00+00:00",
+      "validationKickoff": "2024-09-29T15:30:00+00:00",
+      "validationFixtureIds": [
+        626819374500104129
+      ]
+    },
+    {
+      "trainingFixtureCount": 819,
+      "trainingEndKickoff": "2024-09-29T15:30:00+00:00",
+      "validationKickoff": "2024-09-30T19:00:00+00:00",
+      "validationFixtureIds": [
+        1359463143734209930
+      ]
+    },
+    {
+      "trainingFixtureCount": 820,
+      "trainingEndKickoff": "2024-09-30T19:00:00+00:00",
+      "validationKickoff": "2024-10-05T11:30:00+00:00",
+      "validationFixtureIds": [
+        502415939216253319
+      ]
+    },
+    {
+      "trainingFixtureCount": 821,
+      "trainingEndKickoff": "2024-10-05T11:30:00+00:00",
+      "validationKickoff": "2024-10-05T14:00:00+00:00",
+      "validationFixtureIds": [
+        900595983686207193,
+        2845696253398261557,
+        7910011730206354961,
+        7936837912599703763,
+        8780612335759071618
+      ]
+    },
+    {
+      "trainingFixtureCount": 826,
+      "trainingEndKickoff": "2024-10-05T14:00:00+00:00",
+      "validationKickoff": "2024-10-05T16:30:00+00:00",
+      "validationFixtureIds": [
+        7631052296857503090
+      ]
+    },
+    {
+      "trainingFixtureCount": 827,
+      "trainingEndKickoff": "2024-10-05T16:30:00+00:00",
+      "validationKickoff": "2024-10-06T13:00:00+00:00",
+      "validationFixtureIds": [
+        4121926224395067330,
+        5026671506036821295
+      ]
+    },
+    {
+      "trainingFixtureCount": 829,
+      "trainingEndKickoff": "2024-10-06T13:00:00+00:00",
+      "validationKickoff": "2024-10-06T15:30:00+00:00",
+      "validationFixtureIds": [
+        7424458251562327056
+      ]
+    },
+    {
+      "trainingFixtureCount": 830,
+      "trainingEndKickoff": "2024-10-06T15:30:00+00:00",
+      "validationKickoff": "2024-10-19T11:30:00+00:00",
+      "validationFixtureIds": [
+        4764524484911256241
+      ]
+    },
+    {
+      "trainingFixtureCount": 831,
+      "trainingEndKickoff": "2024-10-19T11:30:00+00:00",
+      "validationKickoff": "2024-10-19T14:00:00+00:00",
+      "validationFixtureIds": [
+        304245319254820247,
+        1291804406833742933,
+        7465859137291170968,
+        8183332543609212888,
+        8655343044532839755
+      ]
+    },
+    {
+      "trainingFixtureCount": 836,
+      "trainingEndKickoff": "2024-10-19T14:00:00+00:00",
+      "validationKickoff": "2024-10-19T16:30:00+00:00",
+      "validationFixtureIds": [
+        8560211345554392704
+      ]
+    },
+    {
+      "trainingFixtureCount": 837,
+      "trainingEndKickoff": "2024-10-19T16:30:00+00:00",
+      "validationKickoff": "2024-10-20T13:00:00+00:00",
+      "validationFixtureIds": [
+        5392184850394147400
+      ]
+    },
+    {
+      "trainingFixtureCount": 838,
+      "trainingEndKickoff": "2024-10-20T13:00:00+00:00",
+      "validationKickoff": "2024-10-20T15:30:00+00:00",
+      "validationFixtureIds": [
+        3554251961747594237
+      ]
+    },
+    {
+      "trainingFixtureCount": 839,
+      "trainingEndKickoff": "2024-10-20T15:30:00+00:00",
+      "validationKickoff": "2024-10-21T19:00:00+00:00",
+      "validationFixtureIds": [
+        577436794448043841
+      ]
+    },
+    {
+      "trainingFixtureCount": 840,
+      "trainingEndKickoff": "2024-10-21T19:00:00+00:00",
+      "validationKickoff": "2024-10-25T19:00:00+00:00",
+      "validationFixtureIds": [
+        8815565089659188057
+      ]
+    },
+    {
+      "trainingFixtureCount": 841,
+      "trainingEndKickoff": "2024-10-25T19:00:00+00:00",
+      "validationKickoff": "2024-10-26T14:00:00+00:00",
+      "validationFixtureIds": [
+        182696271519434514,
+        302973852238711366,
+        3587641466834110368,
+        6498709957908961799
+      ]
+    },
+    {
+      "trainingFixtureCount": 845,
+      "trainingEndKickoff": "2024-10-26T14:00:00+00:00",
+      "validationKickoff": "2024-10-26T16:30:00+00:00",
+      "validationFixtureIds": [
+        3792988055023389500
+      ]
+    },
+    {
+      "trainingFixtureCount": 846,
+      "trainingEndKickoff": "2024-10-26T16:30:00+00:00",
+      "validationKickoff": "2024-10-27T14:00:00+00:00",
+      "validationFixtureIds": [
+        3145025122818013754,
+        5348165411193168243,
+        5755357270728147482
+      ]
+    },
+    {
+      "trainingFixtureCount": 849,
+      "trainingEndKickoff": "2024-10-27T14:00:00+00:00",
+      "validationKickoff": "2024-10-27T16:30:00+00:00",
+      "validationFixtureIds": [
+        7913078446096644065
+      ]
+    },
+    {
+      "trainingFixtureCount": 850,
+      "trainingEndKickoff": "2024-10-27T16:30:00+00:00",
+      "validationKickoff": "2024-11-02T12:30:00+00:00",
+      "validationFixtureIds": [
+        6723875730880625204
+      ]
+    },
+    {
+      "trainingFixtureCount": 851,
+      "trainingEndKickoff": "2024-11-02T12:30:00+00:00",
+      "validationKickoff": "2024-11-02T15:00:00+00:00",
+      "validationFixtureIds": [
+        97418884889519325,
+        1619807806739092634,
+        1957700562106940878,
+        6852120372945067941,
+        8884862934242006679
+      ]
+    },
+    {
+      "trainingFixtureCount": 856,
+      "trainingEndKickoff": "2024-11-02T15:00:00+00:00",
+      "validationKickoff": "2024-11-02T17:30:00+00:00",
+      "validationFixtureIds": [
+        6107166539358850169
+      ]
+    },
+    {
+      "trainingFixtureCount": 857,
+      "trainingEndKickoff": "2024-11-02T17:30:00+00:00",
+      "validationKickoff": "2024-11-03T14:00:00+00:00",
+      "validationFixtureIds": [
+        4084875770955297302
+      ]
+    },
+    {
+      "trainingFixtureCount": 858,
+      "trainingEndKickoff": "2024-11-03T14:00:00+00:00",
+      "validationKickoff": "2024-11-03T16:30:00+00:00",
+      "validationFixtureIds": [
+        6628679952400470287
+      ]
+    },
+    {
+      "trainingFixtureCount": 859,
+      "trainingEndKickoff": "2024-11-03T16:30:00+00:00",
+      "validationKickoff": "2024-11-04T20:00:00+00:00",
+      "validationFixtureIds": [
+        1943692477330370509
+      ]
+    },
+    {
+      "trainingFixtureCount": 860,
+      "trainingEndKickoff": "2024-11-04T20:00:00+00:00",
+      "validationKickoff": "2024-11-09T15:00:00+00:00",
+      "validationFixtureIds": [
+        3763356357671062089,
+        4315573156647621113,
+        6992277234815750149,
+        8531579608079422749
+      ]
+    },
+    {
+      "trainingFixtureCount": 864,
+      "trainingEndKickoff": "2024-11-09T15:00:00+00:00",
+      "validationKickoff": "2024-11-09T17:30:00+00:00",
+      "validationFixtureIds": [
+        4207492529315831846
+      ]
+    },
+    {
+      "trainingFixtureCount": 865,
+      "trainingEndKickoff": "2024-11-09T17:30:00+00:00",
+      "validationKickoff": "2024-11-09T20:00:00+00:00",
+      "validationFixtureIds": [
+        5249567905393557191
+      ]
+    },
+    {
+      "trainingFixtureCount": 866,
+      "trainingEndKickoff": "2024-11-09T20:00:00+00:00",
+      "validationKickoff": "2024-11-10T14:00:00+00:00",
+      "validationFixtureIds": [
+        64177407608988280,
+        1418324528875724488,
+        7099796487116366977
+      ]
+    },
+    {
+      "trainingFixtureCount": 869,
+      "trainingEndKickoff": "2024-11-10T14:00:00+00:00",
+      "validationKickoff": "2024-11-10T16:30:00+00:00",
+      "validationFixtureIds": [
+        2443372172562326277
+      ]
+    },
+    {
+      "trainingFixtureCount": 870,
+      "trainingEndKickoff": "2024-11-10T16:30:00+00:00",
+      "validationKickoff": "2024-11-23T12:30:00+00:00",
+      "validationFixtureIds": [
+        1863162733807237108
+      ]
+    },
+    {
+      "trainingFixtureCount": 871,
+      "trainingEndKickoff": "2024-11-23T12:30:00+00:00",
+      "validationKickoff": "2024-11-23T15:00:00+00:00",
+      "validationFixtureIds": [
+        718335589028431139,
+        5116282997745261975,
+        8399919237138847517,
+        8833003131836040484,
+        9044880769767204587
+      ]
+    },
+    {
+      "trainingFixtureCount": 876,
+      "trainingEndKickoff": "2024-11-23T15:00:00+00:00",
+      "validationKickoff": "2024-11-23T17:30:00+00:00",
+      "validationFixtureIds": [
+        8735568888069748195
+      ]
+    },
+    {
+      "trainingFixtureCount": 877,
+      "trainingEndKickoff": "2024-11-23T17:30:00+00:00",
+      "validationKickoff": "2024-11-24T14:00:00+00:00",
+      "validationFixtureIds": [
+        9220817664984934515
+      ]
+    },
+    {
+      "trainingFixtureCount": 878,
+      "trainingEndKickoff": "2024-11-24T14:00:00+00:00",
+      "validationKickoff": "2024-11-24T16:30:00+00:00",
+      "validationFixtureIds": [
+        5838740188535661686
+      ]
+    },
+    {
+      "trainingFixtureCount": 879,
+      "trainingEndKickoff": "2024-11-24T16:30:00+00:00",
+      "validationKickoff": "2024-11-25T20:00:00+00:00",
+      "validationFixtureIds": [
+        3126705799063889742
+      ]
+    },
+    {
+      "trainingFixtureCount": 880,
+      "trainingEndKickoff": "2024-11-25T20:00:00+00:00",
+      "validationKickoff": "2024-11-29T20:00:00+00:00",
+      "validationFixtureIds": [
+        5693712662910262792
+      ]
+    },
+    {
+      "trainingFixtureCount": 881,
+      "trainingEndKickoff": "2024-11-29T20:00:00+00:00",
+      "validationKickoff": "2024-11-30T15:00:00+00:00",
+      "validationFixtureIds": [
+        2969841174689914564,
+        3549281592376990375,
+        5359477213094619766,
+        5477525257177243687
+      ]
+    },
+    {
+      "trainingFixtureCount": 885,
+      "trainingEndKickoff": "2024-11-30T15:00:00+00:00",
+      "validationKickoff": "2024-11-30T17:30:00+00:00",
+      "validationFixtureIds": [
+        3642112373536596831
+      ]
+    },
+    {
+      "trainingFixtureCount": 886,
+      "trainingEndKickoff": "2024-11-30T17:30:00+00:00",
+      "validationKickoff": "2024-12-01T13:30:00+00:00",
+      "validationFixtureIds": [
+        1607694133943048850,
+        2542730024186119762,
+        6574874955329285517
+      ]
+    },
+    {
+      "trainingFixtureCount": 889,
+      "trainingEndKickoff": "2024-12-01T13:30:00+00:00",
+      "validationKickoff": "2024-12-01T16:00:00+00:00",
+      "validationFixtureIds": [
+        1149282824471776042
+      ]
+    },
+    {
+      "trainingFixtureCount": 890,
+      "trainingEndKickoff": "2024-12-01T16:00:00+00:00",
+      "validationKickoff": "2024-12-03T19:30:00+00:00",
+      "validationFixtureIds": [
+        8301759540958187832
+      ]
+    },
+    {
+      "trainingFixtureCount": 891,
+      "trainingEndKickoff": "2024-12-03T19:30:00+00:00",
+      "validationKickoff": "2024-12-03T20:15:00+00:00",
+      "validationFixtureIds": [
+        3012536273978014949
+      ]
+    },
+    {
+      "trainingFixtureCount": 892,
+      "trainingEndKickoff": "2024-12-03T20:15:00+00:00",
+      "validationKickoff": "2024-12-04T19:30:00+00:00",
+      "validationFixtureIds": [
+        349922012632461359,
+        1146331045691646606,
+        1820493538838338469,
+        2224086312637859781
+      ]
+    },
+    {
+      "trainingFixtureCount": 896,
+      "trainingEndKickoff": "2024-12-04T19:30:00+00:00",
+      "validationKickoff": "2024-12-04T20:15:00+00:00",
+      "validationFixtureIds": [
+        1926171307490161591,
+        7119583651328903276
+      ]
+    },
+    {
+      "trainingFixtureCount": 898,
+      "trainingEndKickoff": "2024-12-04T20:15:00+00:00",
+      "validationKickoff": "2024-12-05T19:30:00+00:00",
+      "validationFixtureIds": [
+        6400239309826686946
+      ]
+    },
+    {
+      "trainingFixtureCount": 899,
+      "trainingEndKickoff": "2024-12-05T19:30:00+00:00",
+      "validationKickoff": "2024-12-05T20:15:00+00:00",
+      "validationFixtureIds": [
+        4320842615298969201
+      ]
+    },
+    {
+      "trainingFixtureCount": 900,
+      "trainingEndKickoff": "2024-12-05T20:15:00+00:00",
+      "validationKickoff": "2024-12-07T15:00:00+00:00",
+      "validationFixtureIds": [
+        3754467024124574099,
+        4468802010332918842,
+        5144334745825022280
+      ]
+    },
+    {
+      "trainingFixtureCount": 903,
+      "trainingEndKickoff": "2024-12-07T15:00:00+00:00",
+      "validationKickoff": "2024-12-07T17:30:00+00:00",
+      "validationFixtureIds": [
+        419390807500656167
+      ]
+    },
+    {
+      "trainingFixtureCount": 904,
+      "trainingEndKickoff": "2024-12-07T17:30:00+00:00",
+      "validationKickoff": "2024-12-08T14:00:00+00:00",
+      "validationFixtureIds": [
+        3304244795375011343,
+        6542336814582411592,
+        7654421597858836600
+      ]
+    },
+    {
+      "trainingFixtureCount": 907,
+      "trainingEndKickoff": "2024-12-08T14:00:00+00:00",
+      "validationKickoff": "2024-12-08T16:30:00+00:00",
+      "validationFixtureIds": [
+        5258164737100123652
+      ]
+    },
+    {
+      "trainingFixtureCount": 908,
+      "trainingEndKickoff": "2024-12-08T16:30:00+00:00",
+      "validationKickoff": "2024-12-09T20:00:00+00:00",
+      "validationFixtureIds": [
+        3225472520724052357
+      ]
+    },
+    {
+      "trainingFixtureCount": 909,
+      "trainingEndKickoff": "2024-12-09T20:00:00+00:00",
+      "validationKickoff": "2024-12-14T15:00:00+00:00",
+      "validationFixtureIds": [
+        2762863018322971261,
+        3245423835230565015,
+        4805482615859131823,
+        5890996499220741222
+      ]
+    },
+    {
+      "trainingFixtureCount": 913,
+      "trainingEndKickoff": "2024-12-14T15:00:00+00:00",
+      "validationKickoff": "2024-12-14T17:30:00+00:00",
+      "validationFixtureIds": [
+        913996239037248678
+      ]
+    },
+    {
+      "trainingFixtureCount": 914,
+      "trainingEndKickoff": "2024-12-14T17:30:00+00:00",
+      "validationKickoff": "2024-12-15T14:00:00+00:00",
+      "validationFixtureIds": [
+        2529096084768399420
+      ]
+    },
+    {
+      "trainingFixtureCount": 915,
+      "trainingEndKickoff": "2024-12-15T14:00:00+00:00",
+      "validationKickoff": "2024-12-15T16:30:00+00:00",
+      "validationFixtureIds": [
+        4639070041491695983
+      ]
+    },
+    {
+      "trainingFixtureCount": 916,
+      "trainingEndKickoff": "2024-12-15T16:30:00+00:00",
+      "validationKickoff": "2024-12-15T19:00:00+00:00",
+      "validationFixtureIds": [
+        1907491457129281326,
+        7577203919891990536
+      ]
+    },
+    {
+      "trainingFixtureCount": 918,
+      "trainingEndKickoff": "2024-12-15T19:00:00+00:00",
+      "validationKickoff": "2024-12-16T20:00:00+00:00",
+      "validationFixtureIds": [
+        259360036172701968
+      ]
+    },
+    {
+      "trainingFixtureCount": 919,
+      "trainingEndKickoff": "2024-12-16T20:00:00+00:00",
+      "validationKickoff": "2024-12-21T12:30:00+00:00",
+      "validationFixtureIds": [
+        1965899579642382669
+      ]
+    },
+    {
+      "trainingFixtureCount": 920,
+      "trainingEndKickoff": "2024-12-21T12:30:00+00:00",
+      "validationKickoff": "2024-12-21T15:00:00+00:00",
+      "validationFixtureIds": [
+        1624915338897611153,
+        4496139674925136719,
+        5932907698056889575
+      ]
+    },
+    {
+      "trainingFixtureCount": 923,
+      "trainingEndKickoff": "2024-12-21T15:00:00+00:00",
+      "validationKickoff": "2024-12-21T17:30:00+00:00",
+      "validationFixtureIds": [
+        6168324294680266980
+      ]
+    },
+    {
+      "trainingFixtureCount": 924,
+      "trainingEndKickoff": "2024-12-21T17:30:00+00:00",
+      "validationKickoff": "2024-12-22T14:00:00+00:00",
+      "validationFixtureIds": [
+        5140728485951114749,
+        5735167518809940217,
+        6980520234702731286,
+        7594827557677122254
+      ]
+    },
+    {
+      "trainingFixtureCount": 928,
+      "trainingEndKickoff": "2024-12-22T14:00:00+00:00",
+      "validationKickoff": "2024-12-22T16:30:00+00:00",
+      "validationFixtureIds": [
+        7913128495276363596
+      ]
+    },
+    {
+      "trainingFixtureCount": 929,
+      "trainingEndKickoff": "2024-12-22T16:30:00+00:00",
+      "validationKickoff": "2024-12-26T12:30:00+00:00",
+      "validationFixtureIds": [
+        6530519869512297646
+      ]
+    },
+    {
+      "trainingFixtureCount": 930,
+      "trainingEndKickoff": "2024-12-26T12:30:00+00:00",
+      "validationKickoff": "2024-12-26T15:00:00+00:00",
+      "validationFixtureIds": [
+        1051043854507811822,
+        3999357326989964221,
+        4157274894516566333,
+        4297355950191601746,
+        8414009099047517723
+      ]
+    },
+    {
+      "trainingFixtureCount": 935,
+      "trainingEndKickoff": "2024-12-26T15:00:00+00:00",
+      "validationKickoff": "2024-12-26T17:30:00+00:00",
+      "validationFixtureIds": [
+        5189177811280944289
+      ]
+    },
+    {
+      "trainingFixtureCount": 936,
+      "trainingEndKickoff": "2024-12-26T17:30:00+00:00",
+      "validationKickoff": "2024-12-26T20:00:00+00:00",
+      "validationFixtureIds": [
+        501977709554365545
+      ]
+    },
+    {
+      "trainingFixtureCount": 937,
+      "trainingEndKickoff": "2024-12-26T20:00:00+00:00",
+      "validationKickoff": "2024-12-27T19:30:00+00:00",
+      "validationFixtureIds": [
+        9126746442557686112
+      ]
+    },
+    {
+      "trainingFixtureCount": 938,
+      "trainingEndKickoff": "2024-12-27T19:30:00+00:00",
+      "validationKickoff": "2024-12-27T20:15:00+00:00",
+      "validationFixtureIds": [
+        3730308561070834420
+      ]
+    },
+    {
+      "trainingFixtureCount": 939,
+      "trainingEndKickoff": "2024-12-27T20:15:00+00:00",
+      "validationKickoff": "2024-12-29T14:30:00+00:00",
+      "validationFixtureIds": [
+        7286663564742991665
+      ]
+    },
+    {
+      "trainingFixtureCount": 940,
+      "trainingEndKickoff": "2024-12-29T14:30:00+00:00",
+      "validationKickoff": "2024-12-29T15:00:00+00:00",
+      "validationFixtureIds": [
+        2601093280303665628,
+        6831365452435967847,
+        7158580911845675411,
+        7639140241820383212
+      ]
+    },
+    {
+      "trainingFixtureCount": 944,
+      "trainingEndKickoff": "2024-12-29T15:00:00+00:00",
+      "validationKickoff": "2024-12-29T17:15:00+00:00",
+      "validationFixtureIds": [
+        3805895513475156056
+      ]
+    },
+    {
+      "trainingFixtureCount": 945,
+      "trainingEndKickoff": "2024-12-29T17:15:00+00:00",
+      "validationKickoff": "2024-12-30T19:45:00+00:00",
+      "validationFixtureIds": [
+        4325186479310719987,
+        7275462478265986591
+      ]
+    },
+    {
+      "trainingFixtureCount": 947,
+      "trainingEndKickoff": "2024-12-30T19:45:00+00:00",
+      "validationKickoff": "2024-12-30T20:00:00+00:00",
+      "validationFixtureIds": [
+        8434019148360169712
+      ]
+    },
+    {
+      "trainingFixtureCount": 948,
+      "trainingEndKickoff": "2024-12-30T20:00:00+00:00",
+      "validationKickoff": "2025-01-01T17:30:00+00:00",
+      "validationFixtureIds": [
+        8302539400857408889
+      ]
+    },
+    {
+      "trainingFixtureCount": 949,
+      "trainingEndKickoff": "2025-01-01T17:30:00+00:00",
+      "validationKickoff": "2025-01-04T12:30:00+00:00",
+      "validationFixtureIds": [
+        209944623295567210
+      ]
+    },
+    {
+      "trainingFixtureCount": 950,
+      "trainingEndKickoff": "2025-01-04T12:30:00+00:00",
+      "validationKickoff": "2025-01-04T15:00:00+00:00",
+      "validationFixtureIds": [
+        327636765398296477,
+        3218615156296101711,
+        4335283715616562905,
+        7590652174439403244,
+        9158395492420074547
+      ]
+    },
+    {
+      "trainingFixtureCount": 955,
+      "trainingEndKickoff": "2025-01-04T15:00:00+00:00",
+      "validationKickoff": "2025-01-04T17:30:00+00:00",
+      "validationFixtureIds": [
+        3894591703834099893
+      ]
+    },
+    {
+      "trainingFixtureCount": 956,
+      "trainingEndKickoff": "2025-01-04T17:30:00+00:00",
+      "validationKickoff": "2025-01-05T14:00:00+00:00",
+      "validationFixtureIds": [
+        2242112156527865375
+      ]
+    },
+    {
+      "trainingFixtureCount": 957,
+      "trainingEndKickoff": "2025-01-05T14:00:00+00:00",
+      "validationKickoff": "2025-01-05T16:30:00+00:00",
+      "validationFixtureIds": [
+        6217506976928287205
+      ]
+    },
+    {
+      "trainingFixtureCount": 958,
+      "trainingEndKickoff": "2025-01-05T16:30:00+00:00",
+      "validationKickoff": "2025-01-06T20:00:00+00:00",
+      "validationFixtureIds": [
+        790496014710667974
+      ]
+    },
+    {
+      "trainingFixtureCount": 959,
+      "trainingEndKickoff": "2025-01-06T20:00:00+00:00",
+      "validationKickoff": "2025-01-14T19:30:00+00:00",
+      "validationFixtureIds": [
+        4923373240725798693,
+        6557835792079310180,
+        8843757930163857054
+      ]
+    },
+    {
+      "trainingFixtureCount": 962,
+      "trainingEndKickoff": "2025-01-14T19:30:00+00:00",
+      "validationKickoff": "2025-01-14T20:00:00+00:00",
+      "validationFixtureIds": [
+        4942282554632779266
+      ]
+    },
+    {
+      "trainingFixtureCount": 963,
+      "trainingEndKickoff": "2025-01-14T20:00:00+00:00",
+      "validationKickoff": "2025-01-15T19:30:00+00:00",
+      "validationFixtureIds": [
+        2883322684329903588,
+        5296326742676289757,
+        7733988634455197786
+      ]
+    },
+    {
+      "trainingFixtureCount": 966,
+      "trainingEndKickoff": "2025-01-15T19:30:00+00:00",
+      "validationKickoff": "2025-01-15T20:00:00+00:00",
+      "validationFixtureIds": [
+        2623128630673033178
+      ]
+    },
+    {
+      "trainingFixtureCount": 967,
+      "trainingEndKickoff": "2025-01-15T20:00:00+00:00",
+      "validationKickoff": "2025-01-16T19:30:00+00:00",
+      "validationFixtureIds": [
+        4356098537705868388
+      ]
+    },
+    {
+      "trainingFixtureCount": 968,
+      "trainingEndKickoff": "2025-01-16T19:30:00+00:00",
+      "validationKickoff": "2025-01-16T20:00:00+00:00",
+      "validationFixtureIds": [
+        443455281197077890
+      ]
+    },
+    {
+      "trainingFixtureCount": 969,
+      "trainingEndKickoff": "2025-01-16T20:00:00+00:00",
+      "validationKickoff": "2025-01-18T12:30:00+00:00",
+      "validationFixtureIds": [
+        7090701271661676367
+      ]
+    },
+    {
+      "trainingFixtureCount": 970,
+      "trainingEndKickoff": "2025-01-18T12:30:00+00:00",
+      "validationKickoff": "2025-01-18T15:00:00+00:00",
+      "validationFixtureIds": [
+        2679497625335013696,
+        2957034438599468989,
+        4817342543196357472
+      ]
+    },
+    {
+      "trainingFixtureCount": 973,
+      "trainingEndKickoff": "2025-01-18T15:00:00+00:00",
+      "validationKickoff": "2025-01-18T17:30:00+00:00",
+      "validationFixtureIds": [
+        8123155488479798420
+      ]
+    },
+    {
+      "trainingFixtureCount": 974,
+      "trainingEndKickoff": "2025-01-18T17:30:00+00:00",
+      "validationKickoff": "2025-01-19T14:00:00+00:00",
+      "validationFixtureIds": [
+        1615842637621003707,
+        5483182000694878192,
+        9141365225709752646
+      ]
+    },
+    {
+      "trainingFixtureCount": 977,
+      "trainingEndKickoff": "2025-01-19T14:00:00+00:00",
+      "validationKickoff": "2025-01-19T16:30:00+00:00",
+      "validationFixtureIds": [
+        5803076136543648681
+      ]
+    },
+    {
+      "trainingFixtureCount": 978,
+      "trainingEndKickoff": "2025-01-19T16:30:00+00:00",
+      "validationKickoff": "2025-01-20T20:00:00+00:00",
+      "validationFixtureIds": [
+        783521417681128013
+      ]
+    },
+    {
+      "trainingFixtureCount": 979,
+      "trainingEndKickoff": "2025-01-20T20:00:00+00:00",
+      "validationKickoff": "2025-01-25T15:00:00+00:00",
+      "validationFixtureIds": [
+        3284256009213068211,
+        4154337000786523854,
+        4831598786498486369,
+        5576239219168039466,
+        7555111971985890889
+      ]
+    },
+    {
+      "trainingFixtureCount": 984,
+      "trainingEndKickoff": "2025-01-25T15:00:00+00:00",
+      "validationKickoff": "2025-01-25T17:30:00+00:00",
+      "validationFixtureIds": [
+        5805907205875548668
+      ]
+    },
+    {
+      "trainingFixtureCount": 985,
+      "trainingEndKickoff": "2025-01-25T17:30:00+00:00",
+      "validationKickoff": "2025-01-26T14:00:00+00:00",
+      "validationFixtureIds": [
+        751558008420237671,
+        6596348773972986456
+      ]
+    },
+    {
+      "trainingFixtureCount": 987,
+      "trainingEndKickoff": "2025-01-26T14:00:00+00:00",
+      "validationKickoff": "2025-01-26T16:30:00+00:00",
+      "validationFixtureIds": [
+        5898427556453013833
+      ]
+    },
+    {
+      "trainingFixtureCount": 988,
+      "trainingEndKickoff": "2025-01-26T16:30:00+00:00",
+      "validationKickoff": "2025-01-26T19:00:00+00:00",
+      "validationFixtureIds": [
+        372218740462427716
+      ]
+    },
+    {
+      "trainingFixtureCount": 989,
+      "trainingEndKickoff": "2025-01-26T19:00:00+00:00",
+      "validationKickoff": "2025-02-01T12:30:00+00:00",
+      "validationFixtureIds": [
+        494883445383381711
+      ]
+    },
+    {
+      "trainingFixtureCount": 990,
+      "trainingEndKickoff": "2025-02-01T12:30:00+00:00",
+      "validationKickoff": "2025-02-01T15:00:00+00:00",
+      "validationFixtureIds": [
+        1142819640366022023,
+        2889921723770198760,
+        4844322913869177101,
+        6914335318820193177
+      ]
+    },
+    {
+      "trainingFixtureCount": 994,
+      "trainingEndKickoff": "2025-02-01T15:00:00+00:00",
+      "validationKickoff": "2025-02-01T17:30:00+00:00",
+      "validationFixtureIds": [
+        2303543045279998273
+      ]
+    },
+    {
+      "trainingFixtureCount": 995,
+      "trainingEndKickoff": "2025-02-01T17:30:00+00:00",
+      "validationKickoff": "2025-02-02T14:00:00+00:00",
+      "validationFixtureIds": [
+        7001926324297583800,
+        9148495816265784670
+      ]
+    },
+    {
+      "trainingFixtureCount": 997,
+      "trainingEndKickoff": "2025-02-02T14:00:00+00:00",
+      "validationKickoff": "2025-02-02T16:30:00+00:00",
+      "validationFixtureIds": [
+        171616106347831135
+      ]
+    },
+    {
+      "trainingFixtureCount": 998,
+      "trainingEndKickoff": "2025-02-02T16:30:00+00:00",
+      "validationKickoff": "2025-02-03T20:00:00+00:00",
+      "validationFixtureIds": [
+        5899557335263917237
+      ]
+    },
+    {
+      "trainingFixtureCount": 999,
+      "trainingEndKickoff": "2025-02-03T20:00:00+00:00",
+      "validationKickoff": "2025-02-12T19:30:00+00:00",
+      "validationFixtureIds": [
+        1559643873944001256
+      ]
+    },
+    {
+      "trainingFixtureCount": 1000,
+      "trainingEndKickoff": "2025-02-12T19:30:00+00:00",
+      "validationKickoff": "2025-02-14T20:00:00+00:00",
+      "validationFixtureIds": [
+        5580882489524460216
+      ]
+    },
+    {
+      "trainingFixtureCount": 1001,
+      "trainingEndKickoff": "2025-02-14T20:00:00+00:00",
+      "validationKickoff": "2025-02-15T12:30:00+00:00",
+      "validationFixtureIds": [
+        6457533103850947803
+      ]
+    },
+    {
+      "trainingFixtureCount": 1002,
+      "trainingEndKickoff": "2025-02-15T12:30:00+00:00",
+      "validationKickoff": "2025-02-15T15:00:00+00:00",
+      "validationFixtureIds": [
+        1800455998710103932,
+        4105855548034379713,
+        4781877303016207025,
+        5479395295208649650,
+        8165572197383185027
+      ]
+    },
+    {
+      "trainingFixtureCount": 1007,
+      "trainingEndKickoff": "2025-02-15T15:00:00+00:00",
+      "validationKickoff": "2025-02-15T17:30:00+00:00",
+      "validationFixtureIds": [
+        7188424079988206101
+      ]
+    },
+    {
+      "trainingFixtureCount": 1008,
+      "trainingEndKickoff": "2025-02-15T17:30:00+00:00",
+      "validationKickoff": "2025-02-16T14:00:00+00:00",
+      "validationFixtureIds": [
+        6972602481644008335
+      ]
+    },
+    {
+      "trainingFixtureCount": 1009,
+      "trainingEndKickoff": "2025-02-16T14:00:00+00:00",
+      "validationKickoff": "2025-02-16T16:30:00+00:00",
+      "validationFixtureIds": [
+        14063433406413528
+      ]
+    },
+    {
+      "trainingFixtureCount": 1010,
+      "trainingEndKickoff": "2025-02-16T16:30:00+00:00",
+      "validationKickoff": "2025-02-19T19:30:00+00:00",
+      "validationFixtureIds": [
+        1535002292143690430
+      ]
+    },
+    {
+      "trainingFixtureCount": 1011,
+      "trainingEndKickoff": "2025-02-19T19:30:00+00:00",
+      "validationKickoff": "2025-02-21T20:00:00+00:00",
+      "validationFixtureIds": [
+        929834810055391317
+      ]
+    },
+    {
+      "trainingFixtureCount": 1012,
+      "trainingEndKickoff": "2025-02-21T20:00:00+00:00",
+      "validationKickoff": "2025-02-22T12:30:00+00:00",
+      "validationFixtureIds": [
+        9189695186837782932
+      ]
+    },
+    {
+      "trainingFixtureCount": 1013,
+      "trainingEndKickoff": "2025-02-22T12:30:00+00:00",
+      "validationKickoff": "2025-02-22T15:00:00+00:00",
+      "validationFixtureIds": [
+        433865459217196207,
+        1018020109675568503,
+        4714090946329167578,
+        5260351815109619677,
+        9045171245419766257
+      ]
+    },
+    {
+      "trainingFixtureCount": 1018,
+      "trainingEndKickoff": "2025-02-22T15:00:00+00:00",
+      "validationKickoff": "2025-02-22T17:30:00+00:00",
+      "validationFixtureIds": [
+        1646751885380764504
+      ]
+    },
+    {
+      "trainingFixtureCount": 1019,
+      "trainingEndKickoff": "2025-02-22T17:30:00+00:00",
+      "validationKickoff": "2025-02-23T14:00:00+00:00",
+      "validationFixtureIds": [
+        4082678501735188227
+      ]
+    },
+    {
+      "trainingFixtureCount": 1020,
+      "trainingEndKickoff": "2025-02-23T14:00:00+00:00",
+      "validationKickoff": "2025-02-23T16:30:00+00:00",
+      "validationFixtureIds": [
+        1455956492746952501
+      ]
+    },
+    {
+      "trainingFixtureCount": 1021,
+      "trainingEndKickoff": "2025-02-23T16:30:00+00:00",
+      "validationKickoff": "2025-02-25T19:30:00+00:00",
+      "validationFixtureIds": [
+        371105292957947832,
+        3233934498741187989,
+        4411896544270625359
+      ]
+    },
+    {
+      "trainingFixtureCount": 1024,
+      "trainingEndKickoff": "2025-02-25T19:30:00+00:00",
+      "validationKickoff": "2025-02-25T20:15:00+00:00",
+      "validationFixtureIds": [
+        6186363593639074577
+      ]
+    },
+    {
+      "trainingFixtureCount": 1025,
+      "trainingEndKickoff": "2025-02-25T20:15:00+00:00",
+      "validationKickoff": "2025-02-26T19:30:00+00:00",
+      "validationFixtureIds": [
+        1800125293299812984,
+        2615754748339813255,
+        4083004431592819006,
+        7531268252633724704
+      ]
+    },
+    {
+      "trainingFixtureCount": 1029,
+      "trainingEndKickoff": "2025-02-26T19:30:00+00:00",
+      "validationKickoff": "2025-02-26T20:15:00+00:00",
+      "validationFixtureIds": [
+        9065817557172979250
+      ]
+    },
+    {
+      "trainingFixtureCount": 1030,
+      "trainingEndKickoff": "2025-02-26T20:15:00+00:00",
+      "validationKickoff": "2025-02-27T20:00:00+00:00",
+      "validationFixtureIds": [
+        1865240598275256889
+      ]
+    },
+    {
+      "trainingFixtureCount": 1031,
+      "trainingEndKickoff": "2025-02-27T20:00:00+00:00",
+      "validationKickoff": "2025-03-08T12:30:00+00:00",
+      "validationFixtureIds": [
+        9165419645158443699
+      ]
+    },
+    {
+      "trainingFixtureCount": 1032,
+      "trainingEndKickoff": "2025-03-08T12:30:00+00:00",
+      "validationKickoff": "2025-03-08T15:00:00+00:00",
+      "validationFixtureIds": [
+        1113025707661099664,
+        3795464901090798516,
+        6462132352564676321
+      ]
+    },
+    {
+      "trainingFixtureCount": 1035,
+      "trainingEndKickoff": "2025-03-08T15:00:00+00:00",
+      "validationKickoff": "2025-03-08T17:30:00+00:00",
+      "validationFixtureIds": [
+        1888278932754207152
+      ]
+    },
+    {
+      "trainingFixtureCount": 1036,
+      "trainingEndKickoff": "2025-03-08T17:30:00+00:00",
+      "validationKickoff": "2025-03-08T20:00:00+00:00",
+      "validationFixtureIds": [
+        1133646188348636488
+      ]
+    },
+    {
+      "trainingFixtureCount": 1037,
+      "trainingEndKickoff": "2025-03-08T20:00:00+00:00",
+      "validationKickoff": "2025-03-09T14:00:00+00:00",
+      "validationFixtureIds": [
+        7833920619931124153,
+        8172686354600438422
+      ]
+    },
+    {
+      "trainingFixtureCount": 1039,
+      "trainingEndKickoff": "2025-03-09T14:00:00+00:00",
+      "validationKickoff": "2025-03-09T16:30:00+00:00",
+      "validationFixtureIds": [
+        6360972435460967399
+      ]
+    },
+    {
+      "trainingFixtureCount": 1040,
+      "trainingEndKickoff": "2025-03-09T16:30:00+00:00",
+      "validationKickoff": "2025-03-10T20:00:00+00:00",
+      "validationFixtureIds": [
+        7978755240839170179
+      ]
+    },
+    {
+      "trainingFixtureCount": 1041,
+      "trainingEndKickoff": "2025-03-10T20:00:00+00:00",
+      "validationKickoff": "2025-03-15T15:00:00+00:00",
+      "validationFixtureIds": [
+        3376994944533544986,
+        6521658119432601539,
+        7477167474379921526,
+        8690295841149127142
+      ]
+    },
+    {
+      "trainingFixtureCount": 1045,
+      "trainingEndKickoff": "2025-03-15T15:00:00+00:00",
+      "validationKickoff": "2025-03-15T17:30:00+00:00",
+      "validationFixtureIds": [
+        6678473263349809916
+      ]
+    },
+    {
+      "trainingFixtureCount": 1046,
+      "trainingEndKickoff": "2025-03-15T17:30:00+00:00",
+      "validationKickoff": "2025-03-16T13:30:00+00:00",
+      "validationFixtureIds": [
+        2583116508646963329,
+        5945414054946301295
+      ]
+    },
+    {
+      "trainingFixtureCount": 1048,
+      "trainingEndKickoff": "2025-03-16T13:30:00+00:00",
+      "validationKickoff": "2025-03-16T19:00:00+00:00",
+      "validationFixtureIds": [
+        2278309017252419949
+      ]
+    },
+    {
+      "trainingFixtureCount": 1049,
+      "trainingEndKickoff": "2025-03-16T19:00:00+00:00",
+      "validationKickoff": "2025-04-01T18:45:00+00:00",
+      "validationFixtureIds": [
+        2079938879374299659,
+        8361302924003496346
+      ]
+    },
+    {
+      "trainingFixtureCount": 1051,
+      "trainingEndKickoff": "2025-04-01T18:45:00+00:00",
+      "validationKickoff": "2025-04-01T19:00:00+00:00",
+      "validationFixtureIds": [
+        3598928482325175860
+      ]
+    },
+    {
+      "trainingFixtureCount": 1052,
+      "trainingEndKickoff": "2025-04-01T19:00:00+00:00",
+      "validationKickoff": "2025-04-02T18:45:00+00:00",
+      "validationFixtureIds": [
+        1666062426026834464,
+        4155411046257205293,
+        7408787212842229781,
+        7839768895404862626,
+        8266302639816242828
+      ]
+    },
+    {
+      "trainingFixtureCount": 1057,
+      "trainingEndKickoff": "2025-04-02T18:45:00+00:00",
+      "validationKickoff": "2025-04-02T19:00:00+00:00",
+      "validationFixtureIds": [
+        7208563998802273046
+      ]
+    },
+    {
+      "trainingFixtureCount": 1058,
+      "trainingEndKickoff": "2025-04-02T19:00:00+00:00",
+      "validationKickoff": "2025-04-03T19:00:00+00:00",
+      "validationFixtureIds": [
+        3891994357495104836
+      ]
+    },
+    {
+      "trainingFixtureCount": 1059,
+      "trainingEndKickoff": "2025-04-03T19:00:00+00:00",
+      "validationKickoff": "2025-04-05T11:30:00+00:00",
+      "validationFixtureIds": [
+        2826239146709352561
+      ]
+    },
+    {
+      "trainingFixtureCount": 1060,
+      "trainingEndKickoff": "2025-04-05T11:30:00+00:00",
+      "validationKickoff": "2025-04-05T14:00:00+00:00",
+      "validationFixtureIds": [
+        2383528931644862854,
+        2617132112985227145,
+        3565764660256438162
+      ]
+    },
+    {
+      "trainingFixtureCount": 1063,
+      "trainingEndKickoff": "2025-04-05T14:00:00+00:00",
+      "validationKickoff": "2025-04-05T16:30:00+00:00",
+      "validationFixtureIds": [
+        5639233375565873396
+      ]
+    },
+    {
+      "trainingFixtureCount": 1064,
+      "trainingEndKickoff": "2025-04-05T16:30:00+00:00",
+      "validationKickoff": "2025-04-06T13:00:00+00:00",
+      "validationFixtureIds": [
+        3404059491893417085,
+        6459399946982377781,
+        8040165737340306538
+      ]
+    },
+    {
+      "trainingFixtureCount": 1067,
+      "trainingEndKickoff": "2025-04-06T13:00:00+00:00",
+      "validationKickoff": "2025-04-06T15:30:00+00:00",
+      "validationFixtureIds": [
+        5443430407742743219
+      ]
+    },
+    {
+      "trainingFixtureCount": 1068,
+      "trainingEndKickoff": "2025-04-06T15:30:00+00:00",
+      "validationKickoff": "2025-04-07T19:00:00+00:00",
+      "validationFixtureIds": [
+        2396282184958897883
+      ]
+    },
+    {
+      "trainingFixtureCount": 1069,
+      "trainingEndKickoff": "2025-04-07T19:00:00+00:00",
+      "validationKickoff": "2025-04-12T11:30:00+00:00",
+      "validationFixtureIds": [
+        9124351236235581142
+      ]
+    },
+    {
+      "trainingFixtureCount": 1070,
+      "trainingEndKickoff": "2025-04-12T11:30:00+00:00",
+      "validationKickoff": "2025-04-12T14:00:00+00:00",
+      "validationFixtureIds": [
+        5893543047358187784,
+        6056605341884652987,
+        9069614327372094944
+      ]
+    },
+    {
+      "trainingFixtureCount": 1073,
+      "trainingEndKickoff": "2025-04-12T14:00:00+00:00",
+      "validationKickoff": "2025-04-12T16:30:00+00:00",
+      "validationFixtureIds": [
+        3027398790463350682
+      ]
+    },
+    {
+      "trainingFixtureCount": 1074,
+      "trainingEndKickoff": "2025-04-12T16:30:00+00:00",
+      "validationKickoff": "2025-04-13T13:00:00+00:00",
+      "validationFixtureIds": [
+        1034377828511556067,
+        2089278095022135588,
+        8625095144000898350
+      ]
+    },
+    {
+      "trainingFixtureCount": 1077,
+      "trainingEndKickoff": "2025-04-13T13:00:00+00:00",
+      "validationKickoff": "2025-04-13T15:30:00+00:00",
+      "validationFixtureIds": [
+        1140762982494876579
+      ]
+    },
+    {
+      "trainingFixtureCount": 1078,
+      "trainingEndKickoff": "2025-04-13T15:30:00+00:00",
+      "validationKickoff": "2025-04-14T19:00:00+00:00",
+      "validationFixtureIds": [
+        7895614688970405343
+      ]
+    },
+    {
+      "trainingFixtureCount": 1079,
+      "trainingEndKickoff": "2025-04-14T19:00:00+00:00",
+      "validationKickoff": "2025-04-16T18:30:00+00:00",
+      "validationFixtureIds": [
+        5837738246467576945
+      ]
+    },
+    {
+      "trainingFixtureCount": 1080,
+      "trainingEndKickoff": "2025-04-16T18:30:00+00:00",
+      "validationKickoff": "2025-04-19T14:00:00+00:00",
+      "validationFixtureIds": [
+        30054715918533859,
+        1149601200884488835,
+        1240792642634043198,
+        4356163342051035409
+      ]
+    },
+    {
+      "trainingFixtureCount": 1084,
+      "trainingEndKickoff": "2025-04-19T14:00:00+00:00",
+      "validationKickoff": "2025-04-19T16:30:00+00:00",
+      "validationFixtureIds": [
+        8848882276922155763
+      ]
+    },
+    {
+      "trainingFixtureCount": 1085,
+      "trainingEndKickoff": "2025-04-19T16:30:00+00:00",
+      "validationKickoff": "2025-04-20T13:00:00+00:00",
+      "validationFixtureIds": [
+        3396623892548716002,
+        6705311555487605934,
+        7450632299044866029
+      ]
+    },
+    {
+      "trainingFixtureCount": 1088,
+      "trainingEndKickoff": "2025-04-20T13:00:00+00:00",
+      "validationKickoff": "2025-04-20T15:30:00+00:00",
+      "validationFixtureIds": [
+        116573938722177309
+      ]
+    },
+    {
+      "trainingFixtureCount": 1089,
+      "trainingEndKickoff": "2025-04-20T15:30:00+00:00",
+      "validationKickoff": "2025-04-21T19:00:00+00:00",
+      "validationFixtureIds": [
+        6316036445208186560
+      ]
+    },
+    {
+      "trainingFixtureCount": 1090,
+      "trainingEndKickoff": "2025-04-21T19:00:00+00:00",
+      "validationKickoff": "2025-04-22T19:00:00+00:00",
+      "validationFixtureIds": [
+        3246684735243795708
+      ]
+    },
+    {
+      "trainingFixtureCount": 1091,
+      "trainingEndKickoff": "2025-04-22T19:00:00+00:00",
+      "validationKickoff": "2025-04-23T19:00:00+00:00",
+      "validationFixtureIds": [
+        6183604708843338064
+      ]
+    },
+    {
+      "trainingFixtureCount": 1092,
+      "trainingEndKickoff": "2025-04-23T19:00:00+00:00",
+      "validationKickoff": "2025-04-26T11:30:00+00:00",
+      "validationFixtureIds": [
+        8162980415206069094
+      ]
+    },
+    {
+      "trainingFixtureCount": 1093,
+      "trainingEndKickoff": "2025-04-26T11:30:00+00:00",
+      "validationKickoff": "2025-04-26T14:00:00+00:00",
+      "validationFixtureIds": [
+        2449407540477335740,
+        4004581719259120759,
+        6616840472951910301,
+        8288972669782729062
+      ]
+    },
+    {
+      "trainingFixtureCount": 1097,
+      "trainingEndKickoff": "2025-04-26T14:00:00+00:00",
+      "validationKickoff": "2025-04-27T13:00:00+00:00",
+      "validationFixtureIds": [
+        7912037378672783181
+      ]
+    },
+    {
+      "trainingFixtureCount": 1098,
+      "trainingEndKickoff": "2025-04-27T13:00:00+00:00",
+      "validationKickoff": "2025-04-27T15:30:00+00:00",
+      "validationFixtureIds": [
+        7136197129239939607
+      ]
+    },
+    {
+      "trainingFixtureCount": 1099,
+      "trainingEndKickoff": "2025-04-27T15:30:00+00:00",
+      "validationKickoff": "2025-05-01T18:30:00+00:00",
+      "validationFixtureIds": [
+        8353120568214599834
+      ]
+    },
+    {
+      "trainingFixtureCount": 1100,
+      "trainingEndKickoff": "2025-05-01T18:30:00+00:00",
+      "validationKickoff": "2025-05-02T19:00:00+00:00",
+      "validationFixtureIds": [
+        3970555811128708473
+      ]
+    },
+    {
+      "trainingFixtureCount": 1101,
+      "trainingEndKickoff": "2025-05-02T19:00:00+00:00",
+      "validationKickoff": "2025-05-03T11:30:00+00:00",
+      "validationFixtureIds": [
+        70888408818142730
+      ]
+    },
+    {
+      "trainingFixtureCount": 1102,
+      "trainingEndKickoff": "2025-05-03T11:30:00+00:00",
+      "validationKickoff": "2025-05-03T14:00:00+00:00",
+      "validationFixtureIds": [
+        128453352996379658,
+        5461723416965205077
+      ]
+    },
+    {
+      "trainingFixtureCount": 1104,
+      "trainingEndKickoff": "2025-05-03T14:00:00+00:00",
+      "validationKickoff": "2025-05-03T16:30:00+00:00",
+      "validationFixtureIds": [
+        3950364061900749474
+      ]
+    },
+    {
+      "trainingFixtureCount": 1105,
+      "trainingEndKickoff": "2025-05-03T16:30:00+00:00",
+      "validationKickoff": "2025-05-04T13:00:00+00:00",
+      "validationFixtureIds": [
+        1334506061378524778,
+        2463644868704774564,
+        3444059317056308556
+      ]
+    },
+    {
+      "trainingFixtureCount": 1108,
+      "trainingEndKickoff": "2025-05-04T13:00:00+00:00",
+      "validationKickoff": "2025-05-04T15:30:00+00:00",
+      "validationFixtureIds": [
+        8276626415028267341
+      ]
+    },
+    {
+      "trainingFixtureCount": 1109,
+      "trainingEndKickoff": "2025-05-04T15:30:00+00:00",
+      "validationKickoff": "2025-05-05T19:00:00+00:00",
+      "validationFixtureIds": [
+        9113509494375428915
+      ]
+    },
+    {
+      "trainingFixtureCount": 1110,
+      "trainingEndKickoff": "2025-05-05T19:00:00+00:00",
+      "validationKickoff": "2025-05-10T14:00:00+00:00",
+      "validationFixtureIds": [
+        451796268106560849,
+        1990767751855057905,
+        3151678996901567942,
+        5020956777718806846
+      ]
+    },
+    {
+      "trainingFixtureCount": 1114,
+      "trainingEndKickoff": "2025-05-10T14:00:00+00:00",
+      "validationKickoff": "2025-05-10T16:30:00+00:00",
+      "validationFixtureIds": [
+        7214676757277144439
+      ]
+    },
+    {
+      "trainingFixtureCount": 1115,
+      "trainingEndKickoff": "2025-05-10T16:30:00+00:00",
+      "validationKickoff": "2025-05-11T11:00:00+00:00",
+      "validationFixtureIds": [
+        4665507761815240250
+      ]
+    },
+    {
+      "trainingFixtureCount": 1116,
+      "trainingEndKickoff": "2025-05-11T11:00:00+00:00",
+      "validationKickoff": "2025-05-11T13:15:00+00:00",
+      "validationFixtureIds": [
+        6197657547120224619,
+        7085802642399822972,
+        8056139631415999046
+      ]
+    },
+    {
+      "trainingFixtureCount": 1119,
+      "trainingEndKickoff": "2025-05-11T13:15:00+00:00",
+      "validationKickoff": "2025-05-11T15:30:00+00:00",
+      "validationFixtureIds": [
+        2886355577595169358
+      ]
+    },
+    {
+      "trainingFixtureCount": 1120,
+      "trainingEndKickoff": "2025-05-11T15:30:00+00:00",
+      "validationKickoff": "2025-05-16T18:30:00+00:00",
+      "validationFixtureIds": [
+        3200527694315548495
+      ]
+    },
+    {
+      "trainingFixtureCount": 1121,
+      "trainingEndKickoff": "2025-05-16T18:30:00+00:00",
+      "validationKickoff": "2025-05-16T19:15:00+00:00",
+      "validationFixtureIds": [
+        3232927407547446917
+      ]
+    },
+    {
+      "trainingFixtureCount": 1122,
+      "trainingEndKickoff": "2025-05-16T19:15:00+00:00",
+      "validationKickoff": "2025-05-18T11:00:00+00:00",
+      "validationFixtureIds": [
+        8257595295418740367
+      ]
+    },
+    {
+      "trainingFixtureCount": 1123,
+      "trainingEndKickoff": "2025-05-18T11:00:00+00:00",
+      "validationKickoff": "2025-05-18T13:15:00+00:00",
+      "validationFixtureIds": [
+        8532662989699304713
+      ]
+    },
+    {
+      "trainingFixtureCount": 1124,
+      "trainingEndKickoff": "2025-05-18T13:15:00+00:00",
+      "validationKickoff": "2025-05-18T14:00:00+00:00",
+      "validationFixtureIds": [
+        3831684379134709357,
+        7876241514038889611
+      ]
+    },
+    {
+      "trainingFixtureCount": 1126,
+      "trainingEndKickoff": "2025-05-18T14:00:00+00:00",
+      "validationKickoff": "2025-05-18T15:30:00+00:00",
+      "validationFixtureIds": [
+        5624176639917616528
+      ]
+    },
+    {
+      "trainingFixtureCount": 1127,
+      "trainingEndKickoff": "2025-05-18T15:30:00+00:00",
+      "validationKickoff": "2025-05-19T19:00:00+00:00",
+      "validationFixtureIds": [
+        6750169450098987921
+      ]
+    },
+    {
+      "trainingFixtureCount": 1128,
+      "trainingEndKickoff": "2025-05-19T19:00:00+00:00",
+      "validationKickoff": "2025-05-20T19:00:00+00:00",
+      "validationFixtureIds": [
+        4369198562979437642,
+        6814590636720871103
+      ]
+    },
+    {
+      "trainingFixtureCount": 1130,
+      "trainingEndKickoff": "2025-05-20T19:00:00+00:00",
+      "validationKickoff": "2025-05-25T15:00:00+00:00",
+      "validationFixtureIds": [
+        2842659040229434279,
+        4342584723046093623,
+        5187638872287081392,
+        7132839954186502160,
+        7636087739370683264,
+        7732579854774917669,
+        7832978580079221839,
+        8015349712300878692,
+        8559381346320696690,
+        8731381766987905066
+      ]
+    }
+  ],
+  "modelParameters": {
+    "priorMatches": 4,
+    "maxGoals": 10
+  },
+  "datasetSha256": "9d64a04ba68a320a1937ebb540f2a2a38e48f8b655df9a007e665a4ec0182bb3",
+  "chronologicalExpandingWindow": true,
+  "sameKickoffBatchExcludedFromTraining": true,
+  "metrics": {
+    "brier1X2": 0.5842616242974393,
+    "logLoss1X2": 0.9829748015396313,
+    "goalAbsError": 1.898517675262958,
+    "naiveBrier1X2": 0.6476003619430952,
+    "naiveLogLoss1X2": 1.0694199193045892
+  },
+  "calibrationTopClass": [
+    {
+      "lower": 0.3,
+      "upper": 0.4,
+      "count": 88,
+      "meanConfidence": 0.3813529919207873,
+      "accuracy": 0.4090909090909091
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "count": 230,
+      "meanConfidence": 0.4469490562236153,
+      "accuracy": 0.43043478260869567
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6,
+      "count": 205,
+      "meanConfidence": 0.5490361181347239,
+      "accuracy": 0.5365853658536586
+    },
+    {
+      "lower": 0.6,
+      "upper": 0.7,
+      "count": 136,
+      "meanConfidence": 0.6517403196939239,
+      "accuracy": 0.6176470588235294
+    },
+    {
+      "lower": 0.7,
+      "upper": 0.8,
+      "count": 73,
+      "meanConfidence": 0.7460789456264564,
+      "accuracy": 0.6986301369863014
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "count": 25,
+      "meanConfidence": 0.8379514845910028,
+      "accuracy": 0.84
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "count": 3,
+      "meanConfidence": 0.9156934024166722,
+      "accuracy": 1.0
+    }
+  ],
+  "calibrationByOutcome": {
+    "home": {
+      "expectedCalibrationError": 0.03630977649250751,
+      "bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 7,
+          "meanProbability": 0.06049602589243884,
+          "observedFrequency": 0.0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 66,
+          "meanProbability": 0.15419039495059897,
+          "observedFrequency": 0.15151515151515152
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 90,
+          "meanProbability": 0.25241675631517635,
+          "observedFrequency": 0.18888888888888888
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 140,
+          "meanProbability": 0.3527630953304805,
+          "observedFrequency": 0.37857142857142856
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 141,
+          "meanProbability": 0.4486840055664154,
+          "observedFrequency": 0.4326241134751773
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 133,
+          "meanProbability": 0.5482067556451018,
+          "observedFrequency": 0.5112781954887218
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 96,
+          "meanProbability": 0.6518149117878652,
+          "observedFrequency": 0.6041666666666666
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 63,
+          "meanProbability": 0.7485386073902164,
+          "observedFrequency": 0.6666666666666666
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 21,
+          "meanProbability": 0.8331576053052995,
+          "observedFrequency": 0.8571428571428571
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "count": 3,
+          "meanProbability": 0.9156934024166722,
+          "observedFrequency": 1.0
+        }
+      ]
+    },
+    "draw": {
+      "expectedCalibrationError": 0.010910956014055548,
+      "bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 10,
+          "meanProbability": 0.08179492528994631,
+          "observedFrequency": 0.0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 182,
+          "meanProbability": 0.16503654045559663,
+          "observedFrequency": 0.19230769230769232
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 560,
+          "meanProbability": 0.24275534586623096,
+          "observedFrequency": 0.24642857142857144
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 8,
+          "meanProbability": 0.3067526707238335,
+          "observedFrequency": 0.25
+        }
+      ]
+    },
+    "away": {
+      "expectedCalibrationError": 0.022638192531841433,
+      "bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "count": 52,
+          "meanProbability": 0.07052478039183269,
+          "observedFrequency": 0.09615384615384616
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 165,
+          "meanProbability": 0.15161835378032434,
+          "observedFrequency": 0.17575757575757575
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 173,
+          "meanProbability": 0.2523797646738562,
+          "observedFrequency": 0.26011560693641617
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 155,
+          "meanProbability": 0.34549024805029893,
+          "observedFrequency": 0.3741935483870968
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 89,
+          "meanProbability": 0.44420042861311165,
+          "observedFrequency": 0.42696629213483145
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 72,
+          "meanProbability": 0.5505681349558311,
+          "observedFrequency": 0.5833333333333334
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 40,
+          "meanProbability": 0.6515612986684644,
+          "observedFrequency": 0.65
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 10,
+          "meanProbability": 0.7305830765147687,
+          "observedFrequency": 0.9
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 4,
+          "meanProbability": 0.8631193508409452,
+          "observedFrequency": 0.75
+        }
+      ]
+    }
+  },
+  "bySeason": {
+    "2023": {
+      "fixtures": 380,
+      "brier1X2": 0.571120487619233,
+      "logLoss1X2": 0.9649055777951713,
+      "goalAbsError": 1.9644233734731806
+    },
+    "2024": {
+      "fixtures": 380,
+      "brier1X2": 0.5974027609756457,
+      "logLoss1X2": 1.0010440252840913,
+      "goalAbsError": 1.8326119770527354
+    }
+  },
+  "warning": "Historical score validation only. This report does not prove betting profitability, does not approve SAFE/TOP1, and does not approve DUPLAZÓ.",
+  "schemaVersion": 1,
+  "inferenceCodeSha256": "6ffc1f63a56e233d63063118c8e616a3e382fadb9ee592c91a6515678ec3c78c",
+  "dataProvenance": {
+    "provider": "OpenFootball",
+    "leagueId": 39,
+    "seasons": [
+      2022,
+      2023,
+      2024
+    ],
+    "fixtureCount": 1140,
+    "seasonFixtureCounts": {
+      "2022": 380,
+      "2023": 380,
+      "2024": 380
+    },
+    "trainingWarmupFixtures": 380,
+    "outOfSampleFixtures": 760
+  },
+  "approvalReadiness": "candidate_for_odds_backtest_and_human_review",
+  "approvalBlockers": [],
+  "requiredBeforeProduction": [
+    "positive_net_roi_from_a_separate_walk_forward_odds_backtest",
+    "positive_closing_line_value_from_a_separate_walk_forward_odds_backtest",
+    "explicit_human_review_and_approval_manifest"
+  ],
+  "productionApproved": false
+}

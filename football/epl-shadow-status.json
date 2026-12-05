@@ -2,34 +2,42 @@
   "schemaVersion": 1,
   "feedType": "footiq-ai-epl-shadow-status",
   "provider": "FootIQ-AI",
-  "generatedAt": "2026-12-05T11:27:46.146011+00:00",
-  "status": "waiting_for_history",
-  "nextStep": "Töltsd be a 2022, 2023 és 2024-es teljes angol Premier League szezont (szezononként 380 lezárt mérkőzés).",
+  "generatedAt": "2026-12-05T11:52:46.227888+00:00",
+  "status": "waiting_for_fresh_fixtures",
+  "nextStep": "Friss, teljes DataSportsAPI globális fixture-pillanatkép szükséges (legfeljebb 15 perces).",
   "checks": {
     "historicalData": {
-      "status": "blocked",
-      "reason": "file_missing",
+      "status": "ready",
+      "reason": null,
       "expectedSeasons": [
         2022,
         2023,
         2024
       ],
-      "seasonFixtureCounts": {},
-      "fixtureCount": 0,
-      "expectedFixtureCount": 1140
+      "seasonFixtureCounts": {
+        "2022": 380,
+        "2023": 380,
+        "2024": 380
+      },
+      "fixtureCount": 1140,
+      "expectedFixtureCount": 1140,
+      "teamCount": 24,
+      "provider": "OpenFootball",
+      "dataLicense": "CC0-1.0",
+      "generatedAt": "2026-12-05T11:52:44.611367+00:00"
     },
     "fixtureSource": {
       "status": "blocked",
       "reason": "stale_or_future_timestamp",
       "fixtureCount": 5781,
-      "ageSeconds": 108562.1,
+      "ageSeconds": 110062.2,
       "generatedAt": "2026-12-04T05:18:24+00:00"
     },
     "marketSource": {
       "status": "blocked",
       "reason": "stale_or_future_timestamp",
       "fixtureCount": 64,
-      "ageSeconds": 12535.1,
+      "ageSeconds": 14035.2,
       "generatedAt": "2026-12-05T08:58:51+01:00"
     },
     "shadowArchive": {
