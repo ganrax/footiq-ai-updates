@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:28:07.163489+00:00",
+  "generatedAt": "2026-12-05T15:38:26.356012+00:00",
   "status": "blocked",
-  "blockerCount": 3,
+  "blockerCount": 1,
   "blockers": [
-    "dataSportsSource",
-    "oddsSource",
     "modelApproval"
   ],
   "checks": {
@@ -14,26 +12,21 @@
       "reason": null,
       "details": [],
       "fixtureCount": 356,
-      "ageSeconds": 122983.2
+      "ageSeconds": 123602.4
     },
     "dataSportsSource": {
-      "status": "blocked",
-      "reason": "stale_or_future_timestamp",
-      "ageSeconds": 122983.2,
-      "maxAgeSeconds": 900,
-      "path": "datasports-fixtures-source.json"
+      "status": "not_required",
+      "provider": "DinoMarkets",
+      "reason": "dino_self_bound_identity_no_approved_model_picks"
     },
     "oddsSource": {
-      "status": "blocked",
+      "status": "passed",
       "provider": "DinoMarkets",
-      "eligibleFixtures": 32,
-      "consensusFixtures": 69,
-      "rawFixtureCount": 99,
-      "sourceAgeSeconds": 522.2,
-      "reasons": [
-        "dino_bound_bookmaker_age_mismatch",
-        "dino_bound_source_age_metadata_mismatch"
-      ]
+      "eligibleFixtures": 2,
+      "consensusFixtures": 2,
+      "rawFixtureCount": 2,
+      "sourceAgeSeconds": 179.4,
+      "reasons": []
     },
     "modelApproval": {
       "status": "blocked",
