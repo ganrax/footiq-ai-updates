@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "status": "NO_BET",
+  "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+  "modelGate": {
+    "status": "blocked",
+    "approval": null,
+    "doubleBuilderStatus": "blocked_no_approved_joint_model_evidence",
+    "rejectionReason": "model_approval_evidence_missing"
+  },
+  "experimentalInference": {
+    "status": "not_supplied",
+    "attachedCount": 0,
+    "productionApproved": false
+  },
+  "dataGate": {
+    "consensusAgeSeconds": 0.127,
+    "maxConsensusAgeSeconds": 900,
+    "fixtureCount": 0,
+    "eligibleFixtureCount": 0
+  },
+  "daily": {
+    "schemaVersion": 1,
+    "status": "NO_BET",
+    "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+    "recommendationReport": {
+      "schemaVersion": 2,
+      "status": "validated_model_categories",
+      "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+      "recommendationsGenerated": true,
+      "betsPlaced": false,
+      "probabilityBasis": "approved_calibrated_out_of_sample_model_only",
+      "policy": {
+        "minFreshBookmakers": 4,
+        "maxResponseDelaySec": 600,
+        "maxOverroundPercent": 8.0,
+        "safe": {
+          "minProbability": 0.7,
+          "minOdds": 1.2,
+          "maxOdds": 1.65,
+          "minExpectedValuePercent": 0.0
+        },
+        "top1": {
+          "minProbability": 0.6,
+          "minOdds": 1.45,
+          "maxOdds": 2.5,
+          "minExpectedValuePercent": 0.0
+        },
+        "double": {
+          "minProbability": 0.3,
+          "minOdds": 1.5,
+          "maxOdds": 8.0,
+          "minExpectedValue": 0.0,
+          "maxSelections": 8
+        }
+      },
+      "summary": {
+        "inputFixtureCount": 0,
+        "eligibleFixtureCount": 0,
+        "excludedFixtureCount": 0,
+        "safeCount": 0,
+        "top1Count": 0,
+        "doubleAvailable": false,
+        "builderCandidateCount": 0,
+        "rejectedBuilderCandidateCount": 0
+      },
+      "categories": {
+        "SAFE": [],
+        "TOP1": [],
+        "DUPLAZO": null
+      },
+      "inputSourceStatus": {
+        "status": "blocked",
+        "reason": "no_fresh_market_consensus_available",
+        "preflightStatus": "blocked",
+        "blockers": [
+          "dataSportsSource",
+          "oddsSource",
+          "modelApproval"
+        ],
+        "providerRequestsMade": 0,
+        "recommendationsAvailable": false
+      },
+      "excluded": [],
+      "rejectedBuilderCandidates": [],
+      "notes": [
+        "SAFE requires explicitly approved out-of-sample calibration and odds-based backtesting; it is not risk-free.",
+        "TOP1 requires explicitly approved out-of-sample calibration and odds-based backtesting; at most one is emitted per report.",
+        "DUPLAZO compares single-match builders and multi-match slips; neither format is mandatory.",
+        "DUPLAZO requires a validated joint probability model that handles correlation; marginal probabilities are never multiplied.",
+        "No DUPLAZO is issued when no candidate has validated joint probability, reliable odds, and positive policy-compliant expected value.",
+        "Bookmaker-implied probabilities are used only as market context and are never treated as model predictions.",
+        "Current historical model evidence is not approved, so production market-only feeds must produce no SAFE/TOP1 recommendations.",
+        "The current 1X2 consensus feed does not yet generate validated builderCandidates; builder recommendations remain unavailable until that model is integrated and backtested.",
+        "No category is forced when no fixture or builder meets every rule."
+      ]
+    },
+    "archive": {
+      "snapshotId": "6b196d18c6e0ce769e3162797e7513ff047390919a2ed842d0ac1f1de0bf2ea4",
+      "appended": true,
+      "recordCount": 1
+    },
+    "notes": [
+      "This stage is offline and makes no provider or odds API requests.",
+      "Market-implied probabilities are context only and cannot become model predictions.",
+      "If approved calibrated model probabilities are absent, SAFE and TOP1 remain empty.",
+      "No bet is placed."
+    ]
+  },
+  "recommendationFeed": {
+    "feedType": "footiq-ai-recommendation-feed",
+    "schemaVersion": 1,
+    "provider": "FootIQ-AI",
+    "generatedAt": "2026-12-05T07:53:30.949505+00:00",
+    "status": "ready",
+    "snapshotCount": 1,
+    "archivedSnapshotCount": 1,
+    "omittedExpiredSnapshotCount": 0,
+    "maxSnapshotAgeSeconds": 129600,
+    "snapshots": [
+      {
+        "archiveSchemaVersion": 1,
+        "snapshotId": "6b196d18c6e0ce769e3162797e7513ff047390919a2ed842d0ac1f1de0bf2ea4",
+        "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+        "reportJson": "{\"betsPlaced\":false,\"categories\":{\"DUPLAZO\":null,\"SAFE\":[],\"TOP1\":[]},\"excluded\":[],\"generatedAt\":\"2026-12-05T07:53:30.946656+00:00\",\"inputSourceStatus\":{\"blockers\":[\"dataSportsSource\",\"oddsSource\",\"modelApproval\"],\"preflightStatus\":\"blocked\",\"providerRequestsMade\":0,\"reason\":\"no_fresh_market_consensus_available\",\"recommendationsAvailable\":false,\"status\":\"blocked\"},\"notes\":[\"SAFE requires explicitly approved out-of-sample calibration and odds-based backtesting; it is not risk-free.\",\"TOP1 requires explicitly approved out-of-sample calibration and odds-based backtesting; at most one is emitted per report.\",\"DUPLAZO compares single-match builders and multi-match slips; neither format is mandatory.\",\"DUPLAZO requires a validated joint probability model that handles correlation; marginal probabilities are never multiplied.\",\"No DUPLAZO is issued when no candidate has validated joint probability, reliable odds, and positive policy-compliant expected value.\",\"Bookmaker-implied probabilities are used only as market context and are never treated as model predictions.\",\"Current historical model evidence is not approved, so production market-only feeds must produce no SAFE/TOP1 recommendations.\",\"The current 1X2 consensus feed does not yet generate validated builderCandidates; builder recommendations remain unavailable until that model is integrated and backtested.\",\"No category is forced when no fixture or builder meets every rule.\"],\"policy\":{\"double\":{\"maxOdds\":8.0,\"maxSelections\":8,\"minExpectedValue\":0.0,\"minOdds\":1.5,\"minProbability\":0.3},\"maxOverroundPercent\":8.0,\"maxResponseDelaySec\":600,\"minFreshBookmakers\":4,\"safe\":{\"maxOdds\":1.65,\"minExpectedValuePercent\":0.0,\"minOdds\":1.2,\"minProbability\":0.7},\"top1\":{\"maxOdds\":2.5,\"minExpectedValuePercent\":0.0,\"minOdds\":1.45,\"minProbability\":0.6}},\"probabilityBasis\":\"approved_calibrated_out_of_sample_model_only\",\"recommendationsGenerated\":true,\"rejectedBuilderCandidates\":[],\"schemaVersion\":2,\"status\":\"validated_model_categories\",\"summary\":{\"builderCandidateCount\":0,\"doubleAvailable\":false,\"eligibleFixtureCount\":0,\"excludedFixtureCount\":0,\"inputFixtureCount\":0,\"rejectedBuilderCandidateCount\":0,\"safeCount\":0,\"top1Count\":0}}"
+      }
+    ],
+    "notes": [
+      "Offline package built from the integrity-checked recommendation archive.",
+      "Market-only inputs do not become model predictions; NO_BET snapshots are retained.",
+      "The Android app must verify each reportJson SHA-256 against snapshotId before import.",
+      "No bet is placed and this feed does not trigger a betting action."
+    ]
+  },
+  "resultTrackingBundle": null,
+  "resultTrackingReport": {
+    "schemaVersion": 1,
+    "status": "result_tracking_processed",
+    "provider": "DataSportsAPI",
+    "queue": {
+      "schemaVersion": 1,
+      "status": "result_tracking_queue",
+      "provider": "DataSportsAPI",
+      "generatedAt": "2026-12-05T07:53:30.946615+00:00",
+      "maxFixturesPerRun": 10,
+      "candidateFixtureCount": 0,
+      "selectedFixtureCount": 0,
+      "skippedMissingKickoffCount": 0,
+      "fixtureIds": [],
+      "fixtures": [],
+      "notes": [
+        "This queue builder makes no provider requests.",
+        "Only fixtures whose recorded kickoff has passed are selected.",
+        "Finished, canceled, and awarded fixtures are terminal and are not fetched again.",
+        "Pending fixtures remain eligible for a later refresh.",
+        "The latest archived snapshot supplies the current kickoff; older snapshots are retained unchanged.",
+        "DUPLAZO legs without a recorded kickoff are skipped until their source data includes one."
+      ]
+    },
+    "results": {
+      "schemaVersion": 1,
+      "provider": "DataSportsAPI",
+      "sport": "football",
+      "fixtureCount": 0,
+      "results": []
+    },
+    "settlement": {
+      "schemaVersion": 1,
+      "status": "archive_settlement_report",
+      "provider": "DataSportsAPI",
+      "settlementBasis": "verified_90_minute_football_result",
+      "resultsSnapshotId": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archiveSnapshotCount": 1,
+      "recommendationCount": 0,
+      "summary": {
+        "won": 0,
+        "lost": 0,
+        "void": 0,
+        "pending": 0,
+        "manual_review": 0,
+        "unsupported": 0
+      },
+      "snapshots": [
+        {
+          "snapshotId": "6b196d18c6e0ce769e3162797e7513ff047390919a2ed842d0ac1f1de0bf2ea4",
+          "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+          "recommendationCount": 0,
+          "summary": {
+            "won": 0,
+            "lost": 0,
+            "void": 0,
+            "pending": 0,
+            "manual_review": 0,
+            "unsupported": 0
+          },
+          "settlements": []
+        }
+      ],
+      "notes": [
+        "Every archived snapshot is re-evaluated against the supplied result snapshot.",
+        "Pending fixtures remain pending until a later result refresh.",
+        "Historical recommendation records are never modified by settlement.",
+        "No bet is placed; this report is for tracking and model validation only.",
+        "Won/lost counts are not profitability or ROI evidence; stake, price-at-placement and closing-odds validation are separate requirements."
+      ]
+    },
+    "notes": [
+      "This orchestration step makes no network or provider requests.",
+      "The next queue is built after merging results received in this cycle.",
+      "Incoming results must already be normalized DataSportsAPI data.",
+      "Pending fixtures remain eligible for a later refresh; terminal fixtures are excluded.",
+      "The recommendation archive remains immutable; settlement is a separate report."
+    ]
+  },
+  "resultTrackingFeed": {
+    "feedType": "footiq-ai-result-tracking-feed",
+    "schemaVersion": 1,
+    "provider": "FootIQ-AI",
+    "generatedAt": "2026-12-05T07:53:30.946615+00:00",
+    "results": {
+      "schemaVersion": 1,
+      "provider": "DataSportsAPI",
+      "sport": "football",
+      "fixtureCount": 0,
+      "results": []
+    },
+    "settlement": {
+      "schemaVersion": 1,
+      "status": "archive_settlement_report",
+      "provider": "DataSportsAPI",
+      "settlementBasis": "verified_90_minute_football_result",
+      "resultsSnapshotId": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archiveSnapshotCount": 1,
+      "recommendationCount": 0,
+      "summary": {
+        "won": 0,
+        "lost": 0,
+        "void": 0,
+        "pending": 0,
+        "manual_review": 0,
+        "unsupported": 0
+      },
+      "snapshots": [
+        {
+          "snapshotId": "6b196d18c6e0ce769e3162797e7513ff047390919a2ed842d0ac1f1de0bf2ea4",
+          "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+          "recommendationCount": 0,
+          "summary": {
+            "won": 0,
+            "lost": 0,
+            "void": 0,
+            "pending": 0,
+            "manual_review": 0,
+            "unsupported": 0
+          },
+          "settlements": []
+        }
+      ],
+      "notes": [
+        "Every archived snapshot is re-evaluated against the supplied result snapshot.",
+        "Pending fixtures remain pending until a later result refresh.",
+        "Historical recommendation records are never modified by settlement.",
+        "No bet is placed; this report is for tracking and model validation only.",
+        "Won/lost counts are not profitability or ROI evidence; stake, price-at-placement and closing-odds validation are separate requirements."
+      ]
+    },
+    "notes": [
+      "Offline package built from normalized DataSportsAPI results and their matching archive settlement report.",
+      "No provider request is made by this packaging step.",
+      "The Android app validates the payload and stores it in private device storage.",
+      "Only verified 90-minute scores are used; awarded fixtures require manual review.",
+      "No bet is placed by this process."
+    ]
+  },
+  "publicationReady": true,
+  "notes": [
+    "This pipeline makes no provider API requests.",
+    "A missing or invalid model evidence bundle blocks SAFE and TOP1.",
+    "DUPLAZO remains blocked until a separately validated joint model is approved.",
+    "The recommendation feed is built from the integrity-checked immutable archive.",
+    "Result tracking is packaged only when normalized result data is supplied.",
+    "Remote publication is a separate workflow step and is never attempted here."
+  ]
+}

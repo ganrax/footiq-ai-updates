@@ -1,0 +1,60 @@
+{
+  "feedType": "footiq-ai-result-tracking-feed",
+  "schemaVersion": 1,
+  "provider": "FootIQ-AI",
+  "generatedAt": "2026-12-05T07:53:30.946615+00:00",
+  "results": {
+    "schemaVersion": 1,
+    "provider": "DataSportsAPI",
+    "sport": "football",
+    "fixtureCount": 0,
+    "results": []
+  },
+  "settlement": {
+    "schemaVersion": 1,
+    "status": "archive_settlement_report",
+    "provider": "DataSportsAPI",
+    "settlementBasis": "verified_90_minute_football_result",
+    "resultsSnapshotId": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archiveSnapshotCount": 1,
+    "recommendationCount": 0,
+    "summary": {
+      "won": 0,
+      "lost": 0,
+      "void": 0,
+      "pending": 0,
+      "manual_review": 0,
+      "unsupported": 0
+    },
+    "snapshots": [
+      {
+        "snapshotId": "6b196d18c6e0ce769e3162797e7513ff047390919a2ed842d0ac1f1de0bf2ea4",
+        "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+        "recommendationCount": 0,
+        "summary": {
+          "won": 0,
+          "lost": 0,
+          "void": 0,
+          "pending": 0,
+          "manual_review": 0,
+          "unsupported": 0
+        },
+        "settlements": []
+      }
+    ],
+    "notes": [
+      "Every archived snapshot is re-evaluated against the supplied result snapshot.",
+      "Pending fixtures remain pending until a later result refresh.",
+      "Historical recommendation records are never modified by settlement.",
+      "No bet is placed; this report is for tracking and model validation only.",
+      "Won/lost counts are not profitability or ROI evidence; stake, price-at-placement and closing-odds validation are separate requirements."
+    ]
+  },
+  "notes": [
+    "Offline package built from normalized DataSportsAPI results and their matching archive settlement report.",
+    "No provider request is made by this packaging step.",
+    "The Android app validates the payload and stores it in private device storage.",
+    "Only verified 90-minute scores are used; awarded fixtures require manual review.",
+    "No bet is placed by this process."
+  ]
+}

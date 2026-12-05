@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "status": "result_tracking_queue",
+  "provider": "DataSportsAPI",
+  "generatedAt": "2026-12-05T07:53:30.946615+00:00",
+  "maxFixturesPerRun": 10,
+  "candidateFixtureCount": 0,
+  "selectedFixtureCount": 0,
+  "skippedMissingKickoffCount": 0,
+  "fixtureIds": [],
+  "fixtures": [],
+  "notes": [
+    "This queue builder makes no provider requests.",
+    "Only fixtures whose recorded kickoff has passed are selected.",
+    "Finished, canceled, and awarded fixtures are terminal and are not fetched again.",
+    "Pending fixtures remain eligible for a later refresh.",
+    "The latest archived snapshot supplies the current kickoff; older snapshots are retained unchanged.",
+    "DUPLAZO legs without a recorded kickoff are skipped until their source data includes one."
+  ]
+}

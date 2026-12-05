@@ -1,0 +1,25 @@
+{
+  "feedType": "footiq-ai-recommendation-feed",
+  "schemaVersion": 1,
+  "provider": "FootIQ-AI",
+  "generatedAt": "2026-12-05T07:53:30.949505+00:00",
+  "status": "ready",
+  "snapshotCount": 1,
+  "archivedSnapshotCount": 1,
+  "omittedExpiredSnapshotCount": 0,
+  "maxSnapshotAgeSeconds": 129600,
+  "snapshots": [
+    {
+      "archiveSchemaVersion": 1,
+      "snapshotId": "6b196d18c6e0ce769e3162797e7513ff047390919a2ed842d0ac1f1de0bf2ea4",
+      "generatedAt": "2026-12-05T07:53:30.946656+00:00",
+      "reportJson": "{\"betsPlaced\":false,\"categories\":{\"DUPLAZO\":null,\"SAFE\":[],\"TOP1\":[]},\"excluded\":[],\"generatedAt\":\"2026-12-05T07:53:30.946656+00:00\",\"inputSourceStatus\":{\"blockers\":[\"dataSportsSource\",\"oddsSource\",\"modelApproval\"],\"preflightStatus\":\"blocked\",\"providerRequestsMade\":0,\"reason\":\"no_fresh_market_consensus_available\",\"recommendationsAvailable\":false,\"status\":\"blocked\"},\"notes\":[\"SAFE requires explicitly approved out-of-sample calibration and odds-based backtesting; it is not risk-free.\",\"TOP1 requires explicitly approved out-of-sample calibration and odds-based backtesting; at most one is emitted per report.\",\"DUPLAZO compares single-match builders and multi-match slips; neither format is mandatory.\",\"DUPLAZO requires a validated joint probability model that handles correlation; marginal probabilities are never multiplied.\",\"No DUPLAZO is issued when no candidate has validated joint probability, reliable odds, and positive policy-compliant expected value.\",\"Bookmaker-implied probabilities are used only as market context and are never treated as model predictions.\",\"Current historical model evidence is not approved, so production market-only feeds must produce no SAFE/TOP1 recommendations.\",\"The current 1X2 consensus feed does not yet generate validated builderCandidates; builder recommendations remain unavailable until that model is integrated and backtested.\",\"No category is forced when no fixture or builder meets every rule.\"],\"policy\":{\"double\":{\"maxOdds\":8.0,\"maxSelections\":8,\"minExpectedValue\":0.0,\"minOdds\":1.5,\"minProbability\":0.3},\"maxOverroundPercent\":8.0,\"maxResponseDelaySec\":600,\"minFreshBookmakers\":4,\"safe\":{\"maxOdds\":1.65,\"minExpectedValuePercent\":0.0,\"minOdds\":1.2,\"minProbability\":0.7},\"top1\":{\"maxOdds\":2.5,\"minExpectedValuePercent\":0.0,\"minOdds\":1.45,\"minProbability\":0.6}},\"probabilityBasis\":\"approved_calibrated_out_of_sample_model_only\",\"recommendationsGenerated\":true,\"rejectedBuilderCandidates\":[],\"schemaVersion\":2,\"status\":\"validated_model_categories\",\"summary\":{\"builderCandidateCount\":0,\"doubleAvailable\":false,\"eligibleFixtureCount\":0,\"excludedFixtureCount\":0,\"inputFixtureCount\":0,\"rejectedBuilderCandidateCount\":0,\"safeCount\":0,\"top1Count\":0}}"
+    }
+  ],
+  "notes": [
+    "Offline package built from the integrity-checked recommendation archive.",
+    "Market-only inputs do not become model predictions; NO_BET snapshots are retained.",
+    "The Android app must verify each reportJson SHA-256 against snapshotId before import.",
+    "No bet is placed and this feed does not trigger a betting action."
+  ]
+}
