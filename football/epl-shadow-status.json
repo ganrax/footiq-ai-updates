@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "feedType": "footiq-ai-epl-shadow-status",
   "provider": "FootIQ-AI",
-  "generatedAt": "2026-12-05T11:52:46.227888+00:00",
+  "generatedAt": "2026-12-05T11:56:25.710814+00:00",
   "status": "waiting_for_fresh_fixtures",
   "nextStep": "Friss, teljes DataSportsAPI globális fixture-pillanatkép szükséges (legfeljebb 15 perces).",
   "checks": {
@@ -26,18 +26,40 @@
       "dataLicense": "CC0-1.0",
       "generatedAt": "2026-12-05T11:52:44.611367+00:00"
     },
+    "historicalValidation": {
+      "status": "candidate_for_odds_backtest",
+      "reason": null,
+      "provider": "OpenFootball",
+      "datasetSha256": "9d64a04ba68a320a1937ebb540f2a2a38e48f8b655df9a007e665a4ec0182bb3",
+      "evaluatedFixtures": 760,
+      "warmupFixtures": 380,
+      "metrics": {
+        "brier1X2": 0.584262,
+        "naiveBrier1X2": 0.6476,
+        "logLoss1X2": 0.982975,
+        "naiveLogLoss1X2": 1.06942
+      },
+      "calibrationByOutcome": {
+        "home": 0.03631,
+        "draw": 0.010911,
+        "away": 0.022638
+      },
+      "approvalReadiness": "candidate_for_odds_backtest_and_human_review",
+      "approvalBlockers": [],
+      "productionApproved": false
+    },
     "fixtureSource": {
       "status": "blocked",
       "reason": "stale_or_future_timestamp",
       "fixtureCount": 5781,
-      "ageSeconds": 110062.2,
+      "ageSeconds": 110281.7,
       "generatedAt": "2026-12-04T05:18:24+00:00"
     },
     "marketSource": {
       "status": "blocked",
       "reason": "stale_or_future_timestamp",
       "fixtureCount": 64,
-      "ageSeconds": 14035.2,
+      "ageSeconds": 14254.7,
       "generatedAt": "2026-12-05T08:58:51+01:00"
     },
     "shadowArchive": {
