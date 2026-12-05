@@ -3,14 +3,14 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-05T15:19:10+00:00",
+  "generatedAt": "2026-12-05T15:26:24+00:00",
   "status": "ready",
   "candidateCount": 10,
-  "eligibleCandidateCount": 38,
+  "eligibleCandidateCount": 32,
   "rawFixtureCount": 99,
-  "consensusFixtureCount": 70,
-  "freshBookmakerGatePassCount": 38,
-  "excludedStaleBookmakerQuoteCount": 3983,
+  "consensusFixtureCount": 69,
+  "freshBookmakerGatePassCount": 32,
+  "excludedStaleBookmakerQuoteCount": 4102,
   "bookmakerMaxAgeSeconds": 3600,
   "candidates": [
     {
@@ -26,7 +26,7 @@
       "marketFairOdds": 1.2052,
       "bookmakerCount": 52,
       "averageBookmakerOverroundPercent": 4.85,
-      "sourceResponseAgeSeconds": 0.0,
+      "sourceResponseAgeSeconds": 419.807,
       "label": "market_consensus_not_prediction"
     },
     {
@@ -42,7 +42,7 @@
       "marketFairOdds": 1.2306,
       "bookmakerCount": 7,
       "averageBookmakerOverroundPercent": 3.541,
-      "sourceResponseAgeSeconds": 0.0,
+      "sourceResponseAgeSeconds": 419.807,
       "label": "market_consensus_not_prediction"
     },
     {
@@ -58,23 +58,7 @@
       "marketFairOdds": 1.2687,
       "bookmakerCount": 59,
       "averageBookmakerOverroundPercent": 5.034,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 383260757884889588,
-      "providerFixtureId": "a051d26952bf0d758eeb5412c0c70be2",
-      "competition": "Serie A",
-      "kickoff": "2026-12-06T19:45:00Z",
-      "homeTeam": "AC Milan",
-      "awayTeam": "Parma",
-      "selection": "Home",
-      "marketProbabilityPercent": 78.033,
-      "averageOdds": 1.2143,
-      "marketFairOdds": 1.2815,
-      "bookmakerCount": 14,
-      "averageBookmakerOverroundPercent": 5.56,
-      "sourceResponseAgeSeconds": 0.0,
+      "sourceResponseAgeSeconds": 419.807,
       "label": "market_consensus_not_prediction"
     },
     {
@@ -90,7 +74,7 @@
       "marketFairOdds": 1.3077,
       "bookmakerCount": 11,
       "averageBookmakerOverroundPercent": 3.813,
-      "sourceResponseAgeSeconds": 0.0,
+      "sourceResponseAgeSeconds": 419.807,
       "label": "market_consensus_not_prediction"
     },
     {
@@ -106,7 +90,7 @@
       "marketFairOdds": 1.3848,
       "bookmakerCount": 19,
       "averageBookmakerOverroundPercent": 4.685,
-      "sourceResponseAgeSeconds": 0.0,
+      "sourceResponseAgeSeconds": 419.807,
       "label": "market_consensus_not_prediction"
     },
     {
@@ -122,7 +106,7 @@
       "marketFairOdds": 1.3976,
       "bookmakerCount": 10,
       "averageBookmakerOverroundPercent": 4.016,
-      "sourceResponseAgeSeconds": 0.0,
+      "sourceResponseAgeSeconds": 419.807,
       "label": "market_consensus_not_prediction"
     },
     {
@@ -138,23 +122,7 @@
       "marketFairOdds": 1.4502,
       "bookmakerCount": 42,
       "averageBookmakerOverroundPercent": 2.786,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 816161993596614951,
-      "providerFixtureId": "bfb9ed9710f20809377c25f244568c30",
-      "competition": "Turkish Super Lig",
-      "kickoff": "2026-12-06T16:00:00Z",
-      "homeTeam": "Trabzonspor",
-      "awayTeam": "Çorum FK",
-      "selection": "Home",
-      "marketProbabilityPercent": 67.315,
-      "averageOdds": 1.39,
-      "marketFairOdds": 1.4856,
-      "bookmakerCount": 8,
-      "averageBookmakerOverroundPercent": 6.924,
-      "sourceResponseAgeSeconds": 0.0,
+      "sourceResponseAgeSeconds": 419.807,
       "label": "market_consensus_not_prediction"
     },
     {
@@ -165,12 +133,44 @@
       "homeTeam": "Juventus",
       "awayTeam": "Udinese",
       "selection": "Home",
-      "marketProbabilityPercent": 67.208,
-      "averageOdds": 1.4128,
-      "marketFairOdds": 1.4879,
-      "bookmakerCount": 18,
-      "averageBookmakerOverroundPercent": 5.384,
-      "sourceResponseAgeSeconds": 0.0,
+      "marketProbabilityPercent": 66.068,
+      "averageOdds": 1.458,
+      "marketFairOdds": 1.5136,
+      "bookmakerCount": 5,
+      "averageBookmakerOverroundPercent": 3.859,
+      "sourceResponseAgeSeconds": 419.807,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 295387909063766957,
+      "providerFixtureId": "91f21a457618fc88944f757d742eabdd",
+      "competition": "Ligue 1",
+      "kickoff": "2026-12-05T19:45:00Z",
+      "homeTeam": "Paris FC",
+      "awayTeam": "Le Mans",
+      "selection": "Home",
+      "marketProbabilityPercent": 65.696,
+      "averageOdds": 1.4619,
+      "marketFairOdds": 1.5222,
+      "bookmakerCount": 14,
+      "averageBookmakerOverroundPercent": 4.157,
+      "sourceResponseAgeSeconds": 419.807,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 68246759797507730,
+      "providerFixtureId": "44581cb95765bac65cc1049e96e30e42",
+      "competition": "Primeira Liga",
+      "kickoff": "2026-12-05T18:00:00Z",
+      "homeTeam": "CD Santa Clara",
+      "awayTeam": "Porto",
+      "selection": "Away",
+      "marketProbabilityPercent": 65.034,
+      "averageOdds": 1.4665,
+      "marketFairOdds": 1.5377,
+      "bookmakerCount": 11,
+      "averageBookmakerOverroundPercent": 4.911,
+      "sourceResponseAgeSeconds": 419.807,
       "label": "market_consensus_not_prediction"
     }
   ],
