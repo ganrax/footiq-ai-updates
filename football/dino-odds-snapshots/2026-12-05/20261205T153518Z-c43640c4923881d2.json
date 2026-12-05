@@ -1,0 +1,3442 @@
+{
+  "archiveSchemaVersion": 1,
+  "provider": "DinoMarkets",
+  "capturedAt": "2026-12-05T15:35:18Z",
+  "rawSourceSha256": "53509f1dedc0c38348614a926789addb8d0efbf9ae7a6579c2e7428ec9fc3156",
+  "boundConsensusSha256": "4af76e0cb2982b0e95e6f19401ac485b6a9508d027419cb0110b566c786b8925",
+  "marketWatchSha256": "9074dc5687b52b1094e92dbb4781ee66387f0a139a35b39430e0bcf4f65756b0",
+  "rawSource": {
+    "schemaVersion": 1,
+    "provider": "DinoMarkets",
+    "sport": "football",
+    "generatedAt": "2026-12-05T15:35:27+00:00",
+    "fetchedAt": "2026-12-05T15:35:18+00:00",
+    "sourceAgeSeconds": -8.749,
+    "market": "moneyline_3way",
+    "region": "eu",
+    "fixtureCount": 2,
+    "fixtures": [
+      {
+        "providerFixtureId": "af83df5c4b799e7b3acea8b3cf3fa5e6",
+        "fixtureId": 107421398665679807,
+        "competition": "Austrian Bundesliga",
+        "league": "austria_bundesliga",
+        "leagueTier": 1,
+        "gender": "male",
+        "competitionType": "domestic",
+        "kickoff": "2026-12-05T16:00:00Z",
+        "homeTeam": "TSV Hartberg",
+        "awayTeam": "Grazer AK",
+        "provider": "DinoMarkets",
+        "providerMetadata": {
+          "responseMeta": {
+            "delay_sec": 0.0
+          }
+        },
+        "bookmakers": [
+          {
+            "bookmakerId": "1xbit",
+            "bookmaker": "1xBit",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "20bet",
+            "bookmaker": "20Bet",
+            "ageSec": 16801.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.71
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.89
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "22bet",
+            "bookmaker": "22Bet",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "888starz",
+            "bookmaker": "888Starz",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "afropari",
+            "bookmaker": "AfroPari",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "bet3000_de",
+            "bookmaker": "Bet3000",
+            "ageSec": 16663.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.95
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "betandyou",
+            "bookmaker": "Betandyou",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "betlabel",
+            "bookmaker": "BetLabel",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "betwinner",
+            "bookmaker": "BetWinner",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "bwin",
+            "bookmaker": "bwin",
+            "ageSec": 20557.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.8
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "bwin_de",
+            "bookmaker": "bwin Germany",
+            "ageSec": 5857.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.8
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "coinplay",
+            "bookmaker": "Coinplay",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "danskespil_dk",
+            "bookmaker": "Danske Spil",
+            "ageSec": 17808.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.95
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.25
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "fairpari",
+            "bookmaker": "FairPari",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "fortuna_cz",
+            "bookmaker": "Fortuna Czechia",
+            "ageSec": 17754.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.95
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "fortuna_pl",
+            "bookmaker": "Fortuna Poland",
+            "ageSec": 17772.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.72
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.9
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "fortuna_sk",
+            "bookmaker": "Fortuna Slovakia",
+            "ageSec": 17777.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.95
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "funpari",
+            "bookmaker": "FunPari",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "goldpari",
+            "bookmaker": "GoldPari",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "helabet",
+            "bookmaker": "Helabet",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "ivibet",
+            "bookmaker": "Ivibet",
+            "ageSec": 16795.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.71
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.89
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "leovegas_se",
+            "bookmaker": "LeoVegas SE",
+            "ageSec": 15788.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.66
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.65
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "linebet",
+            "bookmaker": "Linebet",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "matchbook",
+            "bookmaker": "Matchbook",
+            "ageSec": 196.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.81
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.2
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "maxbet_rs",
+            "bookmaker": "MaxBet",
+            "ageSec": 16291.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.9
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.3
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "megapari",
+            "bookmaker": "MegaPari",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "melbet",
+            "bookmaker": "MelBet",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "oppabet",
+            "bookmaker": "OppaBet",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "paripesa",
+            "bookmaker": "Paripesa",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "paripulse",
+            "bookmaker": "PariPulse",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "pinnacle",
+            "bookmaker": "Pinnacle",
+            "ageSec": 238.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.775
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.15
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.38
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "planbet",
+            "bookmaker": "PlanBet",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "sapphirebet",
+            "bookmaker": "SapphireBet",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "spinbetter",
+            "bookmaker": "SpinBetter",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "sportingbet_de",
+            "bookmaker": "Sportingbet",
+            "ageSec": 20548.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.8
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "superbet_gr",
+            "bookmaker": "Superbet GR",
+            "ageSec": 163.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.76
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.9
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "superbet_pl",
+            "bookmaker": "Superbet PL",
+            "ageSec": 85.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.85
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "superbet_ro",
+            "bookmaker": "Superbet RO",
+            "ageSec": 128.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.85
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "superbet_rs",
+            "bookmaker": "Superbet RS",
+            "ageSec": 94.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.76
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.9
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "tipico_de",
+            "bookmaker": "Tipico",
+            "ageSec": 30755.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.67
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.1
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.4
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "tonybet",
+            "bookmaker": "TonyBet",
+            "ageSec": 127.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.0
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "ultrapari",
+            "bookmaker": "UltraPari",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "vave",
+            "bookmaker": "Vave",
+            "ageSec": 115.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.0
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "veikkaus_fi",
+            "bookmaker": "Veikkaus",
+            "ageSec": 182.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.0
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "wettarena_de",
+            "bookmaker": "WettArena",
+            "ageSec": 16631.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.75
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.95
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "winamax_de",
+            "bookmaker": "Winamax DE",
+            "ageSec": 17702.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.7
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.95
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 3.95
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "winamax_fr",
+            "bookmaker": "Winamax FR",
+            "ageSec": 17766.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.64
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.75
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 3.7
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "winamax_it",
+            "bookmaker": "Winamax IT",
+            "ageSec": 17859.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.7
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.95
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 3.95
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "winwin",
+            "bookmaker": "WinWin",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "xparibet",
+            "bookmaker": "XpariBet",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "yohoho",
+            "bookmaker": "Yohoho",
+            "ageSec": 16796.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 1.74
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.96
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 4.125
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "providerFixtureId": "8e8f5935d84bf4a6dc206d9fc5af263a",
+        "fixtureId": 653828933614852579,
+        "competition": "Turkish Super Lig",
+        "league": "turkey_super_league",
+        "leagueTier": 1,
+        "gender": "male",
+        "competitionType": "domestic",
+        "kickoff": "2026-12-05T16:00:00Z",
+        "homeTeam": "Istanbul Basaksehir",
+        "awayTeam": "Fenerbahce",
+        "provider": "DinoMarkets",
+        "providerMetadata": {
+          "responseMeta": {
+            "delay_sec": 0.0
+          }
+        },
+        "bookmakers": [
+          {
+            "bookmakerId": "1xbit",
+            "bookmaker": "1xBit",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "20bet",
+            "bookmaker": "20Bet",
+            "ageSec": 1264.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.4
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.7
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "22bet",
+            "bookmaker": "22Bet",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "888starz",
+            "bookmaker": "888Starz",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "afropari",
+            "bookmaker": "AfroPari",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "bet3000_de",
+            "bookmaker": "Bet3000",
+            "ageSec": 20386.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.7
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.4
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.7
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "betandyou",
+            "bookmaker": "Betandyou",
+            "ageSec": 1355.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "betlabel",
+            "bookmaker": "BetLabel",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "betwinner",
+            "bookmaker": "BetWinner",
+            "ageSec": 1357.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "bwin",
+            "bookmaker": "bwin",
+            "ageSec": 32079.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.2
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.1
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.68
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "bwin_de",
+            "bookmaker": "bwin Germany",
+            "ageSec": 32132.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.33
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.1
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.7
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "coinplay",
+            "bookmaker": "Coinplay",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "danskespil_dk",
+            "bookmaker": "Danske Spil",
+            "ageSec": 22143.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.5
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.25
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.68
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "fairpari",
+            "bookmaker": "FairPari",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "fortuna_cz",
+            "bookmaker": "Fortuna Czechia",
+            "ageSec": 22154.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.1
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.63
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "fortuna_pl",
+            "bookmaker": "Fortuna Poland",
+            "ageSec": 21847.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.15
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.0
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.6
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "fortuna_sk",
+            "bookmaker": "Fortuna Slovakia",
+            "ageSec": 21628.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.1
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.63
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "funpari",
+            "bookmaker": "FunPari",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "goldpari",
+            "bookmaker": "GoldPari",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "helabet",
+            "bookmaker": "Helabet",
+            "ageSec": 1356.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "iddaa_tr",
+            "bookmaker": "Iddaa",
+            "ageSec": 22139.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.09
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.91
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.5
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "ivibet",
+            "bookmaker": "Ivibet",
+            "ageSec": 1251.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.4
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.7
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "leovegas_se",
+            "bookmaker": "LeoVegas SE",
+            "ageSec": 567.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.25
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.9
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.63
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "linebet",
+            "bookmaker": "Linebet",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "matchbook",
+            "bookmaker": "Matchbook",
+            "ageSec": 206.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.8
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.5
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.72
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "maxbet_rs",
+            "bookmaker": "MaxBet",
+            "ageSec": 1052.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.2
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 3.95
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.73
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "megapari",
+            "bookmaker": "MegaPari",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "melbet",
+            "bookmaker": "MelBet",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "oppabet",
+            "bookmaker": "OppaBet",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "paripesa",
+            "bookmaker": "Paripesa",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "paripulse",
+            "bookmaker": "PariPulse",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "pinnacle",
+            "bookmaker": "Pinnacle",
+            "ageSec": 253.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.43
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.47
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.714
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "planbet",
+            "bookmaker": "PlanBet",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "sapphirebet",
+            "bookmaker": "SapphireBet",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "spinbetter",
+            "bookmaker": "SpinBetter",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "sportingbet_de",
+            "bookmaker": "Sportingbet",
+            "ageSec": 32128.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.2
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.1
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.68
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "superbet_gr",
+            "bookmaker": "Superbet GR",
+            "ageSec": 9276.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.5
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.65
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "superbet_pl",
+            "bookmaker": "Superbet PL",
+            "ageSec": 24746.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.4
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.15
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.63
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "superbet_ro",
+            "bookmaker": "Superbet RO",
+            "ageSec": 9266.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.45
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.2
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.64
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "superbet_rs",
+            "bookmaker": "Superbet RS",
+            "ageSec": 9282.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.45
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.25
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.64
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "tipico_de",
+            "bookmaker": "Tipico",
+            "ageSec": 660.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.5
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.65
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "tippmix_hu",
+            "bookmaker": "Tippmix",
+            "ageSec": 22113.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.45
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.25
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.49
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "tonybet",
+            "bookmaker": "TonyBet",
+            "ageSec": 22132.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.6
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.4
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.68
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "ultrapari",
+            "bookmaker": "UltraPari",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "vave",
+            "bookmaker": "Vave",
+            "ageSec": 22128.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.6
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.4
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.68
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "veikkaus_fi",
+            "bookmaker": "Veikkaus",
+            "ageSec": 25563.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.4
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.67
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "wettarena_de",
+            "bookmaker": "WettArena",
+            "ageSec": 20718.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.7
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.4
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.7
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "winamax_de",
+            "bookmaker": "Winamax DE",
+            "ageSec": 29454.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.2
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.58
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "winamax_fr",
+            "bookmaker": "Winamax FR",
+            "ageSec": 29440.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.1
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.2
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.56
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "winamax_it",
+            "bookmaker": "Winamax IT",
+            "ageSec": 29376.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.2
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.3
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.58
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "winwin",
+            "bookmaker": "WinWin",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "xparibet",
+            "bookmaker": "XpariBet",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bookmakerId": "yohoho",
+            "bookmaker": "Yohoho",
+            "ageSec": 1313.0,
+            "suspended": false,
+            "markets": [
+              {
+                "marketId": 1,
+                "market": "Match Winner",
+                "selections": [
+                  {
+                    "selection": "Home",
+                    "odds": 4.38
+                  },
+                  {
+                    "selection": "Draw",
+                    "odds": 4.435
+                  },
+                  {
+                    "selection": "Away",
+                    "odds": 1.732
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "label": "raw_bookmaker_prices_not_prediction",
+    "providerRequestsMadeByNormalizer": 0,
+    "requestMetadata": {
+      "pricedCallsMade": 1,
+      "pricedCallBudget": 1,
+      "pricedCallCharge": 1.0,
+      "creditsRemaining": 995.0,
+      "oddsRequestId": "req_0a8cb14d0f69f5f4767111b8",
+      "leaguesDiscovered": 77,
+      "eventsDiscovered": 218,
+      "eventsPricedRequested": 2,
+      "eventsPricedReturned": 2,
+      "targetedCapture": true,
+      "targetEventCount": 2,
+      "targetEventIdsFound": 2,
+      "targetEventIdsNotDiscovered": [],
+      "targetEventIdsNotReturned": []
+    }
+  },
+  "boundConsensus": {
+    "schemaVersion": 1,
+    "calculation": "equal-weight bookmaker mean after per-bookmaker vig removal",
+    "label": "market_estimate_not_prediction",
+    "generatedAt": "2026-12-05T16:35:27+01:00",
+    "fixtureCount": 2,
+    "skippedFixtureCount": 0,
+    "staleFixtureCount": 0,
+    "freshnessPolicy": {
+      "maxBookmakerAgeSec": 3600,
+      "maxResponseDelaySec": 600,
+      "maxOverroundPercent": 8.0,
+      "unknownAgePolicy": "include_and_flag"
+    },
+    "fixtures": [
+      {
+        "fixtureId": 107421398665679807,
+        "provider": "DinoMarkets",
+        "competition": "Austrian Bundesliga",
+        "kickoff": "2026-12-05T16:00:00Z",
+        "homeTeam": "TSV Hartberg",
+        "awayTeam": "Grazer AK",
+        "marketId": 1,
+        "market": "Match Winner",
+        "bookmakerCount": 7,
+        "bookmakerEvidence": [
+          {
+            "identity": "id:matchbook",
+            "bookmakerId": "matchbook",
+            "bookmaker": "Matchbook",
+            "ageSec": 196.0,
+            "overroundPercent": 0.797,
+            "odds": {
+              "Home": 1.81,
+              "Draw": 4.2,
+              "Away": 4.6
+            }
+          },
+          {
+            "identity": "id:pinnacle",
+            "bookmakerId": "pinnacle",
+            "bookmaker": "Pinnacle",
+            "ageSec": 238.0,
+            "overroundPercent": 3.265,
+            "odds": {
+              "Home": 1.775,
+              "Draw": 4.15,
+              "Away": 4.38
+            }
+          },
+          {
+            "identity": "id:superbet_gr",
+            "bookmakerId": "superbet_gr",
+            "bookmaker": "Superbet GR",
+            "ageSec": 163.0,
+            "overroundPercent": 7.459,
+            "odds": {
+              "Home": 1.76,
+              "Draw": 3.9,
+              "Away": 4.0
+            }
+          },
+          {
+            "identity": "id:superbet_rs",
+            "bookmakerId": "superbet_rs",
+            "bookmaker": "Superbet RS",
+            "ageSec": 94.0,
+            "overroundPercent": 7.459,
+            "odds": {
+              "Home": 1.76,
+              "Draw": 3.9,
+              "Away": 4.0
+            }
+          },
+          {
+            "identity": "id:tonybet",
+            "bookmakerId": "tonybet",
+            "bookmaker": "TonyBet",
+            "ageSec": 127.0,
+            "overroundPercent": 6.862,
+            "odds": {
+              "Home": 1.74,
+              "Draw": 4.0,
+              "Away": 4.1
+            }
+          },
+          {
+            "identity": "id:vave",
+            "bookmakerId": "vave",
+            "bookmaker": "Vave",
+            "ageSec": 115.0,
+            "overroundPercent": 6.862,
+            "odds": {
+              "Home": 1.74,
+              "Draw": 4.0,
+              "Away": 4.1
+            }
+          },
+          {
+            "identity": "id:veikkaus_fi",
+            "bookmakerId": "veikkaus_fi",
+            "bookmaker": "Veikkaus",
+            "ageSec": 182.0,
+            "overroundPercent": 6.533,
+            "odds": {
+              "Home": 1.75,
+              "Draw": 4.0,
+              "Away": 4.1
+            }
+          }
+        ],
+        "staleBookmakerCount": 0,
+        "highOverroundBookmakerCount": 2,
+        "unknownFreshnessCount": 0,
+        "responseDelaySec": 0.0,
+        "freshnessStatus": "fresh",
+        "dataQuality": "adequate",
+        "recommendationEligible": true,
+        "recommendationIneligibilityReasons": [],
+        "averageBookmakerOverroundPercent": 5.605,
+        "averageOdds": {
+          "Home": 1.7621,
+          "Draw": 4.0214,
+          "Away": 4.1829
+        },
+        "fairOdds": {
+          "Home": 1.8601,
+          "Draw": 4.2441,
+          "Away": 4.4095
+        },
+        "marketProbabilitiesPercent": {
+          "Home": 53.76,
+          "Draw": 23.562,
+          "Away": 22.678
+        },
+        "excludedStaleBookmakerCount": 42,
+        "providerIds": {
+          "dino": "af83df5c4b799e7b3acea8b3cf3fa5e6"
+        },
+        "binding": {
+          "status": "matched",
+          "matchReason": "single_provider_event_identity",
+          "dinoSnapshot": {
+            "provider": "DinoMarkets",
+            "fixtureId": "af83df5c4b799e7b3acea8b3cf3fa5e6",
+            "homeTeam": "TSV Hartberg",
+            "awayTeam": "Grazer AK",
+            "startTime": "2026-12-05T16:00:00Z"
+          }
+        },
+        "league": "austria_bundesliga",
+        "leagueTier": 1,
+        "gender": "male",
+        "competitionType": "domestic"
+      },
+      {
+        "fixtureId": 653828933614852579,
+        "provider": "DinoMarkets",
+        "competition": "Turkish Super Lig",
+        "kickoff": "2026-12-05T16:00:00Z",
+        "homeTeam": "Istanbul Basaksehir",
+        "awayTeam": "Fenerbahce",
+        "marketId": 1,
+        "market": "Match Winner",
+        "bookmakerCount": 31,
+        "bookmakerEvidence": [
+          {
+            "identity": "id:1xbit",
+            "bookmakerId": "1xbit",
+            "bookmaker": "1xBit",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:20bet",
+            "bookmakerId": "20bet",
+            "bookmaker": "20Bet",
+            "ageSec": 1264.0,
+            "overroundPercent": 4.807,
+            "odds": {
+              "Home": 4.3,
+              "Draw": 4.4,
+              "Away": 1.7
+            }
+          },
+          {
+            "identity": "id:22bet",
+            "bookmakerId": "22bet",
+            "bookmaker": "22Bet",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:888starz",
+            "bookmakerId": "888starz",
+            "bookmaker": "888Starz",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:afropari",
+            "bookmakerId": "afropari",
+            "bookmaker": "AfroPari",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:betandyou",
+            "bookmakerId": "betandyou",
+            "bookmaker": "Betandyou",
+            "ageSec": 1355.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:betlabel",
+            "bookmakerId": "betlabel",
+            "bookmaker": "BetLabel",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:betwinner",
+            "bookmakerId": "betwinner",
+            "bookmaker": "BetWinner",
+            "ageSec": 1357.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:coinplay",
+            "bookmakerId": "coinplay",
+            "bookmaker": "Coinplay",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:fairpari",
+            "bookmakerId": "fairpari",
+            "bookmaker": "FairPari",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:funpari",
+            "bookmakerId": "funpari",
+            "bookmaker": "FunPari",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:goldpari",
+            "bookmakerId": "goldpari",
+            "bookmaker": "GoldPari",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:helabet",
+            "bookmakerId": "helabet",
+            "bookmaker": "Helabet",
+            "ageSec": 1356.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:ivibet",
+            "bookmakerId": "ivibet",
+            "bookmaker": "Ivibet",
+            "ageSec": 1251.0,
+            "overroundPercent": 4.807,
+            "odds": {
+              "Home": 4.3,
+              "Draw": 4.4,
+              "Away": 1.7
+            }
+          },
+          {
+            "identity": "id:linebet",
+            "bookmakerId": "linebet",
+            "bookmaker": "Linebet",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:matchbook",
+            "bookmakerId": "matchbook",
+            "bookmaker": "Matchbook",
+            "ageSec": 206.0,
+            "overroundPercent": 1.195,
+            "odds": {
+              "Home": 4.8,
+              "Draw": 4.5,
+              "Away": 1.72
+            }
+          },
+          {
+            "identity": "id:maxbet_rs",
+            "bookmakerId": "maxbet_rs",
+            "bookmaker": "MaxBet",
+            "ageSec": 1052.0,
+            "overroundPercent": 6.929,
+            "odds": {
+              "Home": 4.2,
+              "Draw": 3.95,
+              "Away": 1.73
+            }
+          },
+          {
+            "identity": "id:megapari",
+            "bookmakerId": "megapari",
+            "bookmaker": "MegaPari",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:melbet",
+            "bookmakerId": "melbet",
+            "bookmaker": "MelBet",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:oppabet",
+            "bookmakerId": "oppabet",
+            "bookmaker": "OppaBet",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:paripesa",
+            "bookmakerId": "paripesa",
+            "bookmaker": "Paripesa",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:paripulse",
+            "bookmakerId": "paripulse",
+            "bookmaker": "PariPulse",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:pinnacle",
+            "bookmakerId": "pinnacle",
+            "bookmaker": "Pinnacle",
+            "ageSec": 253.0,
+            "overroundPercent": 3.288,
+            "odds": {
+              "Home": 4.43,
+              "Draw": 4.47,
+              "Away": 1.714
+            }
+          },
+          {
+            "identity": "id:planbet",
+            "bookmakerId": "planbet",
+            "bookmaker": "PlanBet",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:sapphirebet",
+            "bookmakerId": "sapphirebet",
+            "bookmaker": "SapphireBet",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:spinbetter",
+            "bookmakerId": "spinbetter",
+            "bookmaker": "SpinBetter",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:tipico_de",
+            "bookmakerId": "tipico_de",
+            "bookmaker": "Tipico",
+            "ageSec": 660.0,
+            "overroundPercent": 6.084,
+            "odds": {
+              "Home": 4.5,
+              "Draw": 4.3,
+              "Away": 1.65
+            }
+          },
+          {
+            "identity": "id:ultrapari",
+            "bookmakerId": "ultrapari",
+            "bookmaker": "UltraPari",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:winwin",
+            "bookmakerId": "winwin",
+            "bookmaker": "WinWin",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:xparibet",
+            "bookmakerId": "xparibet",
+            "bookmaker": "XpariBet",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          },
+          {
+            "identity": "id:yohoho",
+            "bookmakerId": "yohoho",
+            "bookmaker": "Yohoho",
+            "ageSec": 1313.0,
+            "overroundPercent": 3.116,
+            "odds": {
+              "Home": 4.38,
+              "Draw": 4.435,
+              "Away": 1.732
+            }
+          }
+        ],
+        "staleBookmakerCount": 0,
+        "highOverroundBookmakerCount": 1,
+        "unknownFreshnessCount": 0,
+        "responseDelaySec": 0.0,
+        "freshnessStatus": "fresh",
+        "dataQuality": "adequate",
+        "recommendationEligible": true,
+        "recommendationIneligibilityReasons": [],
+        "averageBookmakerOverroundPercent": 3.387,
+        "averageOdds": {
+          "Home": 4.3881,
+          "Draw": 4.416,
+          "Away": 1.7263
+        },
+        "fairOdds": {
+          "Home": 4.535,
+          "Draw": 4.5638,
+          "Away": 1.7845
+        },
+        "marketProbabilitiesPercent": {
+          "Home": 22.05,
+          "Draw": 21.911,
+          "Away": 56.038
+        },
+        "excludedStaleBookmakerCount": 21,
+        "providerIds": {
+          "dino": "8e8f5935d84bf4a6dc206d9fc5af263a"
+        },
+        "binding": {
+          "status": "matched",
+          "matchReason": "single_provider_event_identity",
+          "dinoSnapshot": {
+            "provider": "DinoMarkets",
+            "fixtureId": "8e8f5935d84bf4a6dc206d9fc5af263a",
+            "homeTeam": "Istanbul Basaksehir",
+            "awayTeam": "Fenerbahce",
+            "startTime": "2026-12-05T16:00:00Z"
+          }
+        },
+        "league": "turkey_super_league",
+        "leagueTier": 1,
+        "gender": "male",
+        "competitionType": "domestic"
+      }
+    ],
+    "provider": "DinoMarkets",
+    "rawFixtureCount": 2,
+    "bookmakerFreshnessPolicy": {
+      "maxAgeSeconds": 3600,
+      "staleQuotesExcludedFromConsensus": 63,
+      "rawSnapshotPreservesExcludedQuotes": true,
+      "unknownAgeQuotesRetainedAndBlocked": true
+    },
+    "sourceFreshness": {
+      "generatedAt": "2026-12-05T15:35:27+00:00",
+      "sourceAgeSeconds": 0.0,
+      "processedAt": "2026-12-05T15:35:18Z",
+      "maxSourceAgeSeconds": 600
+    },
+    "providerRequestsMade": 0
+  },
+  "marketWatch": {
+    "feedType": "footiq-ai-market-watch-feed",
+    "schemaVersion": 1,
+    "provider": "FootIQ-AI",
+    "oddsProvider": "DinoMarkets",
+    "generatedAt": "2026-12-05T15:35:18+00:00",
+    "status": "ready",
+    "candidateCount": 2,
+    "eligibleCandidateCount": 2,
+    "rawFixtureCount": 2,
+    "consensusFixtureCount": 2,
+    "freshBookmakerGatePassCount": 2,
+    "excludedStaleBookmakerQuoteCount": 63,
+    "bookmakerMaxAgeSeconds": 3600,
+    "candidates": [
+      {
+        "fixtureId": 653828933614852579,
+        "providerFixtureId": "8e8f5935d84bf4a6dc206d9fc5af263a",
+        "competition": "Turkish Super Lig",
+        "kickoff": "2026-12-05T16:00:00Z",
+        "homeTeam": "Istanbul Basaksehir",
+        "awayTeam": "Fenerbahce",
+        "selection": "Away",
+        "marketProbabilityPercent": 56.038,
+        "averageOdds": 1.7263,
+        "marketFairOdds": 1.7845,
+        "bookmakerCount": 31,
+        "averageBookmakerOverroundPercent": 3.387,
+        "sourceResponseAgeSeconds": 0.0,
+        "label": "market_consensus_not_prediction"
+      },
+      {
+        "fixtureId": 107421398665679807,
+        "providerFixtureId": "af83df5c4b799e7b3acea8b3cf3fa5e6",
+        "competition": "Austrian Bundesliga",
+        "kickoff": "2026-12-05T16:00:00Z",
+        "homeTeam": "TSV Hartberg",
+        "awayTeam": "Grazer AK",
+        "selection": "Home",
+        "marketProbabilityPercent": 53.76,
+        "averageOdds": 1.7621,
+        "marketFairOdds": 1.8601,
+        "bookmakerCount": 7,
+        "averageBookmakerOverroundPercent": 5.605,
+        "sourceResponseAgeSeconds": 0.0,
+        "label": "market_consensus_not_prediction"
+      }
+    ],
+    "predictionBasis": "bookmaker_market_consensus_only",
+    "isModelPrediction": false,
+    "isBettingRecommendation": false,
+    "notes": [
+      "This is a bookmaker-market favourite watchlist, not an AI prediction.",
+      "It is not SAFE, TOP1 or DUPLAZÓ and must not be treated as a betting recommendation.",
+      "Only scheduled senior-scope football events with at least four fresh eligible bookmakers are included."
+    ]
+  },
+  "snapshotId": "c43640c4923881d2a6881b65249f7f381f37d0486e46624b19cf205acacb5e25",
+  "archivePath": "dino-odds-snapshots/2026-12-05/20261205T153518Z-c43640c4923881d2.json"
+}
