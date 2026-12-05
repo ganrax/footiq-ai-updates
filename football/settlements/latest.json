@@ -4,7 +4,7 @@
   "provider": "DataSportsAPI",
   "settlementBasis": "verified_90_minute_football_result",
   "resultsSnapshotId": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "archiveSnapshotCount": 6,
+  "archiveSnapshotCount": 7,
   "recommendationCount": 0,
   "summary": {
     "won": 0,
@@ -88,6 +88,20 @@
     {
       "snapshotId": "ab7a778dc7f587d4741327a391c877f0c615518bb5822ed2cea9197db6b68aae",
       "generatedAt": "2026-12-05T15:28:08.340198+00:00",
+      "recommendationCount": 0,
+      "summary": {
+        "won": 0,
+        "lost": 0,
+        "void": 0,
+        "pending": 0,
+        "manual_review": 0,
+        "unsupported": 0
+      },
+      "settlements": []
+    },
+    {
+      "snapshotId": "5b1a37636e3c293baa5d518af2720fa4f72c74c8b39491eed47bd5ac0f858788",
+      "generatedAt": "2026-12-05T15:38:27.593451+00:00",
       "recommendationCount": 0,
       "summary": {
         "won": 0,

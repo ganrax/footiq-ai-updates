@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "NO_BET",
-  "generatedAt": "2026-12-05T15:28:08.340198+00:00",
+  "generatedAt": "2026-12-05T15:38:27.593451+00:00",
   "modelGate": {
     "status": "blocked",
     "approval": null,
@@ -14,19 +14,19 @@
     "productionApproved": false
   },
   "dataGate": {
-    "consensusAgeSeconds": 0.845,
+    "consensusAgeSeconds": 180.593,
     "maxConsensusAgeSeconds": 900,
-    "fixtureCount": 0,
+    "fixtureCount": 2,
     "eligibleFixtureCount": 0
   },
   "daily": {
     "schemaVersion": 1,
     "status": "NO_BET",
-    "generatedAt": "2026-12-05T15:28:08.340198+00:00",
+    "generatedAt": "2026-12-05T15:38:27.593451+00:00",
     "recommendationReport": {
       "schemaVersion": 2,
       "status": "validated_model_categories",
-      "generatedAt": "2026-12-05T15:28:08.340198+00:00",
+      "generatedAt": "2026-12-05T15:38:27.593451+00:00",
       "recommendationsGenerated": true,
       "betsPlaced": false,
       "probabilityBasis": "approved_calibrated_out_of_sample_model_only",
@@ -55,9 +55,9 @@
         }
       },
       "summary": {
-        "inputFixtureCount": 0,
+        "inputFixtureCount": 2,
         "eligibleFixtureCount": 0,
-        "excludedFixtureCount": 0,
+        "excludedFixtureCount": 2,
         "safeCount": 0,
         "top1Count": 0,
         "doubleAvailable": false,
@@ -69,19 +69,27 @@
         "TOP1": [],
         "DUPLAZO": null
       },
-      "inputSourceStatus": {
-        "status": "blocked",
-        "reason": "no_fresh_market_consensus_available",
-        "preflightStatus": "blocked",
-        "blockers": [
-          "dataSportsSource",
-          "oddsSource",
-          "modelApproval"
-        ],
-        "providerRequestsMade": 0,
-        "recommendationsAvailable": false
-      },
-      "excluded": [],
+      "inputSourceStatus": null,
+      "excluded": [
+        {
+          "fixtureId": 107421398665679807,
+          "reasons": [
+            "model_calibration_not_approved",
+            "odds_backtest_not_approved",
+            "calibrated_model_probability_missing",
+            "invalid_or_incomplete_calibrated_model_probabilities"
+          ]
+        },
+        {
+          "fixtureId": 653828933614852579,
+          "reasons": [
+            "model_calibration_not_approved",
+            "odds_backtest_not_approved",
+            "calibrated_model_probability_missing",
+            "invalid_or_incomplete_calibrated_model_probabilities"
+          ]
+        }
+      ],
       "rejectedBuilderCandidates": [],
       "notes": [
         "SAFE requires explicitly approved out-of-sample calibration and odds-based backtesting; it is not risk-free.",
@@ -96,9 +104,9 @@
       ]
     },
     "archive": {
-      "snapshotId": "ab7a778dc7f587d4741327a391c877f0c615518bb5822ed2cea9197db6b68aae",
+      "snapshotId": "5b1a37636e3c293baa5d518af2720fa4f72c74c8b39491eed47bd5ac0f858788",
       "appended": true,
-      "recordCount": 6
+      "recordCount": 7
     },
     "notes": [
       "This stage is offline and makes no provider or odds API requests.",
@@ -111,10 +119,10 @@
     "feedType": "footiq-ai-recommendation-feed",
     "schemaVersion": 1,
     "provider": "FootIQ-AI",
-    "generatedAt": "2026-12-05T15:28:08.345153+00:00",
+    "generatedAt": "2026-12-05T15:38:27.638569+00:00",
     "status": "ready",
-    "snapshotCount": 6,
-    "archivedSnapshotCount": 6,
+    "snapshotCount": 7,
+    "archivedSnapshotCount": 7,
     "omittedExpiredSnapshotCount": 0,
     "maxSnapshotAgeSeconds": 129600,
     "snapshots": [
@@ -153,6 +161,12 @@
         "snapshotId": "ab7a778dc7f587d4741327a391c877f0c615518bb5822ed2cea9197db6b68aae",
         "generatedAt": "2026-12-05T15:28:08.340198+00:00",
         "reportJson": "{\"betsPlaced\":false,\"categories\":{\"DUPLAZO\":null,\"SAFE\":[],\"TOP1\":[]},\"excluded\":[],\"generatedAt\":\"2026-12-05T15:28:08.340198+00:00\",\"inputSourceStatus\":{\"blockers\":[\"dataSportsSource\",\"oddsSource\",\"modelApproval\"],\"preflightStatus\":\"blocked\",\"providerRequestsMade\":0,\"reason\":\"no_fresh_market_consensus_available\",\"recommendationsAvailable\":false,\"status\":\"blocked\"},\"notes\":[\"SAFE requires explicitly approved out-of-sample calibration and odds-based backtesting; it is not risk-free.\",\"TOP1 requires explicitly approved out-of-sample calibration and odds-based backtesting; at most one is emitted per report.\",\"DUPLAZO compares single-match builders and multi-match slips; neither format is mandatory.\",\"DUPLAZO requires a validated joint probability model that handles correlation; marginal probabilities are never multiplied.\",\"No DUPLAZO is issued when no candidate has validated joint probability, reliable odds, and positive policy-compliant expected value.\",\"Bookmaker-implied probabilities are used only as market context and are never treated as model predictions.\",\"Current historical model evidence is not approved, so production market-only feeds must produce no SAFE/TOP1 recommendations.\",\"The current 1X2 consensus feed does not yet generate validated builderCandidates; builder recommendations remain unavailable until that model is integrated and backtested.\",\"No category is forced when no fixture or builder meets every rule.\"],\"policy\":{\"double\":{\"maxOdds\":8.0,\"maxSelections\":8,\"minExpectedValue\":0.0,\"minOdds\":1.5,\"minProbability\":0.3},\"maxOverroundPercent\":8.0,\"maxResponseDelaySec\":600,\"minFreshBookmakers\":4,\"safe\":{\"maxOdds\":1.65,\"minExpectedValuePercent\":0.0,\"minOdds\":1.2,\"minProbability\":0.7},\"top1\":{\"maxOdds\":2.5,\"minExpectedValuePercent\":0.0,\"minOdds\":1.45,\"minProbability\":0.6}},\"probabilityBasis\":\"approved_calibrated_out_of_sample_model_only\",\"recommendationsGenerated\":true,\"rejectedBuilderCandidates\":[],\"schemaVersion\":2,\"status\":\"validated_model_categories\",\"summary\":{\"builderCandidateCount\":0,\"doubleAvailable\":false,\"eligibleFixtureCount\":0,\"excludedFixtureCount\":0,\"inputFixtureCount\":0,\"rejectedBuilderCandidateCount\":0,\"safeCount\":0,\"top1Count\":0}}"
+      },
+      {
+        "archiveSchemaVersion": 1,
+        "snapshotId": "5b1a37636e3c293baa5d518af2720fa4f72c74c8b39491eed47bd5ac0f858788",
+        "generatedAt": "2026-12-05T15:38:27.593451+00:00",
+        "reportJson": "{\"betsPlaced\":false,\"categories\":{\"DUPLAZO\":null,\"SAFE\":[],\"TOP1\":[]},\"excluded\":[{\"fixtureId\":107421398665679807,\"reasons\":[\"model_calibration_not_approved\",\"odds_backtest_not_approved\",\"calibrated_model_probability_missing\",\"invalid_or_incomplete_calibrated_model_probabilities\"]},{\"fixtureId\":653828933614852579,\"reasons\":[\"model_calibration_not_approved\",\"odds_backtest_not_approved\",\"calibrated_model_probability_missing\",\"invalid_or_incomplete_calibrated_model_probabilities\"]}],\"generatedAt\":\"2026-12-05T15:38:27.593451+00:00\",\"inputSourceStatus\":null,\"notes\":[\"SAFE requires explicitly approved out-of-sample calibration and odds-based backtesting; it is not risk-free.\",\"TOP1 requires explicitly approved out-of-sample calibration and odds-based backtesting; at most one is emitted per report.\",\"DUPLAZO compares single-match builders and multi-match slips; neither format is mandatory.\",\"DUPLAZO requires a validated joint probability model that handles correlation; marginal probabilities are never multiplied.\",\"No DUPLAZO is issued when no candidate has validated joint probability, reliable odds, and positive policy-compliant expected value.\",\"Bookmaker-implied probabilities are used only as market context and are never treated as model predictions.\",\"Current historical model evidence is not approved, so production market-only feeds must produce no SAFE/TOP1 recommendations.\",\"The current 1X2 consensus feed does not yet generate validated builderCandidates; builder recommendations remain unavailable until that model is integrated and backtested.\",\"No category is forced when no fixture or builder meets every rule.\"],\"policy\":{\"double\":{\"maxOdds\":8.0,\"maxSelections\":8,\"minExpectedValue\":0.0,\"minOdds\":1.5,\"minProbability\":0.3},\"maxOverroundPercent\":8.0,\"maxResponseDelaySec\":600,\"minFreshBookmakers\":4,\"safe\":{\"maxOdds\":1.65,\"minExpectedValuePercent\":0.0,\"minOdds\":1.2,\"minProbability\":0.7},\"top1\":{\"maxOdds\":2.5,\"minExpectedValuePercent\":0.0,\"minOdds\":1.45,\"minProbability\":0.6}},\"probabilityBasis\":\"approved_calibrated_out_of_sample_model_only\",\"recommendationsGenerated\":true,\"rejectedBuilderCandidates\":[],\"schemaVersion\":2,\"status\":\"validated_model_categories\",\"summary\":{\"builderCandidateCount\":0,\"doubleAvailable\":false,\"eligibleFixtureCount\":0,\"excludedFixtureCount\":2,\"inputFixtureCount\":2,\"rejectedBuilderCandidateCount\":0,\"safeCount\":0,\"top1Count\":0}}"
       }
     ],
     "notes": [
@@ -171,7 +185,7 @@
       "schemaVersion": 1,
       "status": "result_tracking_queue",
       "provider": "DataSportsAPI",
-      "generatedAt": "2026-12-05T15:28:08.340173+00:00",
+      "generatedAt": "2026-12-05T15:38:27.593141+00:00",
       "maxFixturesPerRun": 10,
       "candidateFixtureCount": 0,
       "selectedFixtureCount": 0,
@@ -193,7 +207,7 @@
       "sport": "football",
       "fixtureCount": 0,
       "results": [],
-      "mergedAt": "2026-12-05T15:28:08.345185+00:00",
+      "mergedAt": "2026-12-05T15:38:27.638615+00:00",
       "mergeSummary": {
         "existingFixtureCount": 0,
         "incomingFixtureCount": 0,
@@ -209,7 +223,7 @@
       "provider": "DataSportsAPI",
       "settlementBasis": "verified_90_minute_football_result",
       "resultsSnapshotId": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "archiveSnapshotCount": 6,
+      "archiveSnapshotCount": 7,
       "recommendationCount": 0,
       "summary": {
         "won": 0,
@@ -293,6 +307,20 @@
         {
           "snapshotId": "ab7a778dc7f587d4741327a391c877f0c615518bb5822ed2cea9197db6b68aae",
           "generatedAt": "2026-12-05T15:28:08.340198+00:00",
+          "recommendationCount": 0,
+          "summary": {
+            "won": 0,
+            "lost": 0,
+            "void": 0,
+            "pending": 0,
+            "manual_review": 0,
+            "unsupported": 0
+          },
+          "settlements": []
+        },
+        {
+          "snapshotId": "5b1a37636e3c293baa5d518af2720fa4f72c74c8b39491eed47bd5ac0f858788",
+          "generatedAt": "2026-12-05T15:38:27.593451+00:00",
           "recommendationCount": 0,
           "summary": {
             "won": 0,
@@ -325,14 +353,14 @@
     "feedType": "footiq-ai-result-tracking-feed",
     "schemaVersion": 1,
     "provider": "FootIQ-AI",
-    "generatedAt": "2026-12-05T15:28:08.340173+00:00",
+    "generatedAt": "2026-12-05T15:38:27.593141+00:00",
     "results": {
       "schemaVersion": 1,
       "provider": "DataSportsAPI",
       "sport": "football",
       "fixtureCount": 0,
       "results": [],
-      "mergedAt": "2026-12-05T15:28:08.345185+00:00",
+      "mergedAt": "2026-12-05T15:38:27.638615+00:00",
       "mergeSummary": {
         "existingFixtureCount": 0,
         "incomingFixtureCount": 0,
@@ -348,7 +376,7 @@
       "provider": "DataSportsAPI",
       "settlementBasis": "verified_90_minute_football_result",
       "resultsSnapshotId": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "archiveSnapshotCount": 6,
+      "archiveSnapshotCount": 7,
       "recommendationCount": 0,
       "summary": {
         "won": 0,
@@ -432,6 +460,20 @@
         {
           "snapshotId": "ab7a778dc7f587d4741327a391c877f0c615518bb5822ed2cea9197db6b68aae",
           "generatedAt": "2026-12-05T15:28:08.340198+00:00",
+          "recommendationCount": 0,
+          "summary": {
+            "won": 0,
+            "lost": 0,
+            "void": 0,
+            "pending": 0,
+            "manual_review": 0,
+            "unsupported": 0
+          },
+          "settlements": []
+        },
+        {
+          "snapshotId": "5b1a37636e3c293baa5d518af2720fa4f72c74c8b39491eed47bd5ac0f858788",
+          "generatedAt": "2026-12-05T15:38:27.593451+00:00",
           "recommendationCount": 0,
           "summary": {
             "won": 0,
