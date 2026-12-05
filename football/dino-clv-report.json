@@ -1,13 +1,26 @@
 {
   "schemaVersion": 1,
   "reportType": "dino_market_clv_diagnostics",
-  "generatedAt": "2026-12-05T07:58:54+00:00",
+  "generatedAt": "2026-12-05T14:11:22+00:00",
   "provider": "DinoMarkets",
   "status": "insufficient_data",
   "archiveCount": 4,
   "rawSourceSnapshotCount": 3,
   "eventSnapshotCount": 86,
   "pairedFixtureCount": 0,
+  "pairingDiagnostics": {
+    "eventIdsWithUsableSnapshots": 49,
+    "eventIdsWithRepeatedSnapshots": 25,
+    "eventIdsWithStableIdentity": 49,
+    "eventIdsWithIdentityConflicts": 0,
+    "eventIdsWithEarlyWindowCapture": 49,
+    "eventIdsWithClosingWindowCapture": 0,
+    "eventIdsWithBothWindows": 0,
+    "eventIdsAwaitingClosingCapture": 49,
+    "eventIdsAwaitingEarlyCapture": 0,
+    "eventIdsWithChronologicalPair": 0
+  },
+  "nextCaptureAction": "Capture the same provider event IDs again during the final 30 minutes before kickoff; each snapshot must retain at least 4 fresh bookmakers.",
   "selectionObservationCount": 0,
   "meanClvProxyPercent": null,
   "thresholds": {
