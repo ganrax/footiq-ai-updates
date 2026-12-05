@@ -1,33 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:43:41.819303+00:00",
+  "generatedAt": "2026-12-05T07:53:30.651190+00:00",
   "status": "blocked",
-  "blockerCount": 4,
+  "blockerCount": 3,
   "blockers": [
-    "androidFixtureFeed",
     "dataSportsSource",
     "oddsSource",
     "modelApproval"
   ],
   "checks": {
     "androidFixtureFeed": {
-      "status": "blocked",
-      "reason": "stale_or_future_timestamp",
-      "ageSeconds": 51917.8,
-      "maxAgeSeconds": 900,
-      "path": "fixtures.json"
+      "status": "passed",
+      "reason": null,
+      "details": [],
+      "fixtureCount": 356,
+      "ageSeconds": 95706.7
     },
     "dataSportsSource": {
       "status": "blocked",
       "reason": "stale_or_future_timestamp",
-      "ageSeconds": 51917.8,
+      "ageSeconds": 95706.7,
       "maxAgeSeconds": 900,
       "path": "datasports-fixtures-source.json"
     },
     "oddsSource": {
       "status": "blocked",
       "reason": "stale_or_future_timestamp",
-      "ageSeconds": 15113.8,
+      "ageSeconds": 58902.7,
       "maxAgeSeconds": 900,
       "path": "oddsbunch-free-diagnostic.json"
     },
