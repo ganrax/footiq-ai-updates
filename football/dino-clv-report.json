@@ -1,809 +1,127 @@
 {
   "schemaVersion": 1,
   "reportType": "dino_market_clv_diagnostics",
-  "generatedAt": "2026-12-05T15:35:28+00:00",
+  "generatedAt": "2026-12-06T17:32:51+00:00",
   "provider": "DinoMarkets",
   "status": "ready",
-  "archiveCount": 7,
-  "rawSourceSnapshotCount": 5,
-  "eventSnapshotCount": 126,
-  "pairedFixtureCount": 4,
+  "archiveCount": 8,
+  "rawSourceSnapshotCount": 6,
+  "eventSnapshotCount": 144,
+  "pairedFixtureCount": 5,
   "pairingDiagnostics": {
-    "eventIdsWithUsableSnapshots": 66,
-    "eventIdsWithRepeatedSnapshots": 35,
-    "eventIdsWithStableIdentity": 66,
+    "eventIdsWithUsableSnapshots": 80,
+    "eventIdsWithRepeatedSnapshots": 39,
+    "eventIdsWithStableIdentity": 80,
     "eventIdsWithIdentityConflicts": 0,
-    "eventIdsWithEarlyWindowCapture": 66,
-    "eventIdsWithClosingWindowCapture": 4,
-    "eventIdsWithBothWindows": 4,
-    "eventIdsAwaitingClosingCapture": 62,
-    "eventIdsAwaitingEarlyCapture": 0,
-    "eventIdsWithChronologicalPair": 4
+    "eventIdsWithEarlyWindowCapture": 75,
+    "eventIdsWithClosingWindowCapture": 8,
+    "eventIdsWithBothWindows": 5,
+    "eventIdsAwaitingClosingCapture": 70,
+    "eventIdsAwaitingEarlyCapture": 3,
+    "eventIdsWithChronologicalPair": 5
   },
-  "analysisAsOf": "2026-12-05T15:35:27Z",
+  "analysisAsOf": "2026-12-06T17:32:50Z",
   "captureQueueDiagnostics": {
-    "actionableUpcomingEventCount": 46,
-    "awaitingEarlyCapture": 0,
-    "awaitingClosingCapture": 46,
-    "awaitingBothCaptures": 0,
+    "actionableUpcomingEventCount": 17,
+    "awaitingEarlyCapture": 5,
+    "awaitingClosingCapture": 14,
+    "awaitingBothCaptures": 2,
     "manualReviewRequired": 0,
-    "pairedUpcomingEventCount": 2,
-    "expiredEventCount": 18
+    "pairedUpcomingEventCount": 1,
+    "expiredEventCount": 62
   },
   "captureQueue": [
     {
-      "providerFixtureId": "fa3788acd9c7eb01f36275afa255c2c4",
-      "competition": "Ligue 1",
-      "kickoff": "2026-12-05T16:15:00Z",
-      "homeTeam": "Lille",
-      "awayTeam": "Auxerre",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 55.833,
-      "minutesUntilKickoff": 39.536,
-      "eligibleSnapshotCount": 4,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "2adee14d134c4ecc14ab5c142d7dbda4",
-      "competition": "Swiss Super League",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "homeTeam": "Thun",
-      "awayTeam": "FC Luzern",
-      "lastCapturedAt": "2026-12-05T07:58:42Z",
-      "latestMinutesToKickoff": 541.3,
-      "minutesUntilKickoff": 84.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "42283e4d56de5c4956a5f08cbb0d6494",
-      "competition": "Swiss Super League",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "homeTeam": "FC Vaduz",
-      "awayTeam": "Young Boys",
-      "lastCapturedAt": "2026-12-05T07:58:42Z",
-      "latestMinutesToKickoff": 541.3,
-      "minutesUntilKickoff": 84.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "490ff28f90f507b0bfcc4a5b9547291f",
-      "competition": "Serie A",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "homeTeam": "Frosinone",
-      "awayTeam": "Inter Milan",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 100.833,
-      "minutesUntilKickoff": 84.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "76fd4df5925ce84d34edfb67a5ce1d03",
-      "competition": "Norwegian Eliteserien",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "homeTeam": "Valerenga",
-      "awayTeam": "Rosenborg",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 100.833,
-      "minutesUntilKickoff": 84.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "21f73cc41d4c55a95efdbfc0e109b3d7",
-      "competition": "La Liga",
-      "kickoff": "2026-12-05T17:30:00Z",
-      "homeTeam": "Villarreal",
-      "awayTeam": "Real Sociedad",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 130.833,
-      "minutesUntilKickoff": 114.536,
-      "eligibleSnapshotCount": 4,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "b510d960885dbfd96536818e575b6e1c",
-      "competition": "Premier League",
-      "kickoff": "2026-12-05T17:30:00Z",
-      "homeTeam": "Nottingham Forest",
-      "awayTeam": "Brighton and Hove Albion",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 130.833,
-      "minutesUntilKickoff": 114.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "d87a8b6b59a020e54a3a5b0ed892b361",
-      "competition": "Bundesliga",
-      "kickoff": "2026-12-05T17:30:00Z",
-      "homeTeam": "Eintracht Frankfurt",
-      "awayTeam": "SV Werder Bremen",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 130.833,
-      "minutesUntilKickoff": 114.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "dbf7cb3bd5bc29f997c08e57b8476775",
-      "competition": "Scottish Premiership",
-      "kickoff": "2026-12-05T17:30:00Z",
-      "homeTeam": "St Mirren",
-      "awayTeam": "Heart of Midlothian",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 130.833,
-      "minutesUntilKickoff": 114.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "42a5614238e46fd6f10f1a667f87fedb",
-      "competition": "Eredivisie",
-      "kickoff": "2026-12-05T17:45:00Z",
-      "homeTeam": "Sparta Rotterdam",
-      "awayTeam": "NEC Nijmegen",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 145.833,
-      "minutesUntilKickoff": 129.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "44581cb95765bac65cc1049e96e30e42",
-      "competition": "Primeira Liga",
-      "kickoff": "2026-12-05T18:00:00Z",
-      "homeTeam": "CD Santa Clara",
-      "awayTeam": "Porto",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 160.833,
-      "minutesUntilKickoff": 144.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "ef5d6a156fe212d789e83ad747f663e6",
-      "competition": "Austrian Bundesliga",
-      "kickoff": "2026-12-05T18:30:00Z",
-      "homeTeam": "Rapid Vienna",
-      "awayTeam": "LASK",
-      "lastCapturedAt": "2026-12-05T07:58:42Z",
-      "latestMinutesToKickoff": 631.3,
-      "minutesUntilKickoff": 174.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "e1b7d063fc3c27c4d09800f09e439438",
-      "competition": "Eredivisie",
-      "kickoff": "2026-12-05T19:00:00Z",
-      "homeTeam": "Alkmaar",
-      "awayTeam": "PSV Eindhoven",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 220.833,
-      "minutesUntilKickoff": 204.536,
-      "eligibleSnapshotCount": 4,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "f733cb4ce851819cbfaf44714880e148",
-      "competition": "Polish Ekstraklasa",
-      "kickoff": "2026-12-05T19:15:00Z",
-      "homeTeam": "GKS Katowice",
-      "awayTeam": "Legia Warsaw",
-      "lastCapturedAt": "2026-12-05T07:58:42Z",
-      "latestMinutesToKickoff": 676.3,
-      "minutesUntilKickoff": 219.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "13d78eb54123c8636130bcf2e7ae2fc8",
-      "competition": "Swiss Super League",
-      "kickoff": "2026-12-05T19:30:00Z",
-      "homeTeam": "FC Zurich",
-      "awayTeam": "FC Lugano",
-      "lastCapturedAt": "2026-12-05T07:58:42Z",
-      "latestMinutesToKickoff": 691.3,
-      "minutesUntilKickoff": 234.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "44952de620141526a97c168268f303ec",
-      "competition": "Serie A",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "homeTeam": "Napoli",
-      "awayTeam": "Lecce",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 265.833,
-      "minutesUntilKickoff": 249.536,
-      "eligibleSnapshotCount": 3,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "91f21a457618fc88944f757d742eabdd",
-      "competition": "Ligue 1",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "homeTeam": "Paris FC",
-      "awayTeam": "Le Mans",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 265.833,
-      "minutesUntilKickoff": 249.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "bf5163e5e40fa979a275ad3d332f67cd",
-      "competition": "Ligue 1",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "homeTeam": "Lens",
-      "awayTeam": "Le Havre",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 265.833,
-      "minutesUntilKickoff": 249.536,
-      "eligibleSnapshotCount": 3,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "d2e28b19703c411e264bdda257a068c6",
-      "competition": "Ligue 1",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "homeTeam": "Strasbourg",
-      "awayTeam": "Lorient",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 265.833,
-      "minutesUntilKickoff": 249.536,
-      "eligibleSnapshotCount": 4,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "d5fa29d60ce2ba21eeb6d1eb870f11bf",
-      "competition": "Ligue 1",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "homeTeam": "Monaco",
-      "awayTeam": "Angers",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 265.833,
-      "minutesUntilKickoff": 249.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "b14a5ce1d033edf5acd2512773a7053d",
-      "competition": "Eredivisie",
-      "kickoff": "2026-12-05T20:00:00Z",
-      "homeTeam": "Fortuna Sittard",
-      "awayTeam": "PEC Zwolle",
-      "lastCapturedAt": "2026-12-05T07:58:42Z",
-      "latestMinutesToKickoff": 721.3,
-      "minutesUntilKickoff": 264.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "e10e9448d205f5b9cc925d8c7fd0e644",
-      "competition": "Premier League",
-      "kickoff": "2026-12-05T20:00:00Z",
-      "homeTeam": "Brentford",
-      "awayTeam": "Manchester City",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 280.833,
-      "minutesUntilKickoff": 264.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "e50d840e7bc1ab35b775b94cb8113738",
-      "competition": "La Liga",
-      "kickoff": "2026-12-05T20:00:00Z",
-      "homeTeam": "Barcelona",
-      "awayTeam": "Celta Vigo",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 280.833,
-      "minutesUntilKickoff": 264.536,
-      "eligibleSnapshotCount": 3,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "3c667cd9aa3e7f4629ea74d5ba831936",
-      "competition": "Primeira Liga",
-      "kickoff": "2026-12-05T20:30:00Z",
-      "homeTeam": "SC Braga",
-      "awayTeam": "Arouca",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 310.833,
-      "minutesUntilKickoff": 294.536,
-      "eligibleSnapshotCount": 3,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "801f59309697ebcf57a5531798a38f9a",
-      "competition": "Eredivisie",
-      "kickoff": "2026-12-06T11:15:00Z",
-      "homeTeam": "SC Heerenveen",
-      "awayTeam": "SC Cambuur",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1195.833,
-      "minutesUntilKickoff": 1179.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "9d3cba9f6f8f8d9033bedfee702c6f16",
-      "competition": "Serie A",
-      "kickoff": "2026-12-06T11:30:00Z",
-      "homeTeam": "Genoa",
-      "awayTeam": "Torino",
-      "lastCapturedAt": "2026-12-05T00:14:32Z",
-      "latestMinutesToKickoff": 2115.467,
-      "minutesUntilKickoff": 1194.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "2c3ef14dedd0c1674bbe176fb006c0dd",
-      "competition": "La Liga",
-      "kickoff": "2026-12-06T13:00:00Z",
-      "homeTeam": "Osasuna",
-      "awayTeam": "Elche",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1300.833,
-      "minutesUntilKickoff": 1284.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "8a8637f935c703cec47e6f9f2a4359f9",
-      "competition": "Greek Super League",
-      "kickoff": "2026-12-06T13:00:00Z",
-      "homeTeam": "Kalamata",
-      "awayTeam": "Levadiakos",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1300.833,
-      "minutesUntilKickoff": 1284.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "0ada53b2e930e2c38adc5455de1a90bf",
-      "competition": "Eredivisie",
-      "kickoff": "2026-12-06T13:30:00Z",
-      "homeTeam": "Go Ahead Eagles",
-      "awayTeam": "FC Twente",
-      "lastCapturedAt": "2026-12-05T00:14:32Z",
-      "latestMinutesToKickoff": 2235.467,
-      "minutesUntilKickoff": 1314.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "1a0caae02cc5cc8bfa30b509210fa1e1",
-      "competition": "Serie A",
-      "kickoff": "2026-12-06T14:00:00Z",
-      "homeTeam": "Lazio",
-      "awayTeam": "Atalanta",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1360.833,
-      "minutesUntilKickoff": 1344.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "983a28ce34a29644287b2e07d375c207",
-      "competition": "Premier League",
-      "kickoff": "2026-12-06T14:00:00Z",
-      "homeTeam": "Newcastle United",
-      "awayTeam": "Sunderland",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1360.833,
-      "minutesUntilKickoff": 1344.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "9db59a25d9855327389c3331e7816b06",
-      "competition": "Greek Super League",
-      "kickoff": "2026-12-06T14:00:00Z",
-      "homeTeam": "Asteras Tripoli",
-      "awayTeam": "Kifisia",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1360.833,
-      "minutesUntilKickoff": 1344.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "eb771f3bff8d061666ff3688c9664ccb",
-      "competition": "Premier League",
-      "kickoff": "2026-12-06T14:00:00Z",
-      "homeTeam": "Everton",
-      "awayTeam": "Fulham",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1360.833,
-      "minutesUntilKickoff": 1344.536,
-      "eligibleSnapshotCount": 3,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "8db44e2db0a02ad2720d9024dbf88b44",
-      "competition": "Bundesliga",
-      "kickoff": "2026-12-06T14:30:00Z",
-      "homeTeam": "Schalke",
-      "awayTeam": "Borussia Dortmund",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1390.833,
-      "minutesUntilKickoff": 1374.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "c2faa4783ec71a30e3e9bc519d7db41a",
-      "competition": "La Liga",
-      "kickoff": "2026-12-06T15:15:00Z",
-      "homeTeam": "Athletic Bilbao",
-      "awayTeam": "Real Madrid",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1435.833,
-      "minutesUntilKickoff": 1419.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "db63aea02d846cc953d932eae5545cb5",
-      "competition": "Primeira Liga",
-      "kickoff": "2026-12-06T15:30:00Z",
-      "homeTeam": "Rio Ave",
-      "awayTeam": "Casa Pia",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1450.833,
-      "minutesUntilKickoff": 1434.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "740d7781aca5d03fcb8a79e4493e598a",
-      "competition": "Norwegian Eliteserien",
-      "kickoff": "2026-12-06T16:00:00Z",
-      "homeTeam": "Tromso",
-      "awayTeam": "IK Start",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1480.833,
-      "minutesUntilKickoff": 1464.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "bfb9ed9710f20809377c25f244568c30",
-      "competition": "Turkish Super Lig",
-      "kickoff": "2026-12-06T16:00:00Z",
-      "homeTeam": "Trabzonspor",
-      "awayTeam": "Çorum FK",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1480.833,
-      "minutesUntilKickoff": 1464.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "c4c340567652303f30d860cc46cfb231",
-      "competition": "Norwegian Eliteserien",
-      "kickoff": "2026-12-06T16:00:00Z",
-      "homeTeam": "Kongsvinger IL",
-      "awayTeam": "Stabæk Fotball",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1480.833,
-      "minutesUntilKickoff": 1464.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "f591422a4328cf5278d5ac91834f5ac7",
-      "competition": "Premier League",
-      "kickoff": "2026-12-06T16:30:00Z",
-      "homeTeam": "Tottenham Hotspur",
-      "awayTeam": "Arsenal",
-      "lastCapturedAt": "2026-12-05T00:14:32Z",
-      "latestMinutesToKickoff": 2415.467,
-      "minutesUntilKickoff": 1494.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "01ff3225d90622166ce38fff57109ad1",
-      "competition": "Serie A",
-      "kickoff": "2026-12-06T17:00:00Z",
-      "homeTeam": "Juventus",
-      "awayTeam": "Udinese",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1540.833,
-      "minutesUntilKickoff": 1524.536,
-      "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "031ac5a3f72ba1b75e2b878b2f3274df",
-      "competition": "La Liga",
-      "kickoff": "2026-12-06T17:30:00Z",
-      "homeTeam": "Getafe",
-      "awayTeam": "Valencia",
-      "lastCapturedAt": "2026-12-05T00:14:32Z",
-      "latestMinutesToKickoff": 2475.467,
-      "minutesUntilKickoff": 1554.536,
-      "eligibleSnapshotCount": 2,
-      "hasEarlySnapshot": true,
-      "hasClosingSnapshot": false,
-      "missingWindows": [
-        "closing"
-      ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
-    },
-    {
-      "providerFixtureId": "5d1717e0035ae53766dd8f83bcb779aa",
-      "competition": "Primeira Liga",
+      "providerFixtureId": "43fda5ed967ac6d166cdf39e268d1938",
+      "competition": "Romanian Liga 1",
       "kickoff": "2026-12-06T18:00:00Z",
-      "homeTeam": "Estoril",
-      "awayTeam": "Vitória Guimarães",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1600.833,
-      "minutesUntilKickoff": 1584.536,
+      "homeTeam": "Petrolul Ploiesti",
+      "awayTeam": "Universitatea Craiova",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 27.3,
+      "minutesUntilKickoff": 27.156,
       "eligibleSnapshotCount": 1,
-      "hasEarlySnapshot": true,
+      "hasEarlySnapshot": false,
+      "hasClosingSnapshot": true,
+      "missingWindows": [
+        "early"
+      ],
+      "status": "awaiting_early_snapshot",
+      "nextCaptureWindow": "early"
+    },
+    {
+      "providerFixtureId": "6b3d2c9066df2296959e1eb6c58550ea",
+      "competition": "Liga Portugal 2",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "homeTeam": "Torreense",
+      "awayTeam": "Sporting CP B",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 27.3,
+      "minutesUntilKickoff": 27.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": false,
+      "hasClosingSnapshot": true,
+      "missingWindows": [
+        "early"
+      ],
+      "status": "awaiting_early_snapshot",
+      "nextCaptureWindow": "early"
+    },
+    {
+      "providerFixtureId": "e3f6767277d3bc83b121aaa93f82d572",
+      "competition": "Liga Portugal 2",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "homeTeam": "Benfica B",
+      "awayTeam": "Lusitania",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 27.3,
+      "minutesUntilKickoff": 27.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": false,
+      "hasClosingSnapshot": true,
+      "missingWindows": [
+        "early"
+      ],
+      "status": "awaiting_early_snapshot",
+      "nextCaptureWindow": "early"
+    },
+    {
+      "providerFixtureId": "d095bde0fb7d2f99122bfbba8f74e79b",
+      "competition": "Norwegian Eliteserien",
+      "kickoff": "2026-12-06T18:15:00Z",
+      "homeTeam": "Hamarkameratene",
+      "awayTeam": "Sandefjord",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 42.3,
+      "minutesUntilKickoff": 42.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": false,
       "hasClosingSnapshot": false,
       "missingWindows": [
+        "early",
         "closing"
       ],
-      "status": "awaiting_closing_snapshot",
-      "nextCaptureWindow": "closing"
+      "status": "awaiting_both_windows",
+      "nextCaptureWindow": "early_and_closing"
+    },
+    {
+      "providerFixtureId": "a6ea1dc6765053195c6c77f6432dbdf3",
+      "competition": "Israeli Premier League",
+      "kickoff": "2026-12-06T18:30:00Z",
+      "homeTeam": "Beitar Jerusalem",
+      "awayTeam": "Hapoel Be'er Sheva",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 57.3,
+      "minutesUntilKickoff": 57.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": false,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "early",
+        "closing"
+      ],
+      "status": "awaiting_both_windows",
+      "nextCaptureWindow": "early_and_closing"
     },
     {
       "providerFixtureId": "a051d26952bf0d758eeb5412c0c70be2",
@@ -811,10 +129,10 @@
       "kickoff": "2026-12-06T19:45:00Z",
       "homeTeam": "AC Milan",
       "awayTeam": "Parma",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1705.833,
-      "minutesUntilKickoff": 1689.536,
-      "eligibleSnapshotCount": 1,
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 132.3,
+      "minutesUntilKickoff": 132.156,
+      "eligibleSnapshotCount": 2,
       "hasEarlySnapshot": true,
       "hasClosingSnapshot": false,
       "missingWindows": [
@@ -829,9 +147,45 @@
       "kickoff": "2026-12-06T19:45:00Z",
       "homeTeam": "Marseille",
       "awayTeam": "Nice",
-      "lastCapturedAt": "2026-12-04T23:53:28Z",
-      "latestMinutesToKickoff": 2631.533,
-      "minutesUntilKickoff": 1689.536,
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 132.3,
+      "minutesUntilKickoff": 132.156,
+      "eligibleSnapshotCount": 2,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "2c8e8695a203825db84e78fc422c30a8",
+      "competition": "La Liga",
+      "kickoff": "2026-12-06T20:00:00Z",
+      "homeTeam": "Atletico Madrid",
+      "awayTeam": "Real Betis",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 147.3,
+      "minutesUntilKickoff": 147.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "7795976ceeb156b9e896e77099f21fd2",
+      "competition": "Major League Soccer",
+      "kickoff": "2026-12-06T20:30:00Z",
+      "homeTeam": "FC Dallas",
+      "awayTeam": "St. Louis City SC",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 177.3,
+      "minutesUntilKickoff": 177.156,
       "eligibleSnapshotCount": 1,
       "hasEarlySnapshot": true,
       "hasClosingSnapshot": false,
@@ -847,9 +201,135 @@
       "kickoff": "2026-12-06T20:30:00Z",
       "homeTeam": "Famalicão",
       "awayTeam": "Académico de Viseu",
-      "lastCapturedAt": "2026-12-05T15:19:10Z",
-      "latestMinutesToKickoff": 1750.833,
-      "minutesUntilKickoff": 1734.536,
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 177.3,
+      "minutesUntilKickoff": 177.156,
+      "eligibleSnapshotCount": 2,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "9468712f744eeba1ca1f5bf00d0d53ca",
+      "competition": "Major League Soccer",
+      "kickoff": "2026-12-06T23:30:00Z",
+      "homeTeam": "Vancouver Whitecaps",
+      "awayTeam": "San Jose Earthquakes",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 357.3,
+      "minutesUntilKickoff": 357.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "219b91af022c3cc6c461878f49be3456",
+      "competition": "Turkish Super Lig",
+      "kickoff": "2026-12-07T17:00:00Z",
+      "homeTeam": "Kasimpasa",
+      "awayTeam": "Goztepe",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 1407.3,
+      "minutesUntilKickoff": 1407.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "26ed278277641b4d6d505f3d900fa667",
+      "competition": "Greek Super League",
+      "kickoff": "2026-12-07T17:00:00Z",
+      "homeTeam": "Panetolikos",
+      "awayTeam": "Atromitos",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 1407.3,
+      "minutesUntilKickoff": 1407.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "36f881fa4eacb0a1ec07a7d4ece73a1b",
+      "competition": "La Liga 2",
+      "kickoff": "2026-12-07T17:30:00Z",
+      "homeTeam": "Córdoba",
+      "awayTeam": "Las Palmas",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 1437.3,
+      "minutesUntilKickoff": 1437.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "e4f3f21ca115159a9a7d84183a11d459",
+      "competition": "Serie A",
+      "kickoff": "2026-12-07T17:30:00Z",
+      "homeTeam": "Venezia",
+      "awayTeam": "Sassuolo",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 1437.3,
+      "minutesUntilKickoff": 1437.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "58764cb8df3a23f5e4348509be20c95f",
+      "competition": "AFC Champions League Elite",
+      "kickoff": "2026-12-07T18:15:00Z",
+      "homeTeam": "Al Sadd",
+      "awayTeam": "Air Force Club",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 1482.3,
+      "minutesUntilKickoff": 1482.156,
+      "eligibleSnapshotCount": 1,
+      "hasEarlySnapshot": true,
+      "hasClosingSnapshot": false,
+      "missingWindows": [
+        "closing"
+      ],
+      "status": "awaiting_closing_snapshot",
+      "nextCaptureWindow": "closing"
+    },
+    {
+      "providerFixtureId": "dca64fbca335c1a6be2616ccc9bd157b",
+      "competition": "Serie A",
+      "kickoff": "2026-12-07T19:45:00Z",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Cagliari",
+      "lastCapturedAt": "2026-12-06T17:32:42Z",
+      "latestMinutesToKickoff": 1572.3,
+      "minutesUntilKickoff": 1572.156,
       "eligibleSnapshotCount": 1,
       "hasEarlySnapshot": true,
       "hasClosingSnapshot": false,
@@ -860,9 +340,9 @@
       "nextCaptureWindow": "closing"
     }
   ],
-  "nextCaptureAction": "Capture the same provider event IDs again during the final 30 minutes before kickoff; each snapshot must retain at least 4 fresh bookmakers. The capture queue lists the exact upcoming events.",
-  "selectionObservationCount": 12,
-  "meanClvProxyPercent": -0.9122,
+  "nextCaptureAction": "Collect both required snapshots for 2 upcoming event(s): one at least 60 minutes before kickoff and another in the final 30 minutes, each with at least 4 fresh bookmakers.",
+  "selectionObservationCount": 15,
+  "meanClvProxyPercent": -0.5278,
   "thresholds": {
     "earlyMinMinutesToKickoff": 60,
     "closingMaxMinutesToKickoff": 30,
@@ -1057,6 +537,53 @@
           "bestEarlyOdds": 4.6,
           "closingFairOdds": 4.4095,
           "clvProxyPercent": 4.3204
+        }
+      }
+    },
+    {
+      "providerFixtureId": "5d1717e0035ae53766dd8f83bcb779aa",
+      "competition": "Primeira Liga",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "homeTeam": "Estoril",
+      "awayTeam": "Vitória Guimarães",
+      "earlySnapshot": {
+        "snapshotId": "3a0855ab975df33e330a2ed0b78764bca78f3d625c49f21e559fe4c5b4189c58",
+        "capturedAt": "2026-12-05T15:19:10Z",
+        "minutesToKickoff": 1600.833,
+        "bookmakerCount": 47,
+        "averageOverroundPercent": 4.3411
+      },
+      "closingSnapshot": {
+        "snapshotId": "62f3b1652369018a85d02c4d426bf9f1d700770a4e780264a748cbd3ca011ab6",
+        "capturedAt": "2026-12-06T17:32:42Z",
+        "minutesToKickoff": 27.3,
+        "bookmakerCount": 21,
+        "averageOverroundPercent": 5.4093
+      },
+      "selections": {
+        "Home": {
+          "earlyMarketProbabilityPercent": 28.9739,
+          "closingMarketProbabilityPercent": 33.2708,
+          "closingProbabilityDeltaPercentagePoints": 4.297,
+          "bestEarlyOdds": 3.4,
+          "closingFairOdds": 3.0056,
+          "clvProxyPercent": 13.1208
+        },
+        "Draw": {
+          "earlyMarketProbabilityPercent": 26.5562,
+          "closingMarketProbabilityPercent": 27.6957,
+          "closingProbabilityDeltaPercentagePoints": 1.1394,
+          "bestEarlyOdds": 3.7,
+          "closingFairOdds": 3.6107,
+          "clvProxyPercent": 2.4739
+        },
+        "Away": {
+          "earlyMarketProbabilityPercent": 44.4699,
+          "closingMarketProbabilityPercent": 39.0335,
+          "closingProbabilityDeltaPercentagePoints": -5.4364,
+          "bestEarlyOdds": 2.24,
+          "closingFairOdds": 2.5619,
+          "clvProxyPercent": -12.5649
         }
       }
     }

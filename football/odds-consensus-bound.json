@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "calculation": "equal-weight bookmaker mean after per-bookmaker vig removal",
+  "calculation": "equal-weight bookmaker mean after per-bookmaker Shin vig removal",
+  "devigMethod": "shin",
   "label": "market_estimate_not_prediction",
-  "generatedAt": "2026-12-05T16:35:27+01:00",
-  "fixtureCount": 2,
-  "skippedFixtureCount": 0,
+  "generatedAt": "2026-12-06T18:32:49+01:00",
+  "fixtureCount": 35,
+  "skippedFixtureCount": 51,
   "staleFixtureCount": 0,
   "freshnessPolicy": {
     "maxBookmakerAgeSec": 3600,
@@ -14,61 +15,4445 @@
   },
   "fixtures": [
     {
-      "fixtureId": 107421398665679807,
+      "fixtureId": 154253963535870447,
       "provider": "DinoMarkets",
-      "competition": "Austrian Bundesliga",
-      "kickoff": "2026-12-05T16:00:00Z",
-      "homeTeam": "TSV Hartberg",
-      "awayTeam": "Grazer AK",
+      "competition": "Primeira Liga",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "homeTeam": "Estoril",
+      "awayTeam": "Vitória Guimarães",
       "marketId": 1,
       "market": "Match Winner",
-      "bookmakerCount": 7,
+      "bookmakerCount": 21,
       "bookmakerEvidence": [
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 214.0,
+          "overroundPercent": 0.624,
+          "odds": {
+            "Home": 2.96,
+            "Draw": 3.6,
+            "Away": 2.56
+          }
+        },
+        {
+          "identity": "id:betmgm_nl",
+          "bookmakerId": "betmgm_nl",
+          "bookmaker": "BetMGM NL",
+          "ageSec": 243.0,
+          "overroundPercent": 6.813,
+          "odds": {
+            "Home": 2.9,
+            "Draw": 3.4,
+            "Away": 2.33
+          }
+        },
+        {
+          "identity": "id:betnation_nl",
+          "bookmakerId": "betnation_nl",
+          "bookmaker": "BetNation",
+          "ageSec": 270.0,
+          "overroundPercent": 6.813,
+          "odds": {
+            "Home": 2.9,
+            "Draw": 3.4,
+            "Away": 2.33
+          }
+        },
+        {
+          "identity": "id:danskespil_dk",
+          "bookmakerId": "danskespil_dk",
+          "bookmaker": "Danske Spil",
+          "ageSec": 701.0,
+          "overroundPercent": 5.775,
+          "odds": {
+            "Home": 2.75,
+            "Draw": 3.4,
+            "Away": 2.5
+          }
+        },
+        {
+          "identity": "id:fortuna_cz",
+          "bookmakerId": "fortuna_cz",
+          "bookmaker": "Fortuna Czechia",
+          "ageSec": 67.0,
+          "overroundPercent": 5.856,
+          "odds": {
+            "Home": 2.82,
+            "Draw": 3.4,
+            "Away": 2.44
+          }
+        },
+        {
+          "identity": "id:fortuna_pl",
+          "bookmakerId": "fortuna_pl",
+          "bookmaker": "Fortuna Poland",
+          "ageSec": 63.0,
+          "overroundPercent": 6.321,
+          "odds": {
+            "Home": 2.81,
+            "Draw": 3.4,
+            "Away": 2.42
+          }
+        },
+        {
+          "identity": "id:fortuna_sk",
+          "bookmakerId": "fortuna_sk",
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 65.0,
+          "overroundPercent": 5.856,
+          "odds": {
+            "Home": 2.82,
+            "Draw": 3.4,
+            "Away": 2.44
+          }
+        },
+        {
+          "identity": "id:jacks_nl",
+          "bookmakerId": "jacks_nl",
+          "bookmaker": "Jack's NL",
+          "ageSec": 292.0,
+          "overroundPercent": 6.813,
+          "odds": {
+            "Home": 2.9,
+            "Draw": 3.4,
+            "Away": 2.33
+          }
+        },
+        {
+          "identity": "id:leovegas_de",
+          "bookmakerId": "leovegas_de",
+          "bookmaker": "LeoVegas DE",
+          "ageSec": 343.0,
+          "overroundPercent": 6.813,
+          "odds": {
+            "Home": 2.9,
+            "Draw": 3.4,
+            "Away": 2.33
+          }
+        },
         {
           "identity": "id:matchbook",
           "bookmakerId": "matchbook",
           "bookmaker": "Matchbook",
-          "ageSec": 196.0,
-          "overroundPercent": 0.797,
+          "ageSec": 108.0,
+          "overroundPercent": 0.932,
           "odds": {
-            "Home": 1.81,
-            "Draw": 4.2,
-            "Away": 4.6
+            "Home": 2.96,
+            "Draw": 3.6,
+            "Away": 2.54
+          }
+        },
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 935.0,
+          "overroundPercent": 6.449,
+          "odds": {
+            "Home": 2.7,
+            "Draw": 3.4,
+            "Away": 2.5
+          }
+        },
+        {
+          "identity": "id:paf",
+          "bookmakerId": "paf",
+          "bookmaker": "Paf",
+          "ageSec": 285.0,
+          "overroundPercent": 6.813,
+          "odds": {
+            "Home": 2.9,
+            "Draw": 3.4,
+            "Away": 2.33
+          }
+        },
+        {
+          "identity": "id:paf_se",
+          "bookmakerId": "paf_se",
+          "bookmaker": "Paf SE",
+          "ageSec": 285.0,
+          "overroundPercent": 6.813,
+          "odds": {
+            "Home": 2.9,
+            "Draw": 3.4,
+            "Away": 2.33
           }
         },
         {
           "identity": "id:pinnacle",
           "bookmakerId": "pinnacle",
           "bookmaker": "Pinnacle",
-          "ageSec": 238.0,
-          "overroundPercent": 3.265,
+          "ageSec": 741.0,
+          "overroundPercent": 2.997,
           "odds": {
-            "Home": 1.775,
-            "Draw": 4.15,
-            "Away": 4.38
+            "Home": 2.83,
+            "Draw": 3.46,
+            "Away": 2.58
           }
         },
         {
           "identity": "id:superbet_gr",
           "bookmakerId": "superbet_gr",
           "bookmaker": "Superbet GR",
-          "ageSec": 163.0,
-          "overroundPercent": 7.459,
+          "ageSec": 41.0,
+          "overroundPercent": 5.316,
           "odds": {
-            "Home": 1.76,
-            "Draw": 3.9,
-            "Away": 4.0
+            "Home": 2.85,
+            "Draw": 3.4,
+            "Away": 2.45
+          }
+        },
+        {
+          "identity": "id:superbet_pl",
+          "bookmakerId": "superbet_pl",
+          "bookmaker": "Superbet PL",
+          "ageSec": 39.0,
+          "overroundPercent": 6.887,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.35,
+            "Away": 2.42
+          }
+        },
+        {
+          "identity": "id:superbet_ro",
+          "bookmakerId": "superbet_ro",
+          "bookmaker": "Superbet RO",
+          "ageSec": 38.0,
+          "overroundPercent": 6.128,
+          "odds": {
+            "Home": 2.82,
+            "Draw": 3.35,
+            "Away": 2.45
           }
         },
         {
           "identity": "id:superbet_rs",
           "bookmakerId": "superbet_rs",
           "bookmaker": "Superbet RS",
-          "ageSec": 94.0,
-          "overroundPercent": 7.459,
+          "ageSec": 40.0,
+          "overroundPercent": 5.316,
+          "odds": {
+            "Home": 2.85,
+            "Draw": 3.4,
+            "Away": 2.45
+          }
+        },
+        {
+          "identity": "id:tipico_de",
+          "bookmakerId": "tipico_de",
+          "bookmaker": "Tipico",
+          "ageSec": 466.0,
+          "overroundPercent": 7.053,
+          "odds": {
+            "Home": 2.85,
+            "Draw": 3.4,
+            "Away": 2.35
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 823.0,
+          "overroundPercent": 3.501,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.5,
+            "Away": 2.55
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 62.0,
+          "overroundPercent": 3.705,
+          "odds": {
+            "Home": 2.9,
+            "Draw": 3.5,
+            "Away": 2.46
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 8,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 5.409,
+      "averageOdds": {
+        "Home": 2.8533,
+        "Draw": 3.4267,
+        "Away": 2.4329
+      },
+      "fairOdds": {
+        "Home": 3.0063,
+        "Draw": 3.6403,
+        "Away": 2.5467
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 33.263,
+        "Draw": 27.471,
+        "Away": 39.266
+      },
+      "excludedStaleBookmakerCount": 43,
+      "providerIds": {
+        "dino": "5d1717e0035ae53766dd8f83bcb779aa"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "5d1717e0035ae53766dd8f83bcb779aa",
+          "homeTeam": "Estoril",
+          "awayTeam": "Vitória Guimarães",
+          "startTime": "2026-12-06T18:00:00Z"
+        }
+      },
+      "league": "portugal_primeira_liga",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 308325134974026177,
+      "provider": "DinoMarkets",
+      "competition": "Romanian Liga 1",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "homeTeam": "Petrolul Ploiesti",
+      "awayTeam": "Universitatea Craiova",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 8,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 154.0,
+          "overroundPercent": 7.843,
+          "odds": {
+            "Home": 5.1,
+            "Draw": 3.4,
+            "Away": 1.7
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 1004.0,
+          "overroundPercent": 4.773,
+          "odds": {
+            "Home": 5.4,
+            "Draw": 3.95,
+            "Away": 1.641
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 266.0,
+          "overroundPercent": 6.809,
+          "odds": {
+            "Home": 4.85,
+            "Draw": 3.75,
+            "Away": 1.68
+          }
+        },
+        {
+          "identity": "id:superbet_pl",
+          "bookmakerId": "superbet_pl",
+          "bookmaker": "Superbet PL",
+          "ageSec": 264.0,
+          "overroundPercent": 7.96,
+          "odds": {
+            "Home": 4.75,
+            "Draw": 3.7,
+            "Away": 1.67
+          }
+        },
+        {
+          "identity": "id:superbet_ro",
+          "bookmakerId": "superbet_ro",
+          "bookmaker": "Superbet RO",
+          "ageSec": 262.0,
+          "overroundPercent": 4.061,
+          "odds": {
+            "Home": 5.1,
+            "Draw": 3.85,
+            "Away": 1.71
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 265.0,
+          "overroundPercent": 6.809,
+          "odds": {
+            "Home": 4.85,
+            "Draw": 3.75,
+            "Away": 1.68
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 248.0,
+          "overroundPercent": 7.316,
+          "odds": {
+            "Home": 4.9,
+            "Draw": 3.75,
+            "Away": 1.66
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 288.0,
+          "overroundPercent": 7.316,
+          "odds": {
+            "Home": 4.9,
+            "Draw": 3.75,
+            "Away": 1.66
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 10,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 6.611,
+      "averageOdds": {
+        "Home": 4.9813,
+        "Draw": 3.7375,
+        "Away": 1.6751
+      },
+      "fairOdds": {
+        "Home": 5.5083,
+        "Draw": 4.0438,
+        "Away": 1.7508
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 18.154,
+        "Draw": 24.729,
+        "Away": 57.116
+      },
+      "excludedStaleBookmakerCount": 2,
+      "providerIds": {
+        "dino": "43fda5ed967ac6d166cdf39e268d1938"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "43fda5ed967ac6d166cdf39e268d1938",
+          "homeTeam": "Petrolul Ploiesti",
+          "awayTeam": "Universitatea Craiova",
+          "startTime": "2026-12-06T18:00:00Z"
+        }
+      },
+      "league": "romania_liga_1",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 536085732194397813,
+      "provider": "DinoMarkets",
+      "competition": "Hungarian NB I",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "homeTeam": "Budapest Honved",
+      "awayTeam": "Ferencvaros",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 2,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 1788.0,
+          "overroundPercent": 5.109,
+          "odds": {
+            "Home": 6.98,
+            "Draw": 5.1,
+            "Away": 1.405
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 86.0,
+          "overroundPercent": 7.866,
+          "odds": {
+            "Home": 6.5,
+            "Draw": 4.75,
+            "Away": 1.4
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 19,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "limited",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 6.487,
+      "averageOdds": {
+        "Home": 6.74,
+        "Draw": 4.925,
+        "Away": 1.4025
+      },
+      "fairOdds": {
+        "Home": 7.6764,
+        "Draw": 5.4365,
+        "Away": 1.4582
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 13.027,
+        "Draw": 18.394,
+        "Away": 68.579
+      },
+      "excludedStaleBookmakerCount": 1,
+      "providerIds": {
+        "dino": "492be75698f35188fb1b1d0679b310ec"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "492be75698f35188fb1b1d0679b310ec",
+          "homeTeam": "Budapest Honved",
+          "awayTeam": "Ferencvaros",
+          "startTime": "2026-12-06T18:00:00Z"
+        }
+      },
+      "league": "hungary_nb_i",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 886961126080688468,
+      "provider": "DinoMarkets",
+      "competition": "Liga Portugal 2",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "homeTeam": "Torreense",
+      "awayTeam": "Sporting CP B",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 6,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 597.0,
+          "overroundPercent": 4.494,
+          "odds": {
+            "Home": 2.47,
+            "Draw": 3.36,
+            "Away": 2.92
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 2290.0,
+          "overroundPercent": 7.3,
+          "odds": {
+            "Home": 2.45,
+            "Draw": 3.25,
+            "Away": 2.8
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 2289.0,
+          "overroundPercent": 7.806,
+          "odds": {
+            "Home": 2.42,
+            "Draw": 3.25,
+            "Away": 2.8
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 2333.0,
+          "overroundPercent": 6.834,
+          "odds": {
+            "Home": 2.45,
+            "Draw": 3.3,
+            "Away": 2.8
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 2322.0,
+          "overroundPercent": 6.834,
+          "odds": {
+            "Home": 2.45,
+            "Draw": 3.3,
+            "Away": 2.8
+          }
+        },
+        {
+          "identity": "id:veikkaus_fi",
+          "bookmakerId": "veikkaus_fi",
+          "bookmaker": "Veikkaus",
+          "ageSec": 2188.0,
+          "overroundPercent": 7.369,
+          "odds": {
+            "Home": 2.45,
+            "Draw": 3.27,
+            "Away": 2.78
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 16,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 6.773,
+      "averageOdds": {
+        "Home": 2.4483,
+        "Draw": 3.2883,
+        "Away": 2.8167
+      },
+      "fairOdds": {
+        "Home": 2.5973,
+        "Draw": 3.5406,
+        "Away": 3.0071
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 38.501,
+        "Draw": 28.244,
+        "Away": 33.255
+      },
+      "excludedStaleBookmakerCount": 0,
+      "providerIds": {
+        "dino": "6b3d2c9066df2296959e1eb6c58550ea"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "6b3d2c9066df2296959e1eb6c58550ea",
+          "homeTeam": "Torreense",
+          "awayTeam": "Sporting CP B",
+          "startTime": "2026-12-06T18:00:00Z"
+        }
+      },
+      "league": "portugal_liga_2",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 1091334084246073971,
+      "provider": "DinoMarkets",
+      "competition": "Liga Portugal 2",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "homeTeam": "Benfica B",
+      "awayTeam": "Lusitania",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 5,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 2472.0,
+          "overroundPercent": 7.057,
+          "odds": {
+            "Home": 2.4,
+            "Draw": 3.3,
+            "Away": 2.85
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 2470.0,
+          "overroundPercent": 7.958,
+          "odds": {
+            "Home": 2.37,
+            "Draw": 3.3,
+            "Away": 2.82
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 2432.0,
+          "overroundPercent": 6.955,
+          "odds": {
+            "Home": 2.38,
+            "Draw": 3.35,
+            "Away": 2.85
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 2473.0,
+          "overroundPercent": 6.955,
+          "odds": {
+            "Home": 2.38,
+            "Draw": 3.35,
+            "Away": 2.85
+          }
+        },
+        {
+          "identity": "id:veikkaus_fi",
+          "bookmakerId": "veikkaus_fi",
+          "bookmaker": "Veikkaus",
+          "ageSec": 2408.0,
+          "overroundPercent": 7.089,
+          "odds": {
+            "Home": 2.4,
+            "Draw": 3.31,
+            "Away": 2.84
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 10,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 7.203,
+      "averageOdds": {
+        "Home": 2.386,
+        "Draw": 3.322,
+        "Away": 2.842
+      },
+      "fairOdds": {
+        "Home": 2.5379,
+        "Draw": 3.5968,
+        "Away": 3.0493
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 39.402,
+        "Draw": 27.803,
+        "Away": 32.795
+      },
+      "excludedStaleBookmakerCount": 7,
+      "providerIds": {
+        "dino": "e3f6767277d3bc83b121aaa93f82d572"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "e3f6767277d3bc83b121aaa93f82d572",
+          "homeTeam": "Benfica B",
+          "awayTeam": "Lusitania",
+          "startTime": "2026-12-06T18:00:00Z"
+        }
+      },
+      "league": "portugal_liga_2",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 592241911495609027,
+      "provider": "DinoMarkets",
+      "competition": "Norwegian Eliteserien",
+      "kickoff": "2026-12-06T18:15:00Z",
+      "homeTeam": "Hamarkameratene",
+      "awayTeam": "Sandefjord",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 43,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:1xbit",
+          "bookmakerId": "1xbit",
+          "bookmaker": "1xBit",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:20bet",
+          "bookmakerId": "20bet",
+          "bookmaker": "20Bet",
+          "ageSec": 421.0,
+          "overroundPercent": 6.67,
+          "odds": {
+            "Home": 2.87,
+            "Draw": 3.26,
+            "Away": 2.43
+          }
+        },
+        {
+          "identity": "id:22bet",
+          "bookmakerId": "22bet",
+          "bookmaker": "22Bet",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:888starz",
+          "bookmakerId": "888starz",
+          "bookmaker": "888Starz",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:afropari",
+          "bookmakerId": "afropari",
+          "bookmaker": "AfroPari",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:betandyou",
+          "bookmakerId": "betandyou",
+          "bookmaker": "Betandyou",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:betlabel",
+          "bookmakerId": "betlabel",
+          "bookmaker": "BetLabel",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:betwinner",
+          "bookmakerId": "betwinner",
+          "bookmaker": "BetWinner",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:bwin",
+          "bookmakerId": "bwin",
+          "bookmaker": "bwin",
+          "ageSec": 394.0,
+          "overroundPercent": 7.32,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.4,
+            "Away": 2.37
+          }
+        },
+        {
+          "identity": "id:coinplay",
+          "bookmakerId": "coinplay",
+          "bookmaker": "Coinplay",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:danskespil_dk",
+          "bookmakerId": "danskespil_dk",
+          "bookmaker": "Danske Spil",
+          "ageSec": 463.0,
+          "overroundPercent": 6.967,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.4,
+            "Away": 2.39
+          }
+        },
+        {
+          "identity": "id:fairpari",
+          "bookmakerId": "fairpari",
+          "bookmaker": "FairPari",
+          "ageSec": 450.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:fortuna_cz",
+          "bookmakerId": "fortuna_cz",
+          "bookmaker": "Fortuna Czechia",
+          "ageSec": 394.0,
+          "overroundPercent": 6.967,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.4,
+            "Away": 2.39
+          }
+        },
+        {
+          "identity": "id:fortuna_sk",
+          "bookmakerId": "fortuna_sk",
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 392.0,
+          "overroundPercent": 6.967,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.4,
+            "Away": 2.39
+          }
+        },
+        {
+          "identity": "id:funpari",
+          "bookmakerId": "funpari",
+          "bookmaker": "FunPari",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:goldpari",
+          "bookmakerId": "goldpari",
+          "bookmaker": "GoldPari",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:helabet",
+          "bookmakerId": "helabet",
+          "bookmaker": "Helabet",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:ivibet",
+          "bookmakerId": "ivibet",
+          "bookmaker": "Ivibet",
+          "ageSec": 420.0,
+          "overroundPercent": 6.67,
+          "odds": {
+            "Home": 2.87,
+            "Draw": 3.26,
+            "Away": 2.43
+          }
+        },
+        {
+          "identity": "id:leovegas_se",
+          "bookmakerId": "leovegas_se",
+          "bookmaker": "LeoVegas SE",
+          "ageSec": 465.0,
+          "overroundPercent": 7.053,
+          "odds": {
+            "Home": 2.85,
+            "Draw": 3.4,
+            "Away": 2.35
+          }
+        },
+        {
+          "identity": "id:linebet",
+          "bookmakerId": "linebet",
+          "bookmaker": "Linebet",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 356.0,
+          "overroundPercent": 1.275,
+          "odds": {
+            "Home": 3.0,
+            "Draw": 3.5,
+            "Away": 2.54
+          }
+        },
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 172.0,
+          "overroundPercent": 7.764,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.5,
+            "Away": 2.3
+          }
+        },
+        {
+          "identity": "id:megapari",
+          "bookmakerId": "megapari",
+          "bookmaker": "MegaPari",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:melbet",
+          "bookmakerId": "melbet",
+          "bookmaker": "MelBet",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:oppabet",
+          "bookmakerId": "oppabet",
+          "bookmaker": "OppaBet",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:paripesa",
+          "bookmakerId": "paripesa",
+          "bookmaker": "Paripesa",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:paripulse",
+          "bookmakerId": "paripulse",
+          "bookmaker": "PariPulse",
+          "ageSec": 448.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 279.0,
+          "overroundPercent": 3.954,
+          "odds": {
+            "Home": 2.95,
+            "Draw": 3.42,
+            "Away": 2.45
+          }
+        },
+        {
+          "identity": "id:planbet",
+          "bookmakerId": "planbet",
+          "bookmaker": "PlanBet",
+          "ageSec": 449.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:sapphirebet",
+          "bookmakerId": "sapphirebet",
+          "bookmaker": "SapphireBet",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:spinbetter",
+          "bookmakerId": "spinbetter",
+          "bookmaker": "SpinBetter",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:sportingbet_de",
+          "bookmakerId": "sportingbet_de",
+          "bookmaker": "Sportingbet",
+          "ageSec": 387.0,
+          "overroundPercent": 7.32,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.4,
+            "Away": 2.37
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 446.0,
+          "overroundPercent": 6.471,
+          "odds": {
+            "Home": 2.95,
+            "Draw": 3.2,
+            "Away": 2.42
+          }
+        },
+        {
+          "identity": "id:superbet_pl",
+          "bookmakerId": "superbet_pl",
+          "bookmaker": "Superbet PL",
+          "ageSec": 444.0,
+          "overroundPercent": 7.659,
+          "odds": {
+            "Home": 2.92,
+            "Draw": 3.15,
+            "Away": 2.4
+          }
+        },
+        {
+          "identity": "id:superbet_ro",
+          "bookmakerId": "superbet_ro",
+          "bookmaker": "Superbet RO",
+          "ageSec": 443.0,
+          "overroundPercent": 7.659,
+          "odds": {
+            "Home": 2.92,
+            "Draw": 3.15,
+            "Away": 2.4
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 445.0,
+          "overroundPercent": 7.659,
+          "odds": {
+            "Home": 2.92,
+            "Draw": 3.15,
+            "Away": 2.4
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 458.0,
+          "overroundPercent": 6.967,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.4,
+            "Away": 2.39
+          }
+        },
+        {
+          "identity": "id:ultrapari",
+          "bookmakerId": "ultrapari",
+          "bookmaker": "UltraPari",
+          "ageSec": 451.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 448.0,
+          "overroundPercent": 6.967,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.4,
+            "Away": 2.39
+          }
+        },
+        {
+          "identity": "id:veikkaus_fi",
+          "bookmakerId": "veikkaus_fi",
+          "bookmaker": "Veikkaus",
+          "ageSec": 292.0,
+          "overroundPercent": 6.315,
+          "odds": {
+            "Home": 2.84,
+            "Draw": 3.32,
+            "Away": 2.44
+          }
+        },
+        {
+          "identity": "id:winwin",
+          "bookmakerId": "winwin",
+          "bookmaker": "WinWin",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:xparibet",
+          "bookmakerId": "xparibet",
+          "bookmaker": "XpariBet",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        },
+        {
+          "identity": "id:yohoho",
+          "bookmakerId": "yohoho",
+          "bookmaker": "Yohoho",
+          "ageSec": 452.0,
+          "overroundPercent": 4.712,
+          "odds": {
+            "Home": 2.924,
+            "Draw": 3.325,
+            "Away": 2.473
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 8,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 5.498,
+      "averageOdds": {
+        "Home": 2.8974,
+        "Draw": 3.331,
+        "Away": 2.4436
+      },
+      "fairOdds": {
+        "Home": 3.0581,
+        "Draw": 3.5369,
+        "Away": 2.5624
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 32.7,
+        "Draw": 28.273,
+        "Away": 39.027
+      },
+      "excludedStaleBookmakerCount": 0,
+      "providerIds": {
+        "dino": "d095bde0fb7d2f99122bfbba8f74e79b"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "d095bde0fb7d2f99122bfbba8f74e79b",
+          "homeTeam": "Hamarkameratene",
+          "awayTeam": "Sandefjord",
+          "startTime": "2026-12-06T18:15:00Z"
+        }
+      },
+      "league": "norway_eliteserien",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 240826874946002809,
+      "provider": "DinoMarkets",
+      "competition": "Challenger Pro League",
+      "kickoff": "2026-12-06T18:15:00Z",
+      "homeTeam": "RSCA Futures",
+      "awayTeam": "Dender",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 41.0,
+          "overroundPercent": 7.863,
+          "odds": {
+            "Home": 3.9,
+            "Draw": 3.75,
+            "Away": 1.8
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 11,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 7.863,
+      "averageOdds": {
+        "Home": 3.9,
+        "Draw": 3.75,
+        "Away": 1.8
+      },
+      "fairOdds": {
+        "Home": 4.3072,
+        "Draw": 4.1286,
+        "Away": 1.9025
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 23.217,
+        "Draw": 24.221,
+        "Away": 52.562
+      },
+      "excludedStaleBookmakerCount": 5,
+      "providerIds": {
+        "dino": "83651a7d2181985be5d4920679f70036"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "83651a7d2181985be5d4920679f70036",
+          "homeTeam": "RSCA Futures",
+          "awayTeam": "Dender",
+          "startTime": "2026-12-06T18:15:00Z"
+        }
+      },
+      "league": "belgium_challenger_pro_league",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 1010096957316701395,
+      "provider": "DinoMarkets",
+      "competition": "Israeli Premier League",
+      "kickoff": "2026-12-06T18:30:00Z",
+      "homeTeam": "Beitar Jerusalem",
+      "awayTeam": "Hapoel Be'er Sheva",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 4,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:fortuna_cz",
+          "bookmakerId": "fortuna_cz",
+          "bookmaker": "Fortuna Czechia",
+          "ageSec": 272.0,
+          "overroundPercent": 7.621,
+          "odds": {
+            "Home": 2.28,
+            "Draw": 3.65,
+            "Away": 2.75
+          }
+        },
+        {
+          "identity": "id:fortuna_sk",
+          "bookmakerId": "fortuna_sk",
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 270.0,
+          "overroundPercent": 7.621,
+          "odds": {
+            "Home": 2.28,
+            "Draw": 3.65,
+            "Away": 2.75
+          }
+        },
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 905.0,
+          "overroundPercent": 7.548,
+          "odds": {
+            "Home": 2.38,
+            "Draw": 3.8,
+            "Away": 2.55
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 3564.0,
+          "overroundPercent": 4.507,
+          "odds": {
+            "Home": 2.43,
+            "Draw": 3.84,
+            "Away": 2.68
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 14,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 6.824,
+      "averageOdds": {
+        "Home": 2.3425,
+        "Draw": 3.735,
+        "Away": 2.6825
+      },
+      "fairOdds": {
+        "Home": 2.4798,
+        "Draw": 4.0547,
+        "Away": 2.8563
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 40.327,
+        "Draw": 24.663,
+        "Away": 35.011
+      },
+      "excludedStaleBookmakerCount": 2,
+      "providerIds": {
+        "dino": "a6ea1dc6765053195c6c77f6432dbdf3"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "a6ea1dc6765053195c6c77f6432dbdf3",
+          "homeTeam": "Beitar Jerusalem",
+          "awayTeam": "Hapoel Be'er Sheva",
+          "startTime": "2026-12-06T18:30:00Z"
+        }
+      },
+      "league": "israel_premier_league",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 65590410539055850,
+      "provider": "DinoMarkets",
+      "competition": "Serie B",
+      "kickoff": "2026-12-06T18:30:00Z",
+      "homeTeam": "Virtus Entella",
+      "awayTeam": "Empoli",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 222.0,
+          "overroundPercent": 1.599,
+          "odds": {
+            "Home": 2.16,
+            "Draw": 3.3,
+            "Away": 4.0
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 1,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 1.599,
+      "averageOdds": {
+        "Home": 2.16,
+        "Draw": 3.3,
+        "Away": 4.0
+      },
+      "fairOdds": {
+        "Home": 2.1875,
+        "Draw": 3.3575,
+        "Away": 4.0813
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 45.714,
+        "Draw": 29.784,
+        "Away": 24.502
+      },
+      "excludedStaleBookmakerCount": 51,
+      "providerIds": {
+        "dino": "7ece8edeace09435b3e2280ec1693c9e"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "7ece8edeace09435b3e2280ec1693c9e",
+          "homeTeam": "Virtus Entella",
+          "awayTeam": "Empoli",
+          "startTime": "2026-12-06T18:30:00Z"
+        }
+      },
+      "league": "italy_serie_b",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 13136083971845429,
+      "provider": "DinoMarkets",
+      "competition": "Ecuador Liga Pro",
+      "kickoff": "2026-12-06T19:00:00Z",
+      "homeTeam": "Deportivo Cuenca",
+      "awayTeam": "Delfin",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 800.0,
+          "overroundPercent": 5.565,
+          "odds": {
+            "Home": 2.23,
+            "Draw": 3.36,
+            "Away": 3.23
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 1,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 5.565,
+      "averageOdds": {
+        "Home": 2.23,
+        "Draw": 3.36,
+        "Away": 3.23
+      },
+      "fairOdds": {
+        "Home": 2.3334,
+        "Draw": 3.5738,
+        "Away": 3.4291
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 42.857,
+        "Draw": 27.981,
+        "Away": 29.162
+      },
+      "excludedStaleBookmakerCount": 13,
+      "providerIds": {
+        "dino": "a4f0afce69c723a38d0bf869e481ff2f"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "a4f0afce69c723a38d0bf869e481ff2f",
+          "homeTeam": "Deportivo Cuenca",
+          "awayTeam": "Delfin",
+          "startTime": "2026-12-06T19:00:00Z"
+        }
+      },
+      "league": "ecuador_liga_pro",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 777747281934930243,
+      "provider": "DinoMarkets",
+      "competition": "Ecuador Liga Pro",
+      "kickoff": "2026-12-06T19:00:00Z",
+      "homeTeam": "Tecnico Universitario",
+      "awayTeam": "Orense",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 1578.0,
+          "overroundPercent": 5.446,
+          "odds": {
+            "Home": 2.32,
+            "Draw": 2.94,
+            "Away": 3.53
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 4,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 5.446,
+      "averageOdds": {
+        "Home": 2.32,
+        "Draw": 2.94,
+        "Away": 3.53
+      },
+      "fairOdds": {
+        "Home": 2.4283,
+        "Draw": 3.1044,
+        "Away": 3.7586
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 41.182,
+        "Draw": 32.213,
+        "Away": 26.605
+      },
+      "excludedStaleBookmakerCount": 7,
+      "providerIds": {
+        "dino": "0fecd28fd6fa4a5e17470049f54cf185"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "0fecd28fd6fa4a5e17470049f54cf185",
+          "homeTeam": "Tecnico Universitario",
+          "awayTeam": "Orense",
+          "startTime": "2026-12-06T19:00:00Z"
+        }
+      },
+      "league": "ecuador_liga_pro",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 383260757884889588,
+      "provider": "DinoMarkets",
+      "competition": "Serie A",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "homeTeam": "AC Milan",
+      "awayTeam": "Parma",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 19,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:20bet",
+          "bookmakerId": "20bet",
+          "bookmaker": "20Bet",
+          "ageSec": 791.0,
+          "overroundPercent": 4.792,
+          "odds": {
+            "Home": 1.28,
+            "Draw": 6.0,
+            "Away": 10.0
+          }
+        },
+        {
+          "identity": "id:bet3000_de",
+          "bookmakerId": "bet3000_de",
+          "bookmaker": "Bet3000",
+          "ageSec": 1464.0,
+          "overroundPercent": 6.901,
+          "odds": {
+            "Home": 1.22,
+            "Draw": 5.8,
+            "Away": 13.0
+          }
+        },
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 883.0,
+          "overroundPercent": 0.548,
+          "odds": {
+            "Home": 1.3,
+            "Draw": 6.4,
+            "Away": 12.5
+          }
+        },
+        {
+          "identity": "id:danskespil_dk",
+          "bookmakerId": "danskespil_dk",
+          "bookmaker": "Danske Spil",
+          "ageSec": 725.0,
+          "overroundPercent": 5.437,
+          "odds": {
+            "Home": 1.29,
+            "Draw": 5.75,
+            "Away": 9.5
+          }
+        },
+        {
+          "identity": "id:fortuna_cz",
+          "bookmakerId": "fortuna_cz",
+          "bookmaker": "Fortuna Czechia",
+          "ageSec": 739.0,
+          "overroundPercent": 4.498,
+          "odds": {
+            "Home": 1.27,
+            "Draw": 6.0,
+            "Away": 11.0
+          }
+        },
+        {
+          "identity": "id:fortuna_pl",
+          "bookmakerId": "fortuna_pl",
+          "bookmaker": "Fortuna Poland",
+          "ageSec": 735.0,
+          "overroundPercent": 6.746,
+          "odds": {
+            "Home": 1.26,
+            "Draw": 5.6,
+            "Away": 10.5
+          }
+        },
+        {
+          "identity": "id:fortuna_sk",
+          "bookmakerId": "fortuna_sk",
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 737.0,
+          "overroundPercent": 3.317,
+          "odds": {
+            "Home": 1.25,
+            "Draw": 6.4,
+            "Away": 13.0
+          }
+        },
+        {
+          "identity": "id:ivibet",
+          "bookmakerId": "ivibet",
+          "bookmaker": "Ivibet",
+          "ageSec": 790.0,
+          "overroundPercent": 4.792,
+          "odds": {
+            "Home": 1.28,
+            "Draw": 6.0,
+            "Away": 10.0
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 1036.0,
+          "overroundPercent": 0.548,
+          "odds": {
+            "Home": 1.3,
+            "Draw": 6.4,
+            "Away": 12.5
+          }
+        },
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 950.0,
+          "overroundPercent": 4.164,
+          "odds": {
+            "Home": 1.3,
+            "Draw": 5.8,
+            "Away": 10.0
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 554.0,
+          "overroundPercent": 3.46,
+          "odds": {
+            "Home": 1.295,
+            "Draw": 5.91,
+            "Away": 10.73
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 1347.0,
+          "overroundPercent": 5.821,
+          "odds": {
+            "Home": 1.31,
+            "Draw": 5.6,
+            "Away": 8.6
+          }
+        },
+        {
+          "identity": "id:superbet_pl",
+          "bookmakerId": "superbet_pl",
+          "bookmaker": "Superbet PL",
+          "ageSec": 1344.0,
+          "overroundPercent": 5.958,
+          "odds": {
+            "Home": 1.31,
+            "Draw": 5.6,
+            "Away": 8.5
+          }
+        },
+        {
+          "identity": "id:superbet_ro",
+          "bookmakerId": "superbet_ro",
+          "bookmaker": "Superbet RO",
+          "ageSec": 1343.0,
+          "overroundPercent": 5.821,
+          "odds": {
+            "Home": 1.31,
+            "Draw": 5.6,
+            "Away": 8.6
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 1345.0,
+          "overroundPercent": 5.529,
+          "odds": {
+            "Home": 1.31,
+            "Draw": 5.65,
+            "Away": 8.7
+          }
+        },
+        {
+          "identity": "id:tipico_de",
+          "bookmakerId": "tipico_de",
+          "bookmaker": "Tipico",
+          "ageSec": 2608.0,
+          "overroundPercent": 6.129,
+          "odds": {
+            "Home": 1.25,
+            "Draw": 6.2,
+            "Away": 10.0
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 773.0,
+          "overroundPercent": 4.792,
+          "odds": {
+            "Home": 1.28,
+            "Draw": 6.0,
+            "Away": 10.0
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 253.0,
+          "overroundPercent": 6.083,
+          "odds": {
+            "Home": 1.28,
+            "Draw": 5.6,
+            "Away": 9.9
+          }
+        },
+        {
+          "identity": "id:wettarena_de",
+          "bookmakerId": "wettarena_de",
+          "bookmaker": "WettArena",
+          "ageSec": 1464.0,
+          "overroundPercent": 6.901,
+          "odds": {
+            "Home": 1.22,
+            "Draw": 5.8,
+            "Away": 13.0
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 5,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 4.855,
+      "averageOdds": {
+        "Home": 1.2797,
+        "Draw": 5.9005,
+        "Away": 10.5279
+      },
+      "fairOdds": {
+        "Home": 1.3149,
+        "Draw": 6.4268,
+        "Away": 11.9178
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 76.049,
+        "Draw": 15.56,
+        "Away": 8.391
+      },
+      "excludedStaleBookmakerCount": 49,
+      "providerIds": {
+        "dino": "a051d26952bf0d758eeb5412c0c70be2"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "a051d26952bf0d758eeb5412c0c70be2",
+          "homeTeam": "AC Milan",
+          "awayTeam": "Parma",
+          "startTime": "2026-12-06T19:45:00Z"
+        }
+      },
+      "league": "italy_serie_a",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 488755096763663969,
+      "provider": "DinoMarkets",
+      "competition": "Ligue 1",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "homeTeam": "Marseille",
+      "awayTeam": "Nice",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 32,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:20bet",
+          "bookmakerId": "20bet",
+          "bookmaker": "20Bet",
+          "ageSec": 1993.0,
+          "overroundPercent": 4.825,
+          "odds": {
+            "Home": 1.97,
+            "Draw": 3.75,
+            "Away": 3.65
+          }
+        },
+        {
+          "identity": "id:bet3000_de",
+          "bookmakerId": "bet3000_de",
+          "bookmaker": "Bet3000",
+          "ageSec": 229.0,
+          "overroundPercent": 2.424,
+          "odds": {
+            "Home": 2.1,
+            "Draw": 3.7,
+            "Away": 3.6
+          }
+        },
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 334.0,
+          "overroundPercent": 0.602,
+          "odds": {
+            "Home": 2.1,
+            "Draw": 3.8,
+            "Away": 3.75
+          }
+        },
+        {
+          "identity": "id:betmgm_nl",
+          "bookmakerId": "betmgm_nl",
+          "bookmaker": "BetMGM NL",
+          "ageSec": 1568.0,
+          "overroundPercent": 6.74,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.5
+          }
+        },
+        {
+          "identity": "id:betnation_nl",
+          "bookmakerId": "betnation_nl",
+          "bookmaker": "BetNation",
+          "ageSec": 1588.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:danskespil_dk",
+          "bookmakerId": "danskespil_dk",
+          "bookmaker": "Danske Spil",
+          "ageSec": 1985.0,
+          "overroundPercent": 5.369,
+          "odds": {
+            "Home": 2.04,
+            "Draw": 3.6,
+            "Away": 3.5
+          }
+        },
+        {
+          "identity": "id:fortuna_cz",
+          "bookmakerId": "fortuna_cz",
+          "bookmaker": "Fortuna Czechia",
+          "ageSec": 1949.0,
+          "overroundPercent": 3.815,
+          "odds": {
+            "Home": 2.01,
+            "Draw": 3.75,
+            "Away": 3.65
+          }
+        },
+        {
+          "identity": "id:fortuna_pl",
+          "bookmakerId": "fortuna_pl",
+          "bookmaker": "Fortuna Poland",
+          "ageSec": 1945.0,
+          "overroundPercent": 6.024,
+          "odds": {
+            "Home": 2.03,
+            "Draw": 3.6,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:fortuna_sk",
+          "bookmakerId": "fortuna_sk",
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 1947.0,
+          "overroundPercent": 2.608,
+          "odds": {
+            "Home": 2.06,
+            "Draw": 3.75,
+            "Away": 3.65
+          }
+        },
+        {
+          "identity": "id:ivibet",
+          "bookmakerId": "ivibet",
+          "bookmaker": "Ivibet",
+          "ageSec": 1992.0,
+          "overroundPercent": 4.825,
+          "odds": {
+            "Home": 1.97,
+            "Draw": 3.75,
+            "Away": 3.65
+          }
+        },
+        {
+          "identity": "id:jacks_nl",
+          "bookmakerId": "jacks_nl",
+          "bookmaker": "Jack's NL",
+          "ageSec": 1581.0,
+          "overroundPercent": 6.74,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.5
+          }
+        },
+        {
+          "identity": "id:leovegas_nl",
+          "bookmakerId": "leovegas_nl",
+          "bookmaker": "LeoVegas NL",
+          "ageSec": 1567.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:leovegas_se",
+          "bookmakerId": "leovegas_se",
+          "bookmaker": "LeoVegas SE",
+          "ageSec": 1634.0,
+          "overroundPercent": 2.373,
+          "odds": {
+            "Home": 2.07,
+            "Draw": 3.75,
+            "Away": 3.65
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 464.0,
+          "overroundPercent": 0.251,
+          "odds": {
+            "Home": 2.1,
+            "Draw": 3.8,
+            "Away": 3.8
+          }
+        },
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 941.0,
+          "overroundPercent": 4.313,
+          "odds": {
+            "Home": 2.12,
+            "Draw": 3.5,
+            "Away": 3.5
+          }
+        },
+        {
+          "identity": "id:paf",
+          "bookmakerId": "paf",
+          "bookmaker": "Paf",
+          "ageSec": 1602.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:paf_se",
+          "bookmakerId": "paf_se",
+          "bookmaker": "Paf SE",
+          "ageSec": 1602.0,
+          "overroundPercent": 5.452,
+          "odds": {
+            "Home": 2.02,
+            "Draw": 3.6,
+            "Away": 3.55
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 551.0,
+          "overroundPercent": 2.588,
+          "odds": {
+            "Home": 2.07,
+            "Draw": 3.72,
+            "Away": 3.65
+          }
+        },
+        {
+          "identity": "id:sport888",
+          "bookmakerId": "sport888",
+          "bookmaker": "888sport IT",
+          "ageSec": 1483.0,
+          "overroundPercent": 6.74,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.5
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 2832.0,
+          "overroundPercent": 5.072,
+          "odds": {
+            "Home": 2.07,
+            "Draw": 3.6,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 2830.0,
+          "overroundPercent": 5.072,
+          "odds": {
+            "Home": 2.07,
+            "Draw": 3.6,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:tipico_de",
+          "bookmakerId": "tipico_de",
+          "bookmaker": "Tipico",
+          "ageSec": 1106.0,
+          "overroundPercent": 6.881,
+          "odds": {
+            "Home": 1.95,
+            "Draw": 3.7,
+            "Away": 3.5
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 1997.0,
+          "overroundPercent": 4.825,
+          "odds": {
+            "Home": 1.97,
+            "Draw": 3.75,
+            "Away": 3.65
+          }
+        },
+        {
+          "identity": "id:unibet_be",
+          "bookmakerId": "unibet_be",
+          "bookmaker": "Unibet BE",
+          "ageSec": 1625.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:unibet_dk",
+          "bookmakerId": "unibet_dk",
+          "bookmaker": "Unibet DK",
+          "ageSec": 1625.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:unibet_eu",
+          "bookmakerId": "unibet_eu",
+          "bookmaker": "Unibet",
+          "ageSec": 1653.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:unibet_fi",
+          "bookmakerId": "unibet_fi",
+          "bookmaker": "Unibet Finland",
+          "ageSec": 1588.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:unibet_nl",
+          "bookmakerId": "unibet_nl",
+          "bookmaker": "Unibet NL",
+          "ageSec": 1532.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:unibet_ro",
+          "bookmakerId": "unibet_ro",
+          "bookmaker": "Unibet RO",
+          "ageSec": 1625.0,
+          "overroundPercent": 7.155,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.55,
+            "Away": 3.45
+          }
+        },
+        {
+          "identity": "id:unibet_se",
+          "bookmakerId": "unibet_se",
+          "bookmaker": "Unibet SE",
+          "ageSec": 1532.0,
+          "overroundPercent": 2.373,
+          "odds": {
+            "Home": 2.07,
+            "Draw": 3.75,
+            "Away": 3.65
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 202.0,
+          "overroundPercent": 5.947,
+          "odds": {
+            "Home": 2.0,
+            "Draw": 3.6,
+            "Away": 3.55
+          }
+        },
+        {
+          "identity": "id:wettarena_de",
+          "bookmakerId": "wettarena_de",
+          "bookmaker": "WettArena",
+          "ageSec": 230.0,
+          "overroundPercent": 2.424,
+          "odds": {
+            "Home": 2.1,
+            "Draw": 3.7,
+            "Away": 3.6
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 7,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 5.084,
+      "averageOdds": {
+        "Home": 2.0278,
+        "Draw": 3.6366,
+        "Away": 3.5453
+      },
+      "fairOdds": {
+        "Home": 2.1068,
+        "Draw": 3.8586,
+        "Away": 3.7568
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 47.466,
+        "Draw": 25.916,
+        "Away": 26.618
+      },
+      "excludedStaleBookmakerCount": 33,
+      "providerIds": {
+        "dino": "f52b23077d1d3a5e9a65b75fbfdacf1e"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "f52b23077d1d3a5e9a65b75fbfdacf1e",
+          "homeTeam": "Marseille",
+          "awayTeam": "Nice",
+          "startTime": "2026-12-06T19:45:00Z"
+        }
+      },
+      "league": "france_ligue_one",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 471179065761301702,
+      "provider": "DinoMarkets",
+      "competition": "La Liga",
+      "kickoff": "2026-12-06T20:00:00Z",
+      "homeTeam": "Atletico Madrid",
+      "awayTeam": "Real Betis",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 29,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:20bet",
+          "bookmakerId": "20bet",
+          "bookmaker": "20Bet",
+          "ageSec": 851.0,
+          "overroundPercent": 4.61,
+          "odds": {
+            "Home": 1.5,
+            "Draw": 4.7,
+            "Away": 6.0
+          }
+        },
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 183.0,
+          "overroundPercent": 0.531,
+          "odds": {
+            "Home": 1.56,
+            "Draw": 4.7,
+            "Away": 6.6
+          }
+        },
+        {
+          "identity": "id:betmgm_nl",
+          "bookmakerId": "betmgm_nl",
+          "bookmaker": "BetMGM NL",
+          "ageSec": 585.0,
+          "overroundPercent": 4.406,
+          "odds": {
+            "Home": 1.5,
+            "Draw": 4.6,
+            "Away": 6.25
+          }
+        },
+        {
+          "identity": "id:betnation_nl",
+          "bookmakerId": "betnation_nl",
+          "bookmaker": "BetNation",
+          "ageSec": 513.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:danskespil_dk",
+          "bookmakerId": "danskespil_dk",
+          "bookmaker": "Danske Spil",
+          "ageSec": 734.0,
+          "overroundPercent": 4.973,
+          "odds": {
+            "Home": 1.53,
+            "Draw": 4.5,
+            "Away": 5.75
+          }
+        },
+        {
+          "identity": "id:fortuna_cz",
+          "bookmakerId": "fortuna_cz",
+          "bookmaker": "Fortuna Czechia",
+          "ageSec": 739.0,
+          "overroundPercent": 3.916,
+          "odds": {
+            "Home": 1.54,
+            "Draw": 4.6,
+            "Away": 5.8
+          }
+        },
+        {
+          "identity": "id:fortuna_pl",
+          "bookmakerId": "fortuna_pl",
+          "bookmaker": "Fortuna Poland",
+          "ageSec": 735.0,
+          "overroundPercent": 6.119,
+          "odds": {
+            "Home": 1.52,
+            "Draw": 4.45,
+            "Away": 5.6
+          }
+        },
+        {
+          "identity": "id:fortuna_sk",
+          "bookmakerId": "fortuna_sk",
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 737.0,
+          "overroundPercent": 2.586,
+          "odds": {
+            "Home": 1.53,
+            "Draw": 4.8,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:ivibet",
+          "bookmakerId": "ivibet",
+          "bookmaker": "Ivibet",
+          "ageSec": 850.0,
+          "overroundPercent": 4.61,
+          "odds": {
+            "Home": 1.5,
+            "Draw": 4.7,
+            "Away": 6.0
+          }
+        },
+        {
+          "identity": "id:jacks_nl",
+          "bookmakerId": "jacks_nl",
+          "bookmaker": "Jack's NL",
+          "ageSec": 461.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:leovegas_nl",
+          "bookmakerId": "leovegas_nl",
+          "bookmaker": "LeoVegas NL",
+          "ageSec": 584.0,
+          "overroundPercent": 6.962,
+          "odds": {
+            "Home": 1.48,
+            "Draw": 4.4,
+            "Away": 6.0
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 266.0,
+          "overroundPercent": 0.531,
+          "odds": {
+            "Home": 1.56,
+            "Draw": 4.7,
+            "Away": 6.6
+          }
+        },
+        {
+          "identity": "id:paf",
+          "bookmakerId": "paf",
+          "bookmaker": "Paf",
+          "ageSec": 619.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:paf_se",
+          "bookmakerId": "paf_se",
+          "bookmaker": "Paf SE",
+          "ageSec": 619.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 560.0,
+          "overroundPercent": 3.156,
+          "odds": {
+            "Home": 1.54,
+            "Draw": 4.49,
+            "Away": 6.27
+          }
+        },
+        {
+          "identity": "id:sport888",
+          "bookmakerId": "sport888",
+          "bookmaker": "888sport IT",
+          "ageSec": 563.0,
+          "overroundPercent": 6.508,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.4,
+            "Away": 6.0
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 2741.0,
+          "overroundPercent": 5.175,
+          "odds": {
+            "Home": 1.54,
+            "Draw": 4.5,
+            "Away": 5.55
+          }
+        },
+        {
+          "identity": "id:superbet_pl",
+          "bookmakerId": "superbet_pl",
+          "bookmaker": "Superbet PL",
+          "ageSec": 2738.0,
+          "overroundPercent": 6.013,
+          "odds": {
+            "Home": 1.53,
+            "Draw": 4.45,
+            "Away": 5.5
+          }
+        },
+        {
+          "identity": "id:superbet_ro",
+          "bookmakerId": "superbet_ro",
+          "bookmaker": "Superbet RO",
+          "ageSec": 2738.0,
+          "overroundPercent": 5.175,
+          "odds": {
+            "Home": 1.54,
+            "Draw": 4.5,
+            "Away": 5.55
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 2739.0,
+          "overroundPercent": 5.175,
+          "odds": {
+            "Home": 1.54,
+            "Draw": 4.5,
+            "Away": 5.55
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 823.0,
+          "overroundPercent": 4.61,
+          "odds": {
+            "Home": 1.5,
+            "Draw": 4.7,
+            "Away": 6.0
+          }
+        },
+        {
+          "identity": "id:unibet_be",
+          "bookmakerId": "unibet_be",
+          "bookmaker": "Unibet BE",
+          "ageSec": 506.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:unibet_dk",
+          "bookmakerId": "unibet_dk",
+          "bookmaker": "Unibet DK",
+          "ageSec": 506.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:unibet_eu",
+          "bookmakerId": "unibet_eu",
+          "bookmaker": "Unibet",
+          "ageSec": 537.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:unibet_fi",
+          "bookmakerId": "unibet_fi",
+          "bookmaker": "Unibet Finland",
+          "ageSec": 513.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:unibet_nl",
+          "bookmakerId": "unibet_nl",
+          "bookmaker": "Unibet NL",
+          "ageSec": 613.0,
+          "overroundPercent": 3.328,
+          "odds": {
+            "Home": 1.5,
+            "Draw": 4.7,
+            "Away": 6.5
+          }
+        },
+        {
+          "identity": "id:unibet_ro",
+          "bookmakerId": "unibet_ro",
+          "bookmaker": "Unibet RO",
+          "ageSec": 505.0,
+          "overroundPercent": 5.73,
+          "odds": {
+            "Home": 1.49,
+            "Draw": 4.5,
+            "Away": 6.1
+          }
+        },
+        {
+          "identity": "id:unibet_se",
+          "bookmakerId": "unibet_se",
+          "bookmaker": "Unibet SE",
+          "ageSec": 562.0,
+          "overroundPercent": 3.154,
+          "odds": {
+            "Home": 1.52,
+            "Draw": 4.6,
+            "Away": 6.4
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 603.0,
+          "overroundPercent": 6.43,
+          "odds": {
+            "Home": 1.51,
+            "Draw": 4.3,
+            "Away": 5.9
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 11,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 4.812,
+      "averageOdds": {
+        "Home": 1.5117,
+        "Draw": 4.5445,
+        "Away": 6.0283
+      },
+      "fairOdds": {
+        "Home": 1.5577,
+        "Draw": 4.8634,
+        "Away": 6.5603
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 64.195,
+        "Draw": 20.562,
+        "Away": 15.243
+      },
+      "excludedStaleBookmakerCount": 33,
+      "providerIds": {
+        "dino": "2c8e8695a203825db84e78fc422c30a8"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "2c8e8695a203825db84e78fc422c30a8",
+          "homeTeam": "Atletico Madrid",
+          "awayTeam": "Real Betis",
+          "startTime": "2026-12-06T20:00:00Z"
+        }
+      },
+      "league": "spain_la_liga",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 814457581353970894,
+      "provider": "DinoMarkets",
+      "competition": "La Liga 2",
+      "kickoff": "2026-12-06T20:00:00Z",
+      "homeTeam": "Girona",
+      "awayTeam": "Real Valladolid",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 1922.0,
+          "overroundPercent": 1.049,
           "odds": {
             "Home": 1.76,
-            "Draw": 3.9,
+            "Draw": 4.0,
+            "Away": 5.2
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 1.049,
+      "averageOdds": {
+        "Home": 1.76,
+        "Draw": 4.0,
+        "Away": 5.2
+      },
+      "fairOdds": {
+        "Home": 1.7728,
+        "Draw": 4.053,
+        "Away": 5.2857
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 56.408,
+        "Draw": 24.673,
+        "Away": 18.919
+      },
+      "excludedStaleBookmakerCount": 51,
+      "providerIds": {
+        "dino": "33b6a0448c8acce3a7e45ab96004d7a2"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "33b6a0448c8acce3a7e45ab96004d7a2",
+          "homeTeam": "Girona",
+          "awayTeam": "Real Valladolid",
+          "startTime": "2026-12-06T20:00:00Z"
+        }
+      },
+      "league": "spain_segunda_division",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 20781925331112959,
+      "provider": "DinoMarkets",
+      "competition": "Major League Soccer",
+      "kickoff": "2026-12-06T20:30:00Z",
+      "homeTeam": "FC Dallas",
+      "awayTeam": "St. Louis City SC",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 5,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 92.0,
+          "overroundPercent": 0.922,
+          "odds": {
+            "Home": 2.02,
+            "Draw": 3.7,
+            "Away": 4.1
+          }
+        },
+        {
+          "identity": "id:danskespil_dk",
+          "bookmakerId": "danskespil_dk",
+          "bookmaker": "Danske Spil",
+          "ageSec": 1301.0,
+          "overroundPercent": 5.087,
+          "odds": {
+            "Home": 1.99,
+            "Draw": 3.55,
+            "Away": 3.75
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 962.0,
+          "overroundPercent": 1.292,
+          "odds": {
+            "Home": 2.02,
+            "Draw": 3.65,
+            "Away": 4.1
+          }
+        },
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 902.0,
+          "overroundPercent": 7.01,
+          "odds": {
+            "Home": 1.93,
+            "Draw": 3.55,
+            "Away": 3.7
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 1302.0,
+          "overroundPercent": 3.208,
+          "odds": {
+            "Home": 1.98,
+            "Draw": 3.57,
+            "Away": 4.05
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 3.504,
+      "averageOdds": {
+        "Home": 1.988,
+        "Draw": 3.604,
+        "Away": 3.94
+      },
+      "fairOdds": {
+        "Home": 2.0403,
+        "Draw": 3.7529,
+        "Away": 4.1082
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 49.012,
+        "Draw": 26.646,
+        "Away": 24.341
+      },
+      "excludedStaleBookmakerCount": 66,
+      "providerIds": {
+        "dino": "7795976ceeb156b9e896e77099f21fd2"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "7795976ceeb156b9e896e77099f21fd2",
+          "homeTeam": "FC Dallas",
+          "awayTeam": "St. Louis City SC",
+          "startTime": "2026-12-06T20:30:00Z"
+        }
+      },
+      "league": "usa_mls",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 431171332814508945,
+      "provider": "DinoMarkets",
+      "competition": "Primeira Liga",
+      "kickoff": "2026-12-06T20:30:00Z",
+      "homeTeam": "Famalicão",
+      "awayTeam": "Académico de Viseu",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 34,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:1xbit",
+          "bookmakerId": "1xbit",
+          "bookmaker": "1xBit",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:20bet",
+          "bookmakerId": "20bet",
+          "bookmaker": "20Bet",
+          "ageSec": 2055.0,
+          "overroundPercent": 5.031,
+          "odds": {
+            "Home": 2.13,
+            "Draw": 3.37,
+            "Away": 3.52
+          }
+        },
+        {
+          "identity": "id:22bet",
+          "bookmakerId": "22bet",
+          "bookmaker": "22Bet",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:888starz",
+          "bookmakerId": "888starz",
+          "bookmaker": "888Starz",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:afropari",
+          "bookmakerId": "afropari",
+          "bookmaker": "AfroPari",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:bet3000_de",
+          "bookmakerId": "bet3000_de",
+          "bookmaker": "Bet3000",
+          "ageSec": 3546.0,
+          "overroundPercent": 2.916,
+          "odds": {
+            "Home": 2.25,
+            "Draw": 3.3,
+            "Away": 3.55
+          }
+        },
+        {
+          "identity": "id:betandyou",
+          "bookmakerId": "betandyou",
+          "bookmaker": "Betandyou",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 55.0,
+          "overroundPercent": 0.587,
+          "odds": {
+            "Home": 2.24,
+            "Draw": 3.3,
+            "Away": 3.9
+          }
+        },
+        {
+          "identity": "id:betlabel",
+          "bookmakerId": "betlabel",
+          "bookmaker": "BetLabel",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:betwinner",
+          "bookmakerId": "betwinner",
+          "bookmaker": "BetWinner",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:coinplay",
+          "bookmakerId": "coinplay",
+          "bookmaker": "Coinplay",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:fairpari",
+          "bookmakerId": "fairpari",
+          "bookmaker": "FairPari",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:funpari",
+          "bookmakerId": "funpari",
+          "bookmaker": "FunPari",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:goldpari",
+          "bookmakerId": "goldpari",
+          "bookmaker": "GoldPari",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:helabet",
+          "bookmakerId": "helabet",
+          "bookmaker": "Helabet",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:ivibet",
+          "bookmakerId": "ivibet",
+          "bookmaker": "Ivibet",
+          "ageSec": 2054.0,
+          "overroundPercent": 5.031,
+          "odds": {
+            "Home": 2.13,
+            "Draw": 3.37,
+            "Away": 3.52
+          }
+        },
+        {
+          "identity": "id:linebet",
+          "bookmakerId": "linebet",
+          "bookmaker": "Linebet",
+          "ageSec": 2111.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 2016.0,
+          "overroundPercent": 0.192,
+          "odds": {
+            "Home": 2.26,
+            "Draw": 3.3,
+            "Away": 3.9
+          }
+        },
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 935.0,
+          "overroundPercent": 6.284,
+          "odds": {
+            "Home": 2.2,
+            "Draw": 3.1,
+            "Away": 3.5
+          }
+        },
+        {
+          "identity": "id:megapari",
+          "bookmakerId": "megapari",
+          "bookmaker": "MegaPari",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:melbet",
+          "bookmakerId": "melbet",
+          "bookmaker": "MelBet",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:oppabet",
+          "bookmakerId": "oppabet",
+          "bookmaker": "OppaBet",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:paripesa",
+          "bookmakerId": "paripesa",
+          "bookmaker": "Paripesa",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:paripulse",
+          "bookmakerId": "paripulse",
+          "bookmaker": "PariPulse",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 1720.0,
+          "overroundPercent": 3.076,
+          "odds": {
+            "Home": 2.22,
+            "Draw": 3.1,
+            "Away": 3.88
+          }
+        },
+        {
+          "identity": "id:planbet",
+          "bookmakerId": "planbet",
+          "bookmaker": "PlanBet",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:sapphirebet",
+          "bookmakerId": "sapphirebet",
+          "bookmaker": "SapphireBet",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:spinbetter",
+          "bookmakerId": "spinbetter",
+          "bookmaker": "SpinBetter",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 85.0,
+          "overroundPercent": 6.116,
+          "odds": {
+            "Home": 2.2,
+            "Draw": 3.2,
+            "Away": 3.4
+          }
+        },
+        {
+          "identity": "id:ultrapari",
+          "bookmakerId": "ultrapari",
+          "bookmaker": "UltraPari",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:wettarena_de",
+          "bookmakerId": "wettarena_de",
+          "bookmaker": "WettArena",
+          "ageSec": 3544.0,
+          "overroundPercent": 2.916,
+          "odds": {
+            "Home": 2.25,
+            "Draw": 3.3,
+            "Away": 3.55
+          }
+        },
+        {
+          "identity": "id:winwin",
+          "bookmakerId": "winwin",
+          "bookmaker": "WinWin",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:xparibet",
+          "bookmakerId": "xparibet",
+          "bookmaker": "XpariBet",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        },
+        {
+          "identity": "id:yohoho",
+          "bookmakerId": "yohoho",
+          "bookmaker": "Yohoho",
+          "ageSec": 2084.0,
+          "overroundPercent": 3.132,
+          "odds": {
+            "Home": 2.168,
+            "Draw": 3.435,
+            "Away": 3.585
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 3.248,
+      "averageOdds": {
+        "Home": 2.1788,
+        "Draw": 3.3887,
+        "Away": 3.5984
+      },
+      "fairOdds": {
+        "Home": 2.2356,
+        "Draw": 3.51,
+        "Away": 3.7341
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 44.73,
+        "Draw": 28.49,
+        "Away": 26.78
+      },
+      "excludedStaleBookmakerCount": 38,
+      "providerIds": {
+        "dino": "aba661b0c602a3553427ec30795e9166"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "aba661b0c602a3553427ec30795e9166",
+          "homeTeam": "Famalicão",
+          "awayTeam": "Académico de Viseu",
+          "startTime": "2026-12-06T20:30:00Z"
+        }
+      },
+      "league": "portugal_primeira_liga",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 432082625221058189,
+      "provider": "DinoMarkets",
+      "competition": "Chilean Primera Division",
+      "kickoff": "2026-12-06T21:00:00Z",
+      "homeTeam": "O'Higgins",
+      "awayTeam": "Coquimbo Unido",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 3,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:bwin",
+          "bookmakerId": "bwin",
+          "bookmaker": "bwin",
+          "ageSec": 3095.0,
+          "overroundPercent": 7.268,
+          "odds": {
+            "Home": 1.75,
+            "Draw": 3.8,
+            "Away": 4.2
+          }
+        },
+        {
+          "identity": "id:sportingbet_de",
+          "bookmakerId": "sportingbet_de",
+          "bookmaker": "Sportingbet",
+          "ageSec": 3093.0,
+          "overroundPercent": 7.268,
+          "odds": {
+            "Home": 1.75,
+            "Draw": 3.8,
+            "Away": 4.2
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 41.0,
+          "overroundPercent": 7.15,
+          "odds": {
+            "Home": 1.77,
+            "Draw": 3.65,
+            "Away": 4.3
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 4,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "limited",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 7.229,
+      "averageOdds": {
+        "Home": 1.7567,
+        "Draw": 3.75,
+        "Away": 4.2333
+      },
+      "fairOdds": {
+        "Home": 1.8468,
+        "Draw": 4.0945,
+        "Away": 4.6664
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 54.147,
+        "Draw": 24.423,
+        "Away": 21.43
+      },
+      "excludedStaleBookmakerCount": 0,
+      "providerIds": {
+        "dino": "9df25f501f4c24e57a277f3ab3e83db1"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "9df25f501f4c24e57a277f3ab3e83db1",
+          "homeTeam": "O'Higgins",
+          "awayTeam": "Coquimbo Unido",
+          "startTime": "2026-12-06T21:00:00Z"
+        }
+      },
+      "league": "chile_campeonato",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 726714065614007673,
+      "provider": "DinoMarkets",
+      "competition": "Major League Soccer",
+      "kickoff": "2026-12-06T23:30:00Z",
+      "homeTeam": "Vancouver Whitecaps",
+      "awayTeam": "San Jose Earthquakes",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 4,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 486.0,
+          "overroundPercent": 1.924,
+          "odds": {
+            "Home": 1.41,
+            "Draw": 5.5,
+            "Away": 7.8
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 596.0,
+          "overroundPercent": 1.299,
+          "odds": {
+            "Home": 1.41,
+            "Draw": 5.5,
+            "Away": 8.2
+          }
+        },
+        {
+          "identity": "id:maxbet_rs",
+          "bookmakerId": "maxbet_rs",
+          "bookmaker": "MaxBet",
+          "ageSec": 640.0,
+          "overroundPercent": 6.755,
+          "odds": {
+            "Home": 1.4,
+            "Draw": 4.8,
+            "Away": 6.9
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 524.0,
+          "overroundPercent": 3.547,
+          "odds": {
+            "Home": 1.402,
+            "Draw": 5.41,
+            "Away": 7.28
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 3.381,
+      "averageOdds": {
+        "Home": 1.4055,
+        "Draw": 5.3025,
+        "Away": 7.545
+      },
+      "fairOdds": {
+        "Home": 1.4343,
+        "Draw": 5.5818,
+        "Away": 8.0891
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 69.722,
+        "Draw": 17.915,
+        "Away": 12.362
+      },
+      "excludedStaleBookmakerCount": 67,
+      "providerIds": {
+        "dino": "9468712f744eeba1ca1f5bf00d0d53ca"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "9468712f744eeba1ca1f5bf00d0d53ca",
+          "homeTeam": "Vancouver Whitecaps",
+          "awayTeam": "San Jose Earthquakes",
+          "startTime": "2026-12-06T23:30:00Z"
+        }
+      },
+      "league": "usa_mls",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 32263752004445472,
+      "provider": "DinoMarkets",
+      "competition": "Liga MX",
+      "kickoff": "2026-12-07T02:06:00Z",
+      "homeTeam": "Guadalajara",
+      "awayTeam": "Monterrey",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 642.0,
+          "overroundPercent": 3.304,
+          "odds": {
+            "Home": 1.935,
+            "Draw": 3.61,
+            "Away": 4.18
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 3.304,
+      "averageOdds": {
+        "Home": 1.935,
+        "Draw": 3.61,
+        "Away": 4.18
+      },
+      "fairOdds": {
+        "Home": 1.9826,
+        "Draw": 3.7518,
+        "Away": 4.3652
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 50.438,
+        "Draw": 26.654,
+        "Away": 22.908
+      },
+      "excludedStaleBookmakerCount": 45,
+      "providerIds": {
+        "dino": "bb3ae21eb9461e48f61e368d22d47ec2"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "bb3ae21eb9461e48f61e368d22d47ec2",
+          "homeTeam": "Guadalajara",
+          "awayTeam": "Monterrey",
+          "startTime": "2026-12-07T02:06:00Z"
+        }
+      },
+      "league": "mexico_ligamx",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 477852756584923796,
+      "provider": "DinoMarkets",
+      "competition": "Saudi Pro League",
+      "kickoff": "2026-12-07T13:40:00Z",
+      "homeTeam": "Abha Club",
+      "awayTeam": "Al-Kholood",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 1772.0,
+          "overroundPercent": 5.406,
+          "odds": {
+            "Home": 3.15,
+            "Draw": 3.4,
+            "Away": 2.26
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 5.406,
+      "averageOdds": {
+        "Home": 3.15,
+        "Draw": 3.4,
+        "Away": 2.26
+      },
+      "fairOdds": {
+        "Home": 3.3346,
+        "Draw": 3.6119,
+        "Away": 2.3627
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 29.989,
+        "Draw": 27.686,
+        "Away": 42.325
+      },
+      "excludedStaleBookmakerCount": 51,
+      "providerIds": {
+        "dino": "9a842cce86f7834e41c2a6875441b5ac"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "9a842cce86f7834e41c2a6875441b5ac",
+          "homeTeam": "Abha Club",
+          "awayTeam": "Al-Kholood",
+          "startTime": "2026-12-07T13:40:00Z"
+        }
+      },
+      "league": "saudi_arabia_pro_league",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 1060034248128475275,
+      "provider": "DinoMarkets",
+      "competition": "La Liga 2",
+      "kickoff": "2026-12-07T15:15:00Z",
+      "homeTeam": "Burgos",
+      "awayTeam": "Cádiz",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 1350.0,
+          "overroundPercent": 1.815,
+          "odds": {
+            "Home": 2.04,
+            "Draw": 3.45,
+            "Away": 4.2
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 1.815,
+      "averageOdds": {
+        "Home": 2.04,
+        "Draw": 3.45,
+        "Away": 4.2
+      },
+      "fairOdds": {
+        "Home": 2.0684,
+        "Draw": 3.5208,
+        "Away": 4.301
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 48.347,
+        "Draw": 28.403,
+        "Away": 23.25
+      },
+      "excludedStaleBookmakerCount": 51,
+      "providerIds": {
+        "dino": "2a20c3ff2b8e76b57b67cce95d25bdd9"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "2a20c3ff2b8e76b57b67cce95d25bdd9",
+          "homeTeam": "Burgos",
+          "awayTeam": "Cádiz",
+          "startTime": "2026-12-07T15:15:00Z"
+        }
+      },
+      "league": "spain_segunda_division",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 732544762025693795,
+      "provider": "DinoMarkets",
+      "competition": "Greek Super League",
+      "kickoff": "2026-12-07T17:00:00Z",
+      "homeTeam": "Panetolikos",
+      "awayTeam": "Atromitos",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 4,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 1914.0,
+          "overroundPercent": 3.983,
+          "odds": {
+            "Home": 3.55,
+            "Draw": 3.25,
+            "Away": 2.22
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 1073.0,
+          "overroundPercent": 4.195,
+          "odds": {
+            "Home": 3.62,
+            "Draw": 3.28,
+            "Away": 2.17
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 1833.0,
+          "overroundPercent": 7.132,
+          "odds": {
+            "Home": 3.35,
+            "Draw": 3.25,
+            "Away": 2.15
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 1823.0,
+          "overroundPercent": 7.132,
+          "odds": {
+            "Home": 3.35,
+            "Draw": 3.25,
+            "Away": 2.15
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 5.61,
+      "averageOdds": {
+        "Home": 3.4675,
+        "Draw": 3.2575,
+        "Away": 2.1725
+      },
+      "fairOdds": {
+        "Home": 3.6915,
+        "Draw": 3.4612,
+        "Away": 2.2717
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 27.089,
+        "Draw": 28.892,
+        "Away": 44.019
+      },
+      "excludedStaleBookmakerCount": 45,
+      "providerIds": {
+        "dino": "26ed278277641b4d6d505f3d900fa667"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "26ed278277641b4d6d505f3d900fa667",
+          "homeTeam": "Panetolikos",
+          "awayTeam": "Atromitos",
+          "startTime": "2026-12-07T17:00:00Z"
+        }
+      },
+      "league": "greece_super_league",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 1041992223849209058,
+      "provider": "DinoMarkets",
+      "competition": "Turkish Super Lig",
+      "kickoff": "2026-12-07T17:00:00Z",
+      "homeTeam": "Kasimpasa",
+      "awayTeam": "Goztepe",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 5,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:danskespil_dk",
+          "bookmakerId": "danskespil_dk",
+          "bookmaker": "Danske Spil",
+          "ageSec": 1742.0,
+          "overroundPercent": 4.484,
+          "odds": {
+            "Home": 2.6,
+            "Draw": 3.45,
+            "Away": 2.7
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 1484.0,
+          "overroundPercent": 3.504,
+          "odds": {
+            "Home": 2.62,
+            "Draw": 3.5,
+            "Away": 2.72
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 1269.0,
+          "overroundPercent": 3.53,
+          "odds": {
+            "Home": 2.64,
+            "Draw": 3.43,
+            "Away": 2.74
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 1118.0,
+          "overroundPercent": 4.07,
+          "odds": {
+            "Home": 2.6,
+            "Draw": 3.5,
+            "Away": 2.7
+          }
+        },
+        {
+          "identity": "id:vave",
+          "bookmakerId": "vave",
+          "bookmaker": "Vave",
+          "ageSec": 1112.0,
+          "overroundPercent": 4.07,
+          "odds": {
+            "Home": 2.6,
+            "Draw": 3.5,
+            "Away": 2.7
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 3.932,
+      "averageOdds": {
+        "Home": 2.612,
+        "Draw": 3.476,
+        "Away": 2.712
+      },
+      "fairOdds": {
+        "Home": 2.7071,
+        "Draw": 3.634,
+        "Away": 2.8136
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 36.94,
+        "Draw": 27.518,
+        "Away": 35.542
+      },
+      "excludedStaleBookmakerCount": 47,
+      "providerIds": {
+        "dino": "219b91af022c3cc6c461878f49be3456"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "219b91af022c3cc6c461878f49be3456",
+          "homeTeam": "Kasimpasa",
+          "awayTeam": "Goztepe",
+          "startTime": "2026-12-07T17:00:00Z"
+        }
+      },
+      "league": "turkey_super_league",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 807120082583040636,
+      "provider": "DinoMarkets",
+      "competition": "Serie A",
+      "kickoff": "2026-12-07T17:30:00Z",
+      "homeTeam": "Venezia",
+      "awayTeam": "Sassuolo",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 15,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:20bet",
+          "bookmakerId": "20bet",
+          "bookmaker": "20Bet",
+          "ageSec": 131.0,
+          "overroundPercent": 5.263,
+          "odds": {
+            "Home": 2.24,
+            "Draw": 3.35,
+            "Away": 3.25
+          }
+        },
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2859.0,
+          "overroundPercent": 1.014,
+          "odds": {
+            "Home": 2.28,
+            "Draw": 3.45,
+            "Away": 3.55
+          }
+        },
+        {
+          "identity": "id:betmgm_nl",
+          "bookmakerId": "betmgm_nl",
+          "bookmaker": "BetMGM NL",
+          "ageSec": 583.0,
+          "overroundPercent": 4.357,
+          "odds": {
+            "Home": 2.14,
+            "Draw": 3.6,
+            "Away": 3.35
+          }
+        },
+        {
+          "identity": "id:fortuna_cz",
+          "bookmakerId": "fortuna_cz",
+          "bookmaker": "Fortuna Czechia",
+          "ageSec": 79.0,
+          "overroundPercent": 4.059,
+          "odds": {
+            "Home": 2.19,
+            "Draw": 3.45,
+            "Away": 3.4
+          }
+        },
+        {
+          "identity": "id:fortuna_pl",
+          "bookmakerId": "fortuna_pl",
+          "bookmaker": "Fortuna Poland",
+          "ageSec": 75.0,
+          "overroundPercent": 6.321,
+          "odds": {
+            "Home": 2.21,
+            "Draw": 3.3,
+            "Away": 3.25
+          }
+        },
+        {
+          "identity": "id:fortuna_sk",
+          "bookmakerId": "fortuna_sk",
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 77.0,
+          "overroundPercent": 3.084,
+          "odds": {
+            "Home": 2.26,
+            "Draw": 3.45,
+            "Away": 3.35
+          }
+        },
+        {
+          "identity": "id:ivibet",
+          "bookmakerId": "ivibet",
+          "bookmaker": "Ivibet",
+          "ageSec": 130.0,
+          "overroundPercent": 5.263,
+          "odds": {
+            "Home": 2.24,
+            "Draw": 3.35,
+            "Away": 3.25
+          }
+        },
+        {
+          "identity": "id:jacks_nl",
+          "bookmakerId": "jacks_nl",
+          "bookmaker": "Jack's NL",
+          "ageSec": 658.0,
+          "overroundPercent": 2.892,
+          "odds": {
+            "Home": 2.17,
+            "Draw": 3.65,
+            "Away": 3.4
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 334.0,
+          "overroundPercent": 0.209,
+          "odds": {
+            "Home": 2.28,
+            "Draw": 3.5,
+            "Away": 3.6
+          }
+        },
+        {
+          "identity": "id:paf_se",
+          "bookmakerId": "paf_se",
+          "bookmaker": "Paf SE",
+          "ageSec": 617.0,
+          "overroundPercent": 5.642,
+          "odds": {
+            "Home": 2.12,
+            "Draw": 3.55,
+            "Away": 3.3
+          }
+        },
+        {
+          "identity": "id:superbet_pl",
+          "bookmakerId": "superbet_pl",
+          "bookmaker": "Superbet PL",
+          "ageSec": 129.0,
+          "overroundPercent": 5.665,
+          "odds": {
+            "Home": 2.22,
+            "Draw": 3.35,
+            "Away": 3.25
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 85.0,
+          "overroundPercent": 5.064,
+          "odds": {
+            "Home": 2.25,
+            "Draw": 3.35,
+            "Away": 3.25
+          }
+        },
+        {
+          "identity": "id:tonybet",
+          "bookmakerId": "tonybet",
+          "bookmaker": "TonyBet",
+          "ageSec": 113.0,
+          "overroundPercent": 5.263,
+          "odds": {
+            "Home": 2.24,
+            "Draw": 3.35,
+            "Away": 3.25
+          }
+        },
+        {
+          "identity": "id:unibet_nl",
+          "bookmakerId": "unibet_nl",
+          "bookmaker": "Unibet NL",
+          "ageSec": 610.0,
+          "overroundPercent": 5.642,
+          "odds": {
+            "Home": 2.12,
+            "Draw": 3.55,
+            "Away": 3.3
+          }
+        },
+        {
+          "identity": "id:unibet_se",
+          "bookmakerId": "unibet_se",
+          "bookmaker": "Unibet SE",
+          "ageSec": 560.0,
+          "overroundPercent": 2.892,
+          "odds": {
+            "Home": 2.17,
+            "Draw": 3.65,
+            "Away": 3.4
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 10,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 4.175,
+      "averageOdds": {
+        "Home": 2.2087,
+        "Draw": 3.46,
+        "Away": 3.3433
+      },
+      "fairOdds": {
+        "Home": 2.283,
+        "Draw": 3.623,
+        "Away": 3.497
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 43.802,
+        "Draw": 27.601,
+        "Away": 28.596
+      },
+      "excludedStaleBookmakerCount": 48,
+      "providerIds": {
+        "dino": "e4f3f21ca115159a9a7d84183a11d459"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "e4f3f21ca115159a9a7d84183a11d459",
+          "homeTeam": "Venezia",
+          "awayTeam": "Sassuolo",
+          "startTime": "2026-12-07T17:30:00Z"
+        }
+      },
+      "league": "italy_serie_a",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 480022699670085915,
+      "provider": "DinoMarkets",
+      "competition": "La Liga 2",
+      "kickoff": "2026-12-07T17:30:00Z",
+      "homeTeam": "Córdoba",
+      "awayTeam": "Las Palmas",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 5,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:20bet",
+          "bookmakerId": "20bet",
+          "bookmaker": "20Bet",
+          "ageSec": 126.0,
+          "overroundPercent": 4.058,
+          "odds": {
+            "Home": 1.81,
+            "Draw": 4.2,
+            "Away": 4.0
+          }
+        },
+        {
+          "identity": "id:ivibet",
+          "bookmakerId": "ivibet",
+          "bookmaker": "Ivibet",
+          "ageSec": 125.0,
+          "overroundPercent": 4.058,
+          "odds": {
+            "Home": 1.81,
+            "Draw": 4.2,
+            "Away": 4.0
+          }
+        },
+        {
+          "identity": "id:superbet_pl",
+          "bookmakerId": "superbet_pl",
+          "bookmaker": "Superbet PL",
+          "ageSec": 129.0,
+          "overroundPercent": 6.821,
+          "odds": {
+            "Home": 1.78,
+            "Draw": 4.0,
+            "Away": 3.9
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 85.0,
+          "overroundPercent": 5.556,
+          "odds": {
+            "Home": 1.8,
+            "Draw": 4.0,
             "Away": 4.0
           }
         },
@@ -76,464 +4461,12 @@
           "identity": "id:tonybet",
           "bookmakerId": "tonybet",
           "bookmaker": "TonyBet",
-          "ageSec": 127.0,
-          "overroundPercent": 6.862,
+          "ageSec": 103.0,
+          "overroundPercent": 4.058,
           "odds": {
-            "Home": 1.74,
-            "Draw": 4.0,
-            "Away": 4.1
-          }
-        },
-        {
-          "identity": "id:vave",
-          "bookmakerId": "vave",
-          "bookmaker": "Vave",
-          "ageSec": 115.0,
-          "overroundPercent": 6.862,
-          "odds": {
-            "Home": 1.74,
-            "Draw": 4.0,
-            "Away": 4.1
-          }
-        },
-        {
-          "identity": "id:veikkaus_fi",
-          "bookmakerId": "veikkaus_fi",
-          "bookmaker": "Veikkaus",
-          "ageSec": 182.0,
-          "overroundPercent": 6.533,
-          "odds": {
-            "Home": 1.75,
-            "Draw": 4.0,
-            "Away": 4.1
-          }
-        }
-      ],
-      "staleBookmakerCount": 0,
-      "highOverroundBookmakerCount": 2,
-      "unknownFreshnessCount": 0,
-      "responseDelaySec": 0.0,
-      "freshnessStatus": "fresh",
-      "dataQuality": "adequate",
-      "recommendationEligible": true,
-      "recommendationIneligibilityReasons": [],
-      "averageBookmakerOverroundPercent": 5.605,
-      "averageOdds": {
-        "Home": 1.7621,
-        "Draw": 4.0214,
-        "Away": 4.1829
-      },
-      "fairOdds": {
-        "Home": 1.8601,
-        "Draw": 4.2441,
-        "Away": 4.4095
-      },
-      "marketProbabilitiesPercent": {
-        "Home": 53.76,
-        "Draw": 23.562,
-        "Away": 22.678
-      },
-      "excludedStaleBookmakerCount": 42,
-      "providerIds": {
-        "dino": "af83df5c4b799e7b3acea8b3cf3fa5e6"
-      },
-      "binding": {
-        "status": "matched",
-        "matchReason": "single_provider_event_identity",
-        "dinoSnapshot": {
-          "provider": "DinoMarkets",
-          "fixtureId": "af83df5c4b799e7b3acea8b3cf3fa5e6",
-          "homeTeam": "TSV Hartberg",
-          "awayTeam": "Grazer AK",
-          "startTime": "2026-12-05T16:00:00Z"
-        }
-      },
-      "league": "austria_bundesliga",
-      "leagueTier": 1,
-      "gender": "male",
-      "competitionType": "domestic"
-    },
-    {
-      "fixtureId": 653828933614852579,
-      "provider": "DinoMarkets",
-      "competition": "Turkish Super Lig",
-      "kickoff": "2026-12-05T16:00:00Z",
-      "homeTeam": "Istanbul Basaksehir",
-      "awayTeam": "Fenerbahce",
-      "marketId": 1,
-      "market": "Match Winner",
-      "bookmakerCount": 31,
-      "bookmakerEvidence": [
-        {
-          "identity": "id:1xbit",
-          "bookmakerId": "1xbit",
-          "bookmaker": "1xBit",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:20bet",
-          "bookmakerId": "20bet",
-          "bookmaker": "20Bet",
-          "ageSec": 1264.0,
-          "overroundPercent": 4.807,
-          "odds": {
-            "Home": 4.3,
-            "Draw": 4.4,
-            "Away": 1.7
-          }
-        },
-        {
-          "identity": "id:22bet",
-          "bookmakerId": "22bet",
-          "bookmaker": "22Bet",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:888starz",
-          "bookmakerId": "888starz",
-          "bookmaker": "888Starz",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:afropari",
-          "bookmakerId": "afropari",
-          "bookmaker": "AfroPari",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:betandyou",
-          "bookmakerId": "betandyou",
-          "bookmaker": "Betandyou",
-          "ageSec": 1355.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:betlabel",
-          "bookmakerId": "betlabel",
-          "bookmaker": "BetLabel",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:betwinner",
-          "bookmakerId": "betwinner",
-          "bookmaker": "BetWinner",
-          "ageSec": 1357.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:coinplay",
-          "bookmakerId": "coinplay",
-          "bookmaker": "Coinplay",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:fairpari",
-          "bookmakerId": "fairpari",
-          "bookmaker": "FairPari",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:funpari",
-          "bookmakerId": "funpari",
-          "bookmaker": "FunPari",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:goldpari",
-          "bookmakerId": "goldpari",
-          "bookmaker": "GoldPari",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:helabet",
-          "bookmakerId": "helabet",
-          "bookmaker": "Helabet",
-          "ageSec": 1356.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:ivibet",
-          "bookmakerId": "ivibet",
-          "bookmaker": "Ivibet",
-          "ageSec": 1251.0,
-          "overroundPercent": 4.807,
-          "odds": {
-            "Home": 4.3,
-            "Draw": 4.4,
-            "Away": 1.7
-          }
-        },
-        {
-          "identity": "id:linebet",
-          "bookmakerId": "linebet",
-          "bookmaker": "Linebet",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:matchbook",
-          "bookmakerId": "matchbook",
-          "bookmaker": "Matchbook",
-          "ageSec": 206.0,
-          "overroundPercent": 1.195,
-          "odds": {
-            "Home": 4.8,
-            "Draw": 4.5,
-            "Away": 1.72
-          }
-        },
-        {
-          "identity": "id:maxbet_rs",
-          "bookmakerId": "maxbet_rs",
-          "bookmaker": "MaxBet",
-          "ageSec": 1052.0,
-          "overroundPercent": 6.929,
-          "odds": {
-            "Home": 4.2,
-            "Draw": 3.95,
-            "Away": 1.73
-          }
-        },
-        {
-          "identity": "id:megapari",
-          "bookmakerId": "megapari",
-          "bookmaker": "MegaPari",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:melbet",
-          "bookmakerId": "melbet",
-          "bookmaker": "MelBet",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:oppabet",
-          "bookmakerId": "oppabet",
-          "bookmaker": "OppaBet",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:paripesa",
-          "bookmakerId": "paripesa",
-          "bookmaker": "Paripesa",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:paripulse",
-          "bookmakerId": "paripulse",
-          "bookmaker": "PariPulse",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:pinnacle",
-          "bookmakerId": "pinnacle",
-          "bookmaker": "Pinnacle",
-          "ageSec": 253.0,
-          "overroundPercent": 3.288,
-          "odds": {
-            "Home": 4.43,
-            "Draw": 4.47,
-            "Away": 1.714
-          }
-        },
-        {
-          "identity": "id:planbet",
-          "bookmakerId": "planbet",
-          "bookmaker": "PlanBet",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:sapphirebet",
-          "bookmakerId": "sapphirebet",
-          "bookmaker": "SapphireBet",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:spinbetter",
-          "bookmakerId": "spinbetter",
-          "bookmaker": "SpinBetter",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:tipico_de",
-          "bookmakerId": "tipico_de",
-          "bookmaker": "Tipico",
-          "ageSec": 660.0,
-          "overroundPercent": 6.084,
-          "odds": {
-            "Home": 4.5,
-            "Draw": 4.3,
-            "Away": 1.65
-          }
-        },
-        {
-          "identity": "id:ultrapari",
-          "bookmakerId": "ultrapari",
-          "bookmaker": "UltraPari",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:winwin",
-          "bookmakerId": "winwin",
-          "bookmaker": "WinWin",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:xparibet",
-          "bookmakerId": "xparibet",
-          "bookmaker": "XpariBet",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
-          }
-        },
-        {
-          "identity": "id:yohoho",
-          "bookmakerId": "yohoho",
-          "bookmaker": "Yohoho",
-          "ageSec": 1313.0,
-          "overroundPercent": 3.116,
-          "odds": {
-            "Home": 4.38,
-            "Draw": 4.435,
-            "Away": 1.732
+            "Home": 1.81,
+            "Draw": 4.2,
+            "Away": 4.0
           }
         }
       ],
@@ -545,55 +4478,957 @@
       "dataQuality": "adequate",
       "recommendationEligible": true,
       "recommendationIneligibilityReasons": [],
-      "averageBookmakerOverroundPercent": 3.387,
+      "averageBookmakerOverroundPercent": 4.91,
       "averageOdds": {
-        "Home": 4.3881,
-        "Draw": 4.416,
-        "Away": 1.7263
+        "Home": 1.802,
+        "Draw": 4.12,
+        "Away": 3.98
       },
       "fairOdds": {
-        "Home": 4.535,
-        "Draw": 4.5638,
-        "Away": 1.7845
+        "Home": 1.8652,
+        "Draw": 4.3904,
+        "Away": 4.2356
       },
       "marketProbabilitiesPercent": {
-        "Home": 22.05,
-        "Draw": 21.911,
-        "Away": 56.038
+        "Home": 53.613,
+        "Draw": 22.777,
+        "Away": 23.61
       },
-      "excludedStaleBookmakerCount": 21,
+      "excludedStaleBookmakerCount": 46,
       "providerIds": {
-        "dino": "8e8f5935d84bf4a6dc206d9fc5af263a"
+        "dino": "36f881fa4eacb0a1ec07a7d4ece73a1b"
       },
       "binding": {
         "status": "matched",
         "matchReason": "single_provider_event_identity",
         "dinoSnapshot": {
           "provider": "DinoMarkets",
-          "fixtureId": "8e8f5935d84bf4a6dc206d9fc5af263a",
-          "homeTeam": "Istanbul Basaksehir",
-          "awayTeam": "Fenerbahce",
-          "startTime": "2026-12-05T16:00:00Z"
+          "fixtureId": "36f881fa4eacb0a1ec07a7d4ece73a1b",
+          "homeTeam": "Córdoba",
+          "awayTeam": "Las Palmas",
+          "startTime": "2026-12-07T17:30:00Z"
         }
       },
-      "league": "turkey_super_league",
+      "league": "spain_segunda_division",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 963813377123819656,
+      "provider": "DinoMarkets",
+      "competition": "Romanian Liga 1",
+      "kickoff": "2026-12-07T18:00:00Z",
+      "homeTeam": "Dinamo Bucuresti",
+      "awayTeam": "Otelul Galati",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 1785.0,
+          "overroundPercent": 6.647,
+          "odds": {
+            "Home": 1.481,
+            "Draw": 4.31,
+            "Away": 6.28
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 6.647,
+      "averageOdds": {
+        "Home": 1.481,
+        "Draw": 4.31,
+        "Away": 6.28
+      },
+      "fairOdds": {
+        "Home": 1.5434,
+        "Draw": 4.7227,
+        "Away": 7.1253
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 64.791,
+        "Draw": 21.174,
+        "Away": 14.035
+      },
+      "excludedStaleBookmakerCount": 18,
+      "providerIds": {
+        "dino": "0766e82c68243d1fd03b00f751065eb9"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "0766e82c68243d1fd03b00f751065eb9",
+          "homeTeam": "Dinamo Bucuresti",
+          "awayTeam": "Otelul Galati",
+          "startTime": "2026-12-07T18:00:00Z"
+        }
+      },
+      "league": "romania_liga_1",
       "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 388948459377379868,
+      "provider": "DinoMarkets",
+      "competition": "AFC Champions League Elite",
+      "kickoff": "2026-12-07T18:15:00Z",
+      "homeTeam": "Al Sadd",
+      "awayTeam": "Air Force Club",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 4,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:danskespil_dk",
+          "bookmakerId": "danskespil_dk",
+          "bookmaker": "Danske Spil",
+          "ageSec": 1703.0,
+          "overroundPercent": 7.962,
+          "odds": {
+            "Home": 1.36,
+            "Draw": 5.25,
+            "Away": 6.5
+          }
+        },
+        {
+          "identity": "id:superbet_gr",
+          "bookmakerId": "superbet_gr",
+          "bookmaker": "Superbet GR",
+          "ageSec": 1752.0,
+          "overroundPercent": 7.549,
+          "odds": {
+            "Home": 1.36,
+            "Draw": 5.3,
+            "Away": 6.6
+          }
+        },
+        {
+          "identity": "id:superbet_rs",
+          "bookmakerId": "superbet_rs",
+          "bookmaker": "Superbet RS",
+          "ageSec": 1750.0,
+          "overroundPercent": 7.962,
+          "odds": {
+            "Home": 1.36,
+            "Draw": 5.25,
+            "Away": 6.5
+          }
+        },
+        {
+          "identity": "id:veikkaus_fi",
+          "bookmakerId": "veikkaus_fi",
+          "bookmaker": "Veikkaus",
+          "ageSec": 1765.0,
+          "overroundPercent": 7.069,
+          "odds": {
+            "Home": 1.37,
+            "Draw": 5.35,
+            "Away": 6.5
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 11,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 7.635,
+      "averageOdds": {
+        "Home": 1.3625,
+        "Draw": 5.2875,
+        "Away": 6.525
+      },
+      "fairOdds": {
+        "Home": 1.4253,
+        "Draw": 5.9988,
+        "Away": 7.5939
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 70.162,
+        "Draw": 16.67,
+        "Away": 13.168
+      },
+      "excludedStaleBookmakerCount": 30,
+      "providerIds": {
+        "dino": "58764cb8df3a23f5e4348509be20c95f"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "58764cb8df3a23f5e4348509be20c95f",
+          "homeTeam": "Al Sadd",
+          "awayTeam": "Air Force Club",
+          "startTime": "2026-12-07T18:15:00Z"
+        }
+      },
+      "league": "afc_champions_league_elite",
+      "leagueTier": 0,
+      "gender": "male",
+      "competitionType": "international"
+    },
+    {
+      "fixtureId": 812040303874440919,
+      "provider": "DinoMarkets",
+      "competition": "FA Cup",
+      "kickoff": "2026-12-07T19:30:00Z",
+      "homeTeam": "Guiseley",
+      "awayTeam": "Notts County",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 944.0,
+          "overroundPercent": 2.046,
+          "odds": {
+            "Home": 6.0,
+            "Draw": 4.7,
+            "Away": 1.56
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 2.046,
+      "averageOdds": {
+        "Home": 6.0,
+        "Draw": 4.7,
+        "Away": 1.56
+      },
+      "fairOdds": {
+        "Home": 6.2215,
+        "Draw": 4.8406,
+        "Away": 1.5806
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 16.073,
+        "Draw": 20.659,
+        "Away": 63.268
+      },
+      "excludedStaleBookmakerCount": 47,
+      "providerIds": {
+        "dino": "726aa0154176f75050726b176e7e8bb5"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "726aa0154176f75050726b176e7e8bb5",
+          "homeTeam": "Guiseley",
+          "awayTeam": "Notts County",
+          "startTime": "2026-12-07T19:30:00Z"
+        }
+      },
+      "league": "fa_cup",
+      "leagueTier": 0,
+      "gender": "male",
+      "competitionType": "cup"
+    },
+    {
+      "fixtureId": 102557316070760486,
+      "provider": "DinoMarkets",
+      "competition": "Serie A",
+      "kickoff": "2026-12-07T19:45:00Z",
+      "homeTeam": "Fiorentina",
+      "awayTeam": "Cagliari",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 16,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3445.0,
+          "overroundPercent": 0.38,
+          "odds": {
+            "Home": 1.74,
+            "Draw": 4.1,
+            "Away": 5.4
+          }
+        },
+        {
+          "identity": "id:betmgm_nl",
+          "bookmakerId": "betmgm_nl",
+          "bookmaker": "BetMGM NL",
+          "ageSec": 3219.0,
+          "overroundPercent": 4.427,
+          "odds": {
+            "Home": 1.67,
+            "Draw": 3.95,
+            "Away": 5.2
+          }
+        },
+        {
+          "identity": "id:betnation_nl",
+          "bookmakerId": "betnation_nl",
+          "bookmaker": "BetNation",
+          "ageSec": 3149.0,
+          "overroundPercent": 7.291,
+          "odds": {
+            "Home": 1.64,
+            "Draw": 3.8,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:jacks_nl",
+          "bookmakerId": "jacks_nl",
+          "bookmaker": "Jack's NL",
+          "ageSec": 3125.0,
+          "overroundPercent": 2.691,
+          "odds": {
+            "Home": 1.7,
+            "Draw": 4.0,
+            "Away": 5.3
+          }
+        },
+        {
+          "identity": "id:leovegas_nl",
+          "bookmakerId": "leovegas_nl",
+          "bookmaker": "LeoVegas NL",
+          "ageSec": 3218.0,
+          "overroundPercent": 7.291,
+          "odds": {
+            "Home": 1.64,
+            "Draw": 3.8,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 3466.0,
+          "overroundPercent": 0.38,
+          "odds": {
+            "Home": 1.74,
+            "Draw": 4.1,
+            "Away": 5.4
+          }
+        },
+        {
+          "identity": "id:paf",
+          "bookmakerId": "paf",
+          "bookmaker": "Paf",
+          "ageSec": 3099.0,
+          "overroundPercent": 7.291,
+          "odds": {
+            "Home": 1.64,
+            "Draw": 3.8,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:paf_se",
+          "bookmakerId": "paf_se",
+          "bookmaker": "Paf SE",
+          "ageSec": 3099.0,
+          "overroundPercent": 5.49,
+          "odds": {
+            "Home": 1.66,
+            "Draw": 3.9,
+            "Away": 5.1
+          }
+        },
+        {
+          "identity": "id:sport888",
+          "bookmakerId": "sport888",
+          "bookmaker": "888sport IT",
+          "ageSec": 3190.0,
+          "overroundPercent": 6.58,
+          "odds": {
+            "Home": 1.65,
+            "Draw": 3.85,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:unibet_be",
+          "bookmakerId": "unibet_be",
+          "bookmaker": "Unibet BE",
+          "ageSec": 3125.0,
+          "overroundPercent": 7.291,
+          "odds": {
+            "Home": 1.64,
+            "Draw": 3.8,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:unibet_dk",
+          "bookmakerId": "unibet_dk",
+          "bookmaker": "Unibet DK",
+          "ageSec": 3153.0,
+          "overroundPercent": 7.291,
+          "odds": {
+            "Home": 1.64,
+            "Draw": 3.8,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:unibet_eu",
+          "bookmakerId": "unibet_eu",
+          "bookmaker": "Unibet",
+          "ageSec": 3164.0,
+          "overroundPercent": 7.291,
+          "odds": {
+            "Home": 1.64,
+            "Draw": 3.8,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:unibet_fi",
+          "bookmakerId": "unibet_fi",
+          "bookmaker": "Unibet Finland",
+          "ageSec": 3149.0,
+          "overroundPercent": 7.291,
+          "odds": {
+            "Home": 1.64,
+            "Draw": 3.8,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:unibet_nl",
+          "bookmakerId": "unibet_nl",
+          "bookmaker": "Unibet NL",
+          "ageSec": 3245.0,
+          "overroundPercent": 5.49,
+          "odds": {
+            "Home": 1.66,
+            "Draw": 3.9,
+            "Away": 5.1
+          }
+        },
+        {
+          "identity": "id:unibet_ro",
+          "bookmakerId": "unibet_ro",
+          "bookmaker": "Unibet RO",
+          "ageSec": 3125.0,
+          "overroundPercent": 7.291,
+          "odds": {
+            "Home": 1.64,
+            "Draw": 3.8,
+            "Away": 5.0
+          }
+        },
+        {
+          "identity": "id:unibet_se",
+          "bookmakerId": "unibet_se",
+          "bookmaker": "Unibet SE",
+          "ageSec": 3242.0,
+          "overroundPercent": 2.691,
+          "odds": {
+            "Home": 1.7,
+            "Draw": 4.0,
+            "Away": 5.3
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 6,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "adequate",
+      "recommendationEligible": true,
+      "recommendationIneligibilityReasons": [],
+      "averageBookmakerOverroundPercent": 5.404,
+      "averageOdds": {
+        "Home": 1.665,
+        "Draw": 3.8875,
+        "Away": 5.1125
+      },
+      "fairOdds": {
+        "Home": 1.7255,
+        "Draw": 4.1562,
+        "Away": 5.5602
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 57.954,
+        "Draw": 24.061,
+        "Away": 17.985
+      },
+      "excludedStaleBookmakerCount": 51,
+      "providerIds": {
+        "dino": "dca64fbca335c1a6be2616ccc9bd157b"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "dca64fbca335c1a6be2616ccc9bd157b",
+          "homeTeam": "Fiorentina",
+          "awayTeam": "Cagliari",
+          "startTime": "2026-12-07T19:45:00Z"
+        }
+      },
+      "league": "italy_serie_a",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 168205423205943372,
+      "provider": "DinoMarkets",
+      "competition": "Ligue 2",
+      "kickoff": "2026-12-07T19:45:00Z",
+      "homeTeam": "Rodez Aveyron",
+      "awayTeam": "Stade de Reims",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:bwin",
+          "bookmakerId": "bwin",
+          "bookmaker": "bwin",
+          "ageSec": 349.0,
+          "overroundPercent": 7.764,
+          "odds": {
+            "Home": 2.8,
+            "Draw": 3.5,
+            "Away": 2.3
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 7.764,
+      "averageOdds": {
+        "Home": 2.8,
+        "Draw": 3.5,
+        "Away": 2.3
+      },
+      "fairOdds": {
+        "Home": 3.0185,
+        "Draw": 3.8278,
+        "Away": 2.4542
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 33.129,
+        "Draw": 26.125,
+        "Away": 40.747
+      },
+      "excludedStaleBookmakerCount": 50,
+      "providerIds": {
+        "dino": "3fbbfcb663728a2effdf93cd2c5135e2"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "3fbbfcb663728a2effdf93cd2c5135e2",
+          "homeTeam": "Rodez Aveyron",
+          "awayTeam": "Stade de Reims",
+          "startTime": "2026-12-07T19:45:00Z"
+        }
+      },
+      "league": "france_ligue_two",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 1072443313534237108,
+      "provider": "DinoMarkets",
+      "competition": "La Liga",
+      "kickoff": "2026-12-07T20:00:00Z",
+      "homeTeam": "Sevilla",
+      "awayTeam": "Malaga",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 3,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2582.0,
+          "overroundPercent": 1.056,
+          "odds": {
+            "Home": 1.47,
+            "Draw": 4.8,
+            "Away": 8.2
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 2743.0,
+          "overroundPercent": 1.056,
+          "odds": {
+            "Home": 1.47,
+            "Draw": 4.8,
+            "Away": 8.2
+          }
+        },
+        {
+          "identity": "id:pinnacle",
+          "bookmakerId": "pinnacle",
+          "bookmaker": "Pinnacle",
+          "ageSec": 3322.0,
+          "overroundPercent": 3.519,
+          "odds": {
+            "Home": 1.465,
+            "Draw": 4.63,
+            "Away": 7.32
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "limited",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 1.877,
+      "averageOdds": {
+        "Home": 1.4683,
+        "Draw": 4.7433,
+        "Away": 7.9067
+      },
+      "fairOdds": {
+        "Home": 1.4854,
+        "Draw": 4.8731,
+        "Away": 8.2253
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 67.322,
+        "Draw": 20.521,
+        "Away": 12.158
+      },
+      "excludedStaleBookmakerCount": 70,
+      "providerIds": {
+        "dino": "5a4da955841e15d818e5e33b676f361b"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "5a4da955841e15d818e5e33b676f361b",
+          "homeTeam": "Sevilla",
+          "awayTeam": "Malaga",
+          "startTime": "2026-12-07T20:00:00Z"
+        }
+      },
+      "league": "spain_la_liga",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 514446101642297411,
+      "provider": "DinoMarkets",
+      "competition": "Primeira Liga",
+      "kickoff": "2026-12-07T20:15:00Z",
+      "homeTeam": "Alverca",
+      "awayTeam": "Moreirense",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 3,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:betfair_ex_eu",
+          "bookmakerId": "betfair_ex_eu",
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2067.0,
+          "overroundPercent": 1.141,
+          "odds": {
+            "Home": 1.89,
+            "Draw": 3.65,
+            "Away": 4.8
+          }
+        },
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 1100.0,
+          "overroundPercent": 1.141,
+          "odds": {
+            "Home": 1.89,
+            "Draw": 3.65,
+            "Away": 4.8
+          }
+        },
+        {
+          "identity": "id:tipico_de",
+          "bookmakerId": "tipico_de",
+          "bookmaker": "Tipico",
+          "ageSec": 3479.0,
+          "overroundPercent": 7.002,
+          "odds": {
+            "Home": 1.77,
+            "Draw": 3.6,
+            "Away": 4.4
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 0,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "limited",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 3.095,
+      "averageOdds": {
+        "Home": 1.85,
+        "Draw": 3.6333,
+        "Away": 4.6667
+      },
+      "fairOdds": {
+        "Home": 1.8896,
+        "Draw": 3.7668,
+        "Away": 4.8704
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 52.92,
+        "Draw": 26.548,
+        "Away": 20.532
+      },
+      "excludedStaleBookmakerCount": 68,
+      "providerIds": {
+        "dino": "857b70ddd24f497cd880f9df3a5f13fc"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "857b70ddd24f497cd880f9df3a5f13fc",
+          "homeTeam": "Alverca",
+          "awayTeam": "Moreirense",
+          "startTime": "2026-12-07T20:15:00Z"
+        }
+      },
+      "league": "portugal_primeira_liga",
+      "leagueTier": 1,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 227608098275652244,
+      "provider": "DinoMarkets",
+      "competition": "Serie B",
+      "kickoff": "2026-12-08T14:00:00Z",
+      "homeTeam": "Vicenza",
+      "awayTeam": "Mantova",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 1,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 1494.0,
+          "overroundPercent": 3.877,
+          "odds": {
+            "Home": 3.4,
+            "Draw": 3.55,
+            "Away": 2.16
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 1,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "insufficient",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 3.877,
+      "averageOdds": {
+        "Home": 3.4,
+        "Draw": 3.55,
+        "Away": 2.16
+      },
+      "fairOdds": {
+        "Home": 3.55,
+        "Draw": 3.7122,
+        "Away": 2.2275
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 28.169,
+        "Draw": 26.938,
+        "Away": 44.893
+      },
+      "excludedStaleBookmakerCount": 47,
+      "providerIds": {
+        "dino": "1ac7d159da2e8ac096403ea48d99ca54"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "1ac7d159da2e8ac096403ea48d99ca54",
+          "homeTeam": "Vicenza",
+          "awayTeam": "Mantova",
+          "startTime": "2026-12-08T14:00:00Z"
+        }
+      },
+      "league": "italy_serie_b",
+      "leagueTier": 2,
+      "gender": "male",
+      "competitionType": "domestic"
+    },
+    {
+      "fixtureId": 942517770868206762,
+      "provider": "DinoMarkets",
+      "competition": "Serie B",
+      "kickoff": "2026-12-08T16:15:00Z",
+      "homeTeam": "Ascoli",
+      "awayTeam": "Juve Stabia",
+      "marketId": 1,
+      "market": "Match Winner",
+      "bookmakerCount": 2,
+      "bookmakerEvidence": [
+        {
+          "identity": "id:matchbook",
+          "bookmakerId": "matchbook",
+          "bookmaker": "Matchbook",
+          "ageSec": 2428.0,
+          "overroundPercent": 3.56,
+          "odds": {
+            "Home": 1.78,
+            "Draw": 3.9,
+            "Away": 4.6
+          }
+        },
+        {
+          "identity": "id:sportingbet_de",
+          "bookmakerId": "sportingbet_de",
+          "bookmaker": "Sportingbet",
+          "ageSec": 2006.0,
+          "overroundPercent": 6.904,
+          "odds": {
+            "Home": 1.75,
+            "Draw": 3.75,
+            "Away": 4.33
+          }
+        }
+      ],
+      "staleBookmakerCount": 0,
+      "highOverroundBookmakerCount": 1,
+      "unknownFreshnessCount": 0,
+      "responseDelaySec": 0.0,
+      "freshnessStatus": "fresh",
+      "dataQuality": "limited",
+      "recommendationEligible": false,
+      "recommendationIneligibilityReasons": [
+        "fewer_than_4_fresh_bookmakers"
+      ],
+      "averageBookmakerOverroundPercent": 5.232,
+      "averageOdds": {
+        "Home": 1.765,
+        "Draw": 3.825,
+        "Away": 4.465
+      },
+      "fairOdds": {
+        "Home": 1.8301,
+        "Draw": 4.078,
+        "Away": 4.7995
+      },
+      "marketProbabilitiesPercent": {
+        "Home": 54.642,
+        "Draw": 24.522,
+        "Away": 20.836
+      },
+      "excludedStaleBookmakerCount": 46,
+      "providerIds": {
+        "dino": "4cd9d30b561b4b304506bfd04cdf46c4"
+      },
+      "binding": {
+        "status": "matched",
+        "matchReason": "single_provider_event_identity",
+        "dinoSnapshot": {
+          "provider": "DinoMarkets",
+          "fixtureId": "4cd9d30b561b4b304506bfd04cdf46c4",
+          "homeTeam": "Ascoli",
+          "awayTeam": "Juve Stabia",
+          "startTime": "2026-12-08T16:15:00Z"
+        }
+      },
+      "league": "italy_serie_b",
+      "leagueTier": 2,
       "gender": "male",
       "competitionType": "domestic"
     }
   ],
   "provider": "DinoMarkets",
-  "rawFixtureCount": 2,
+  "rawFixtureCount": 86,
   "bookmakerFreshnessPolicy": {
     "maxAgeSeconds": 3600,
-    "staleQuotesExcludedFromConsensus": 63,
+    "staleQuotesExcludedFromConsensus": 2106,
     "rawSnapshotPreservesExcludedQuotes": true,
     "unknownAgeQuotesRetainedAndBlocked": true
   },
   "sourceFreshness": {
-    "generatedAt": "2026-12-05T15:35:27+00:00",
+    "generatedAt": "2026-12-06T17:32:49+00:00",
     "sourceAgeSeconds": 0.0,
-    "processedAt": "2026-12-05T15:35:18Z",
+    "processedAt": "2026-12-06T17:32:42Z",
     "maxSourceAgeSeconds": 600
   },
   "providerRequestsMade": 0
