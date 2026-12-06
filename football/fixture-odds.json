@@ -1,0 +1,27 @@
+{
+  "feedType": "footiq-ai-fixture-odds-feed",
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T17:28:59.683269Z",
+  "fixturesGeneratedAt": "2026-12-06T06:36:08+00:00",
+  "oddsSnapshotAt": null,
+  "oddsGeneratedAt": "2026-12-05T15:35:18+00:00",
+  "devigMethod": "proportional",
+  "fixtureCount": 263,
+  "oddsFixtureCount": 0,
+  "boundCount": 0,
+  "unmatchedOddsCount": 0,
+  "rejectedCount": 0,
+  "fixtures": [],
+  "unmatchedOdds": [],
+  "rejectedBindings": [],
+  "aliasCandidates": [],
+  "label": "market_consensus_not_prediction",
+  "isModelPrediction": false,
+  "isBettingRecommendation": false,
+  "safety": {
+    "providerFixtureIdsCompared": false,
+    "reversedHomeAwayAutomaticallyMatched": false,
+    "ambiguousCandidatesAutomaticallyMatched": false,
+    "providerRequestsMade": 0
+  }
+}
