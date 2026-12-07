@@ -1,237 +1,102 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T17:33:06.762203Z",
+  "generatedAt": "2026-12-07T04:03:03.505014Z",
   "fixturesGeneratedAt": "2026-12-06T06:36:08+00:00",
   "oddsSnapshotAt": "2026-12-06T17:32:49+00:00",
   "oddsGeneratedAt": "2026-12-06T17:32:42+00:00",
   "devigMethod": "shin",
   "fixtureCount": 263,
   "oddsFixtureCount": 23,
-  "boundCount": 10,
-  "unmatchedOddsCount": 13,
+  "boundCount": 7,
+  "unmatchedOddsCount": 16,
   "rejectedCount": 0,
   "fixtures": [
     {
-      "dataSportsFixtureId": 662654,
-      "homeTeam": "FC Petrolul Ploiești",
-      "awayTeam": "Universitatea Craiova",
-      "kickoff": "2026-12-06T18:00:00.000Z",
+      "dataSportsFixtureId": 661764,
+      "homeTeam": "Kasımpaşa",
+      "awayTeam": "Göztepe",
+      "kickoff": "2026-12-07T17:00:00.000Z",
       "marketProbabilitiesPercent": {
-        "Home": 18.154,
-        "Draw": 24.729,
-        "Away": 57.116
+        "Home": 36.94,
+        "Draw": 27.518,
+        "Away": 35.542
       },
       "fairOdds": {
-        "Home": 5.5083,
-        "Draw": 4.0438,
-        "Away": 1.7508
+        "Home": 2.7071,
+        "Draw": 3.634,
+        "Away": 2.8136
       },
       "averageOdds": {
-        "Home": 4.9813,
-        "Draw": 3.7375,
-        "Away": 1.6751
+        "Home": 2.612,
+        "Draw": 3.476,
+        "Away": 2.712
       },
       "bestPrices": {
         "Home": {
-          "odds": 5.4,
+          "odds": 2.64,
           "bookmaker": "Pinnacle",
-          "ageSec": 1004.0
+          "ageSec": 1269.0
         },
         "Draw": {
-          "odds": 3.95,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1004.0
+          "odds": 3.5,
+          "bookmaker": "Matchbook",
+          "ageSec": 1484.0
         },
         "Away": {
-          "odds": 1.71,
-          "bookmaker": "Superbet RO",
-          "ageSec": 262.0
+          "odds": 2.74,
+          "bookmaker": "Pinnacle",
+          "ageSec": 1269.0
         }
       },
-      "bookmakerCount": 8,
+      "bookmakerCount": 5,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 6.611,
+      "averageBookmakerOverroundPercent": 3.932,
       "binding": {
         "reason": "exact_normalized_home_away_names_and_kickoff",
         "kickoffDifferenceSeconds": 0
       }
     },
     {
-      "dataSportsFixtureId": 669245,
-      "homeTeam": "Beitar Jerusalem",
-      "awayTeam": "Hapoel Be'er Sheva",
-      "kickoff": "2026-12-06T18:30:00.000Z",
+      "dataSportsFixtureId": 664662,
+      "homeTeam": "GFS Panetolikos",
+      "awayTeam": "APS Atromitos Athinon",
+      "kickoff": "2026-12-07T17:00:00.000Z",
       "marketProbabilitiesPercent": {
-        "Home": 40.327,
-        "Draw": 24.663,
-        "Away": 35.011
+        "Home": 27.089,
+        "Draw": 28.892,
+        "Away": 44.019
       },
       "fairOdds": {
-        "Home": 2.4798,
-        "Draw": 4.0547,
-        "Away": 2.8563
+        "Home": 3.6915,
+        "Draw": 3.4612,
+        "Away": 2.2717
       },
       "averageOdds": {
-        "Home": 2.3425,
-        "Draw": 3.735,
-        "Away": 2.6825
+        "Home": 3.4675,
+        "Draw": 3.2575,
+        "Away": 2.1725
       },
       "bestPrices": {
         "Home": {
-          "odds": 2.43,
+          "odds": 3.62,
           "bookmaker": "Pinnacle",
-          "ageSec": 3564.0
+          "ageSec": 1073.0
         },
         "Draw": {
-          "odds": 3.84,
+          "odds": 3.28,
           "bookmaker": "Pinnacle",
-          "ageSec": 3564.0
+          "ageSec": 1073.0
         },
         "Away": {
-          "odds": 2.75,
-          "bookmaker": "Fortuna Czechia",
-          "ageSec": 272.0
+          "odds": 2.22,
+          "bookmaker": "Matchbook",
+          "ageSec": 1914.0
         }
       },
       "bookmakerCount": 4,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 6.824,
-      "binding": {
-        "reason": "exact_normalized_home_away_names_and_kickoff",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 236770,
-      "homeTeam": "AC Milan",
-      "awayTeam": "Parma",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "marketProbabilitiesPercent": {
-        "Home": 76.049,
-        "Draw": 15.56,
-        "Away": 8.391
-      },
-      "fairOdds": {
-        "Home": 1.3149,
-        "Draw": 6.4268,
-        "Away": 11.9178
-      },
-      "averageOdds": {
-        "Home": 1.2797,
-        "Draw": 5.9005,
-        "Away": 10.5279
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.31,
-          "bookmaker": "Superbet GR",
-          "ageSec": 1347.0
-        },
-        "Draw": {
-          "odds": 6.4,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 883.0
-        },
-        "Away": {
-          "odds": 13.0,
-          "bookmaker": "Bet3000",
-          "ageSec": 1464.0
-        }
-      },
-      "bookmakerCount": 19,
-      "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.855,
-      "binding": {
-        "reason": "exact_normalized_home_away_names_and_kickoff",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 237164,
-      "homeTeam": "Atlético Madrid",
-      "awayTeam": "Real Betis",
-      "kickoff": "2026-12-06T20:00:00.000Z",
-      "marketProbabilitiesPercent": {
-        "Home": 64.195,
-        "Draw": 20.562,
-        "Away": 15.243
-      },
-      "fairOdds": {
-        "Home": 1.5577,
-        "Draw": 4.8634,
-        "Away": 6.5603
-      },
-      "averageOdds": {
-        "Home": 1.5117,
-        "Draw": 4.5445,
-        "Away": 6.0283
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.56,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 183.0
-        },
-        "Draw": {
-          "odds": 4.8,
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 737.0
-        },
-        "Away": {
-          "odds": 6.6,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 183.0
-        }
-      },
-      "bookmakerCount": 29,
-      "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.812,
-      "binding": {
-        "reason": "exact_normalized_home_away_names_and_kickoff",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 1314712,
-      "homeTeam": "O'Higgins",
-      "awayTeam": "Coquimbo Unido",
-      "kickoff": "2026-12-06T21:00:00.000Z",
-      "marketProbabilitiesPercent": {
-        "Home": 54.147,
-        "Draw": 24.423,
-        "Away": 21.43
-      },
-      "fairOdds": {
-        "Home": 1.8468,
-        "Draw": 4.0945,
-        "Away": 4.6664
-      },
-      "averageOdds": {
-        "Home": 1.7567,
-        "Draw": 3.75,
-        "Away": 4.2333
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.77,
-          "bookmaker": "Superbet GR",
-          "ageSec": 41.0
-        },
-        "Draw": {
-          "odds": 3.8,
-          "bookmaker": "bwin",
-          "ageSec": 3095.0
-        },
-        "Away": {
-          "odds": 4.3,
-          "bookmaker": "Superbet GR",
-          "ageSec": 41.0
-        }
-      },
-      "bookmakerCount": 3,
-      "dataQuality": "limited",
-      "averageBookmakerOverroundPercent": 7.229,
+      "averageBookmakerOverroundPercent": 5.61,
       "binding": {
         "reason": "exact_normalized_home_away_names_and_kickoff",
         "kickoffDifferenceSeconds": 0
@@ -471,6 +336,12 @@
       "competition": "Primeira Liga"
     },
     {
+      "homeTeam": "Petrolul Ploiesti",
+      "awayTeam": "Universitatea Craiova",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "competition": "Romanian Liga 1"
+    },
+    {
       "homeTeam": "Budapest Honved",
       "awayTeam": "Ferencvaros",
       "kickoff": "2026-12-06T18:00:00Z",
@@ -495,10 +366,28 @@
       "competition": "Norwegian Eliteserien"
     },
     {
+      "homeTeam": "Beitar Jerusalem",
+      "awayTeam": "Hapoel Be'er Sheva",
+      "kickoff": "2026-12-06T18:30:00Z",
+      "competition": "Israeli Premier League"
+    },
+    {
+      "homeTeam": "AC Milan",
+      "awayTeam": "Parma",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "competition": "Serie A"
+    },
+    {
       "homeTeam": "Marseille",
       "awayTeam": "Nice",
       "kickoff": "2026-12-06T19:45:00Z",
       "competition": "Ligue 1"
+    },
+    {
+      "homeTeam": "Atletico Madrid",
+      "awayTeam": "Real Betis",
+      "kickoff": "2026-12-06T20:00:00Z",
+      "competition": "La Liga"
     },
     {
       "homeTeam": "FC Dallas",
@@ -513,22 +402,16 @@
       "competition": "Primeira Liga"
     },
     {
+      "homeTeam": "O'Higgins",
+      "awayTeam": "Coquimbo Unido",
+      "kickoff": "2026-12-06T21:00:00Z",
+      "competition": "Chilean Primera Division"
+    },
+    {
       "homeTeam": "Vancouver Whitecaps",
       "awayTeam": "San Jose Earthquakes",
       "kickoff": "2026-12-06T23:30:00Z",
       "competition": "Major League Soccer"
-    },
-    {
-      "homeTeam": "Panetolikos",
-      "awayTeam": "Atromitos",
-      "kickoff": "2026-12-07T17:00:00Z",
-      "competition": "Greek Super League"
-    },
-    {
-      "homeTeam": "Kasimpasa",
-      "awayTeam": "Goztepe",
-      "kickoff": "2026-12-07T17:00:00Z",
-      "competition": "Turkish Super Lig"
     },
     {
       "homeTeam": "Al Sadd",
@@ -544,23 +427,7 @@
     }
   ],
   "rejectedBindings": [],
-  "aliasCandidates": [
-    {
-      "side": "awayTeam",
-      "dataSportsAPI": "OGC Nice",
-      "oddsbunch": "Nice"
-    },
-    {
-      "side": "awayTeam",
-      "dataSportsAPI": "Académico Viseu FC",
-      "oddsbunch": "Académico de Viseu"
-    },
-    {
-      "side": "homeTeam",
-      "dataSportsAPI": "Kasımpaşa",
-      "oddsbunch": "Kasimpasa"
-    }
-  ],
+  "aliasCandidates": [],
   "label": "market_consensus_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
