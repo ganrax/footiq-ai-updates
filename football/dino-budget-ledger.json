@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
+  "monthlyCredits": 2500,
   "periodStart": "2026-12-01T00:00:00+00:00",
   "periodEnd": "2027-01-01T00:00:00+00:00",
-  "remainingEstimate": 994.0,
-  "lastConfirmedAt": "2026-12-06T17:32:49+00:00",
+  "remainingEstimate": 2500.0,
+  "lastConfirmedAt": null,
   "lastRunAt": null,
   "runsByDay": {},
   "blockedReason": null,
   "pendingReservations": 0,
-  "baselineAt": "2026-12-11T19:35:27.088106+00:00",
-  "baselineRemaining": 994.0
+  "baselineAt": "2026-12-12T18:16:32.689334+00:00",
+  "baselineRemaining": 2500.0
 }
