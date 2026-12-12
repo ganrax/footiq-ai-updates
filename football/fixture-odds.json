@@ -1,165 +1,162 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T12:03:58.199931Z",
-  "fixturesGeneratedAt": "2026-12-06T06:36:08+00:00",
-  "fixturesProvider": "DataSportsAPI",
-  "oddsSnapshotAt": "2026-12-06T17:32:49+00:00",
-  "oddsGeneratedAt": "2026-12-06T17:32:42+00:00",
+  "generatedAt": "2026-12-12T18:26:00.288407Z",
+  "fixturesGeneratedAt": "2026-12-12T10:13:31+00:00",
+  "fixturesProvider": "DinoMarkets",
+  "oddsSnapshotAt": "2026-12-12T18:25:59+00:00",
+  "oddsGeneratedAt": "2026-12-12T18:25:58+00:00",
   "devigMethod": "shin",
-  "fixtureCount": 263,
-  "oddsFixtureCount": 23,
-  "boundCount": 0,
-  "unmatchedOddsCount": 23,
+  "fixtureCount": 60,
+  "oddsFixtureCount": 3,
+  "boundCount": 3,
+  "unmatchedOddsCount": 0,
   "rejectedCount": 0,
-  "fixtures": [],
-  "unmatchedOdds": [
+  "fixtures": [
     {
-      "homeTeam": "Estoril",
-      "awayTeam": "Vitória Guimarães",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "competition": "Primeira Liga"
+      "dataSportsFixtureId": 695385764826969686,
+      "homeTeam": "Arsenal",
+      "awayTeam": "AFC Bournemouth",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 60.29,
+        "Draw": 23.235,
+        "Away": 16.475
+      },
+      "fairOdds": {
+        "Home": 1.6586,
+        "Draw": 4.3039,
+        "Away": 6.0697
+      },
+      "averageOdds": {
+        "Home": 1.6149,
+        "Draw": 4.0829,
+        "Away": 5.6629
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.64,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1170.0
+        },
+        "Draw": {
+          "odds": 4.2,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1170.0
+        },
+        "Away": {
+          "odds": 5.8,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1170.0
+        }
+      },
+      "bookmakerCount": 17,
+      "dataQuality": "adequate",
+      "averageBookmakerOverroundPercent": 4.101,
+      "binding": {
+        "reason": "same_provider_fixture_id",
+        "kickoffDifferenceSeconds": 0
+      }
     },
     {
-      "homeTeam": "Petrolul Ploiesti",
-      "awayTeam": "Universitatea Craiova",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "competition": "Romanian Liga 1"
+      "dataSportsFixtureId": 765190188950814462,
+      "homeTeam": "Brighton and Hove Albion",
+      "awayTeam": "Everton",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 56.11,
+        "Draw": 24.335,
+        "Away": 19.555
+      },
+      "fairOdds": {
+        "Home": 1.7822,
+        "Draw": 4.1093,
+        "Away": 5.1139
+      },
+      "averageOdds": {
+        "Home": 1.78,
+        "Draw": 4.1,
+        "Away": 5.1
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.78,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3430.0
+        },
+        "Draw": {
+          "odds": 4.1,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3430.0
+        },
+        "Away": {
+          "odds": 5.1,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3430.0
+        }
+      },
+      "bookmakerCount": 2,
+      "dataQuality": "limited",
+      "averageBookmakerOverroundPercent": 0.178,
+      "binding": {
+        "reason": "same_provider_fixture_id",
+        "kickoffDifferenceSeconds": 0
+      }
     },
     {
-      "homeTeam": "Budapest Honved",
-      "awayTeam": "Ferencvaros",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "competition": "Hungarian NB I"
-    },
-    {
-      "homeTeam": "Torreense",
-      "awayTeam": "Sporting CP B",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "competition": "Liga Portugal 2"
-    },
-    {
-      "homeTeam": "Benfica B",
-      "awayTeam": "Lusitania",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "competition": "Liga Portugal 2"
-    },
-    {
-      "homeTeam": "Hamarkameratene",
-      "awayTeam": "Sandefjord",
-      "kickoff": "2026-12-06T18:15:00Z",
-      "competition": "Norwegian Eliteserien"
-    },
-    {
-      "homeTeam": "Beitar Jerusalem",
-      "awayTeam": "Hapoel Be'er Sheva",
-      "kickoff": "2026-12-06T18:30:00Z",
-      "competition": "Israeli Premier League"
-    },
-    {
-      "homeTeam": "AC Milan",
-      "awayTeam": "Parma",
-      "kickoff": "2026-12-06T19:45:00Z",
-      "competition": "Serie A"
-    },
-    {
-      "homeTeam": "Marseille",
-      "awayTeam": "Nice",
-      "kickoff": "2026-12-06T19:45:00Z",
-      "competition": "Ligue 1"
-    },
-    {
-      "homeTeam": "Atletico Madrid",
-      "awayTeam": "Real Betis",
-      "kickoff": "2026-12-06T20:00:00Z",
-      "competition": "La Liga"
-    },
-    {
-      "homeTeam": "FC Dallas",
-      "awayTeam": "St. Louis City SC",
-      "kickoff": "2026-12-06T20:30:00Z",
-      "competition": "Major League Soccer"
-    },
-    {
-      "homeTeam": "Famalicão",
-      "awayTeam": "Académico de Viseu",
-      "kickoff": "2026-12-06T20:30:00Z",
-      "competition": "Primeira Liga"
-    },
-    {
-      "homeTeam": "O'Higgins",
-      "awayTeam": "Coquimbo Unido",
-      "kickoff": "2026-12-06T21:00:00Z",
-      "competition": "Chilean Primera Division"
-    },
-    {
-      "homeTeam": "Vancouver Whitecaps",
-      "awayTeam": "San Jose Earthquakes",
-      "kickoff": "2026-12-06T23:30:00Z",
-      "competition": "Major League Soccer"
-    },
-    {
-      "homeTeam": "Panetolikos",
-      "awayTeam": "Atromitos",
-      "kickoff": "2026-12-07T17:00:00Z",
-      "competition": "Greek Super League"
-    },
-    {
-      "homeTeam": "Kasimpasa",
-      "awayTeam": "Goztepe",
-      "kickoff": "2026-12-07T17:00:00Z",
-      "competition": "Turkish Super Lig"
-    },
-    {
-      "homeTeam": "Córdoba",
-      "awayTeam": "Las Palmas",
-      "kickoff": "2026-12-07T17:30:00Z",
-      "competition": "La Liga 2"
-    },
-    {
-      "homeTeam": "Venezia",
-      "awayTeam": "Sassuolo",
-      "kickoff": "2026-12-07T17:30:00Z",
-      "competition": "Serie A"
-    },
-    {
-      "homeTeam": "Al Sadd",
-      "awayTeam": "Air Force Club",
-      "kickoff": "2026-12-07T18:15:00Z",
-      "competition": "AFC Champions League Elite"
-    },
-    {
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Cagliari",
-      "kickoff": "2026-12-07T19:45:00Z",
-      "competition": "Serie A"
-    },
-    {
-      "homeTeam": "Sevilla",
-      "awayTeam": "Malaga",
-      "kickoff": "2026-12-07T20:00:00Z",
-      "competition": "La Liga"
-    },
-    {
-      "homeTeam": "Alverca",
-      "awayTeam": "Moreirense",
-      "kickoff": "2026-12-07T20:15:00Z",
-      "competition": "Primeira Liga"
-    },
-    {
-      "homeTeam": "Ascoli",
-      "awayTeam": "Juve Stabia",
-      "kickoff": "2026-12-08T16:15:00Z",
-      "competition": "Serie B"
+      "dataSportsFixtureId": 1047128954180003803,
+      "homeTeam": "Sunderland",
+      "awayTeam": "Nottingham Forest",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 25.033,
+        "Draw": 30.357,
+        "Away": 44.61
+      },
+      "fairOdds": {
+        "Home": 3.9947,
+        "Draw": 3.2942,
+        "Away": 2.2416
+      },
+      "averageOdds": {
+        "Home": 3.8625,
+        "Draw": 3.2,
+        "Away": 2.1925
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 4.0,
+          "bookmaker": "Matchbook",
+          "ageSec": 1595.0
+        },
+        "Draw": {
+          "odds": 3.3,
+          "bookmaker": "Matchbook",
+          "ageSec": 1595.0
+        },
+        "Away": {
+          "odds": 2.22,
+          "bookmaker": "Matchbook",
+          "ageSec": 1595.0
+        }
+      },
+      "bookmakerCount": 4,
+      "dataQuality": "adequate",
+      "averageBookmakerOverroundPercent": 2.785,
+      "binding": {
+        "reason": "same_provider_fixture_id",
+        "kickoffDifferenceSeconds": 0
+      }
     }
   ],
+  "unmatchedOdds": [],
   "rejectedBindings": [],
   "aliasCandidates": [],
   "label": "market_consensus_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
   "safety": {
-    "providerFixtureIdsCompared": false,
+    "providerFixtureIdsCompared": true,
     "reversedHomeAwayAutomaticallyMatched": false,
     "ambiguousCandidatesAutomaticallyMatched": false,
     "providerRequestsMade": 0

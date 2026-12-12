@@ -3,1263 +3,195 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-06T17:32:42+00:00",
+  "generatedAt": "2026-12-12T18:25:58+00:00",
   "status": "ready",
-  "candidateCount": 10,
-  "eligibleCandidateCount": 18,
-  "rawFixtureCount": 86,
-  "consensusFixtureCount": 35,
-  "freshBookmakerGatePassCount": 18,
-  "excludedStaleBookmakerQuoteCount": 2106,
+  "candidateCount": 2,
+  "eligibleCandidateCount": 2,
+  "rawFixtureCount": 3,
+  "consensusFixtureCount": 3,
+  "freshBookmakerGatePassCount": 2,
+  "excludedStaleBookmakerQuoteCount": 188,
   "bookmakerMaxAgeSeconds": 3600,
   "candidates": [
     {
-      "fixtureId": 383260757884889588,
-      "providerFixtureId": "a051d26952bf0d758eeb5412c0c70be2",
-      "competition": "Serie A",
-      "kickoff": "2026-12-06T19:45:00Z",
-      "homeTeam": "AC Milan",
-      "awayTeam": "Parma",
+      "fixtureId": 695385764826969686,
+      "providerFixtureId": "2ed175317021bf1ff0e524d510272710",
+      "competition": "Premier League",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "homeTeam": "Arsenal",
+      "awayTeam": "AFC Bournemouth",
       "selection": "Home",
-      "marketProbabilityPercent": 76.049,
-      "averageOdds": 1.2797,
-      "marketFairOdds": 1.3149,
-      "bookmakerCount": 19,
-      "averageBookmakerOverroundPercent": 4.855,
+      "marketProbabilityPercent": 60.29,
+      "averageOdds": 1.6149,
+      "marketFairOdds": 1.6586,
+      "bookmakerCount": 17,
+      "averageBookmakerOverroundPercent": 4.101,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
     {
-      "fixtureId": 388948459377379868,
-      "providerFixtureId": "58764cb8df3a23f5e4348509be20c95f",
-      "competition": "AFC Champions League Elite",
-      "kickoff": "2026-12-07T18:15:00Z",
-      "homeTeam": "Al Sadd",
-      "awayTeam": "Air Force Club",
-      "selection": "Home",
-      "marketProbabilityPercent": 70.162,
-      "averageOdds": 1.3625,
-      "marketFairOdds": 1.4253,
-      "bookmakerCount": 4,
-      "averageBookmakerOverroundPercent": 7.635,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 726714065614007673,
-      "providerFixtureId": "9468712f744eeba1ca1f5bf00d0d53ca",
-      "competition": "Major League Soccer",
-      "kickoff": "2026-12-06T23:30:00Z",
-      "homeTeam": "Vancouver Whitecaps",
-      "awayTeam": "San Jose Earthquakes",
-      "selection": "Home",
-      "marketProbabilityPercent": 69.722,
-      "averageOdds": 1.4055,
-      "marketFairOdds": 1.4343,
-      "bookmakerCount": 4,
-      "averageBookmakerOverroundPercent": 3.381,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 471179065761301702,
-      "providerFixtureId": "2c8e8695a203825db84e78fc422c30a8",
-      "competition": "La Liga",
-      "kickoff": "2026-12-06T20:00:00Z",
-      "homeTeam": "Atletico Madrid",
-      "awayTeam": "Real Betis",
-      "selection": "Home",
-      "marketProbabilityPercent": 64.195,
-      "averageOdds": 1.5117,
-      "marketFairOdds": 1.5577,
-      "bookmakerCount": 29,
-      "averageBookmakerOverroundPercent": 4.812,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 102557316070760486,
-      "providerFixtureId": "dca64fbca335c1a6be2616ccc9bd157b",
-      "competition": "Serie A",
-      "kickoff": "2026-12-07T19:45:00Z",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Cagliari",
-      "selection": "Home",
-      "marketProbabilityPercent": 57.954,
-      "averageOdds": 1.665,
-      "marketFairOdds": 1.7255,
-      "bookmakerCount": 16,
-      "averageBookmakerOverroundPercent": 5.404,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 308325134974026177,
-      "providerFixtureId": "43fda5ed967ac6d166cdf39e268d1938",
-      "competition": "Romanian Liga 1",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "homeTeam": "Petrolul Ploiesti",
-      "awayTeam": "Universitatea Craiova",
+      "fixtureId": 1047128954180003803,
+      "providerFixtureId": "1665e8f27e16d2b70fcdeaad688cf3c2",
+      "competition": "Premier League",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Nottingham Forest",
       "selection": "Away",
-      "marketProbabilityPercent": 57.116,
-      "averageOdds": 1.6751,
-      "marketFairOdds": 1.7508,
-      "bookmakerCount": 8,
-      "averageBookmakerOverroundPercent": 6.611,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 480022699670085915,
-      "providerFixtureId": "36f881fa4eacb0a1ec07a7d4ece73a1b",
-      "competition": "La Liga 2",
-      "kickoff": "2026-12-07T17:30:00Z",
-      "homeTeam": "Córdoba",
-      "awayTeam": "Las Palmas",
-      "selection": "Home",
-      "marketProbabilityPercent": 53.613,
-      "averageOdds": 1.802,
-      "marketFairOdds": 1.8652,
-      "bookmakerCount": 5,
-      "averageBookmakerOverroundPercent": 4.91,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 20781925331112959,
-      "providerFixtureId": "7795976ceeb156b9e896e77099f21fd2",
-      "competition": "Major League Soccer",
-      "kickoff": "2026-12-06T20:30:00Z",
-      "homeTeam": "FC Dallas",
-      "awayTeam": "St. Louis City SC",
-      "selection": "Home",
-      "marketProbabilityPercent": 49.012,
-      "averageOdds": 1.988,
-      "marketFairOdds": 2.0403,
-      "bookmakerCount": 5,
-      "averageBookmakerOverroundPercent": 3.504,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 488755096763663969,
-      "providerFixtureId": "f52b23077d1d3a5e9a65b75fbfdacf1e",
-      "competition": "Ligue 1",
-      "kickoff": "2026-12-06T19:45:00Z",
-      "homeTeam": "Marseille",
-      "awayTeam": "Nice",
-      "selection": "Home",
-      "marketProbabilityPercent": 47.466,
-      "averageOdds": 2.0278,
-      "marketFairOdds": 2.1068,
-      "bookmakerCount": 32,
-      "averageBookmakerOverroundPercent": 5.084,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 431171332814508945,
-      "providerFixtureId": "aba661b0c602a3553427ec30795e9166",
-      "competition": "Primeira Liga",
-      "kickoff": "2026-12-06T20:30:00Z",
-      "homeTeam": "Famalicão",
-      "awayTeam": "Académico de Viseu",
-      "selection": "Home",
-      "marketProbabilityPercent": 44.73,
-      "averageOdds": 2.1788,
-      "marketFairOdds": 2.2356,
-      "bookmakerCount": 34,
-      "averageBookmakerOverroundPercent": 3.248,
+      "marketProbabilityPercent": 44.61,
+      "averageOdds": 2.1925,
+      "marketFairOdds": 2.2416,
+      "bookmakerCount": 4,
+      "averageBookmakerOverroundPercent": 2.785,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
   ],
   "fixtures": [
     {
-      "fixtureId": 154253963535870447,
-      "providerFixtureId": "5d1717e0035ae53766dd8f83bcb779aa",
-      "competition": "Primeira Liga",
+      "fixtureId": 695385764826969686,
+      "providerFixtureId": "2ed175317021bf1ff0e524d510272710",
+      "competition": "Premier League",
       "leagueTier": 1,
       "gender": "male",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "homeTeam": "Estoril",
-      "awayTeam": "Vitória Guimarães",
-      "bookmakerCount": 21,
+      "kickoff": "2026-12-13T14:00:00Z",
+      "homeTeam": "Arsenal",
+      "awayTeam": "AFC Bournemouth",
+      "bookmakerCount": 17,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 33.263,
-        "Draw": 27.471,
-        "Away": 39.266
+        "Home": 60.29,
+        "Draw": 23.235,
+        "Away": 16.475
       },
       "fairOdds": {
-        "Home": 3.0063,
-        "Draw": 3.6403,
-        "Away": 2.5467
+        "Home": 1.6586,
+        "Draw": 4.3039,
+        "Away": 6.0697
       },
       "averageOdds": {
-        "Home": 2.8533,
-        "Draw": 3.4267,
-        "Away": 2.4329
+        "Home": 1.6149,
+        "Draw": 4.0829,
+        "Away": 5.6629
       },
       "bestPrices": {
         "Home": {
-          "odds": 2.96,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 214.0
-        },
-        "Draw": {
-          "odds": 3.6,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 214.0
-        },
-        "Away": {
-          "odds": 2.58,
-          "bookmaker": "Pinnacle",
-          "ageSec": 741.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 5.409,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 308325134974026177,
-      "providerFixtureId": "43fda5ed967ac6d166cdf39e268d1938",
-      "competition": "Romanian Liga 1",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "homeTeam": "Petrolul Ploiesti",
-      "awayTeam": "Universitatea Craiova",
-      "bookmakerCount": 8,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 18.154,
-        "Draw": 24.729,
-        "Away": 57.116
-      },
-      "fairOdds": {
-        "Home": 5.5083,
-        "Draw": 4.0438,
-        "Away": 1.7508
-      },
-      "averageOdds": {
-        "Home": 4.9813,
-        "Draw": 3.7375,
-        "Away": 1.6751
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 5.4,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1004.0
-        },
-        "Draw": {
-          "odds": 3.95,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1004.0
-        },
-        "Away": {
-          "odds": 1.71,
-          "bookmaker": "Superbet RO",
-          "ageSec": 262.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 6.611,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 536085732194397813,
-      "providerFixtureId": "492be75698f35188fb1b1d0679b310ec",
-      "competition": "Hungarian NB I",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "homeTeam": "Budapest Honved",
-      "awayTeam": "Ferencvaros",
-      "bookmakerCount": 2,
-      "dataQuality": "limited",
-      "marketProbabilitiesPercent": {
-        "Home": 13.027,
-        "Draw": 18.394,
-        "Away": 68.579
-      },
-      "fairOdds": {
-        "Home": 7.6764,
-        "Draw": 5.4365,
-        "Away": 1.4582
-      },
-      "averageOdds": {
-        "Home": 6.74,
-        "Draw": 4.925,
-        "Away": 1.4025
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 6.98,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1788.0
-        },
-        "Draw": {
-          "odds": 5.1,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1788.0
-        },
-        "Away": {
-          "odds": 1.405,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1788.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 6.487,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 886961126080688468,
-      "providerFixtureId": "6b3d2c9066df2296959e1eb6c58550ea",
-      "competition": "Liga Portugal 2",
-      "leagueTier": 2,
-      "gender": "male",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "homeTeam": "Torreense",
-      "awayTeam": "Sporting CP B",
-      "bookmakerCount": 6,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 38.501,
-        "Draw": 28.244,
-        "Away": 33.255
-      },
-      "fairOdds": {
-        "Home": 2.5973,
-        "Draw": 3.5406,
-        "Away": 3.0071
-      },
-      "averageOdds": {
-        "Home": 2.4483,
-        "Draw": 3.2883,
-        "Away": 2.8167
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.47,
-          "bookmaker": "Pinnacle",
-          "ageSec": 597.0
-        },
-        "Draw": {
-          "odds": 3.36,
-          "bookmaker": "Pinnacle",
-          "ageSec": 597.0
-        },
-        "Away": {
-          "odds": 2.92,
-          "bookmaker": "Pinnacle",
-          "ageSec": 597.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 6.773,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 1091334084246073971,
-      "providerFixtureId": "e3f6767277d3bc83b121aaa93f82d572",
-      "competition": "Liga Portugal 2",
-      "leagueTier": 2,
-      "gender": "male",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "homeTeam": "Benfica B",
-      "awayTeam": "Lusitania",
-      "bookmakerCount": 5,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 39.402,
-        "Draw": 27.803,
-        "Away": 32.795
-      },
-      "fairOdds": {
-        "Home": 2.5379,
-        "Draw": 3.5968,
-        "Away": 3.0493
-      },
-      "averageOdds": {
-        "Home": 2.386,
-        "Draw": 3.322,
-        "Away": 2.842
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.4,
-          "bookmaker": "Superbet GR",
-          "ageSec": 2472.0
-        },
-        "Draw": {
-          "odds": 3.35,
-          "bookmaker": "TonyBet",
-          "ageSec": 2432.0
-        },
-        "Away": {
-          "odds": 2.85,
-          "bookmaker": "Superbet GR",
-          "ageSec": 2472.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 7.203,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 592241911495609027,
-      "providerFixtureId": "d095bde0fb7d2f99122bfbba8f74e79b",
-      "competition": "Norwegian Eliteserien",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T18:15:00Z",
-      "homeTeam": "Hamarkameratene",
-      "awayTeam": "Sandefjord",
-      "bookmakerCount": 43,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 32.7,
-        "Draw": 28.273,
-        "Away": 39.027
-      },
-      "fairOdds": {
-        "Home": 3.0581,
-        "Draw": 3.5369,
-        "Away": 2.5624
-      },
-      "averageOdds": {
-        "Home": 2.8974,
-        "Draw": 3.331,
-        "Away": 2.4436
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 3.0,
-          "bookmaker": "Matchbook",
-          "ageSec": 356.0
-        },
-        "Draw": {
-          "odds": 3.5,
-          "bookmaker": "Matchbook",
-          "ageSec": 356.0
-        },
-        "Away": {
-          "odds": 2.54,
-          "bookmaker": "Matchbook",
-          "ageSec": 356.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 5.498,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 1010096957316701395,
-      "providerFixtureId": "a6ea1dc6765053195c6c77f6432dbdf3",
-      "competition": "Israeli Premier League",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T18:30:00Z",
-      "homeTeam": "Beitar Jerusalem",
-      "awayTeam": "Hapoel Be'er Sheva",
-      "bookmakerCount": 4,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 40.327,
-        "Draw": 24.663,
-        "Away": 35.011
-      },
-      "fairOdds": {
-        "Home": 2.4798,
-        "Draw": 4.0547,
-        "Away": 2.8563
-      },
-      "averageOdds": {
-        "Home": 2.3425,
-        "Draw": 3.735,
-        "Away": 2.6825
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.43,
-          "bookmaker": "Pinnacle",
-          "ageSec": 3564.0
-        },
-        "Draw": {
-          "odds": 3.84,
-          "bookmaker": "Pinnacle",
-          "ageSec": 3564.0
-        },
-        "Away": {
-          "odds": 2.75,
-          "bookmaker": "Fortuna Czechia",
-          "ageSec": 272.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 6.824,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 383260757884889588,
-      "providerFixtureId": "a051d26952bf0d758eeb5412c0c70be2",
-      "competition": "Serie A",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T19:45:00Z",
-      "homeTeam": "AC Milan",
-      "awayTeam": "Parma",
-      "bookmakerCount": 19,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 76.049,
-        "Draw": 15.56,
-        "Away": 8.391
-      },
-      "fairOdds": {
-        "Home": 1.3149,
-        "Draw": 6.4268,
-        "Away": 11.9178
-      },
-      "averageOdds": {
-        "Home": 1.2797,
-        "Draw": 5.9005,
-        "Away": 10.5279
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.31,
-          "bookmaker": "Superbet GR",
-          "ageSec": 1347.0
-        },
-        "Draw": {
-          "odds": 6.4,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 883.0
-        },
-        "Away": {
-          "odds": 13.0,
-          "bookmaker": "Bet3000",
-          "ageSec": 1464.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 4.855,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 488755096763663969,
-      "providerFixtureId": "f52b23077d1d3a5e9a65b75fbfdacf1e",
-      "competition": "Ligue 1",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T19:45:00Z",
-      "homeTeam": "Marseille",
-      "awayTeam": "Nice",
-      "bookmakerCount": 32,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 47.466,
-        "Draw": 25.916,
-        "Away": 26.618
-      },
-      "fairOdds": {
-        "Home": 2.1068,
-        "Draw": 3.8586,
-        "Away": 3.7568
-      },
-      "averageOdds": {
-        "Home": 2.0278,
-        "Draw": 3.6366,
-        "Away": 3.5453
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.12,
-          "bookmaker": "MaxBet",
-          "ageSec": 941.0
-        },
-        "Draw": {
-          "odds": 3.8,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 334.0
-        },
-        "Away": {
-          "odds": 3.8,
-          "bookmaker": "Matchbook",
-          "ageSec": 464.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 5.084,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 471179065761301702,
-      "providerFixtureId": "2c8e8695a203825db84e78fc422c30a8",
-      "competition": "La Liga",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T20:00:00Z",
-      "homeTeam": "Atletico Madrid",
-      "awayTeam": "Real Betis",
-      "bookmakerCount": 29,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 64.195,
-        "Draw": 20.562,
-        "Away": 15.243
-      },
-      "fairOdds": {
-        "Home": 1.5577,
-        "Draw": 4.8634,
-        "Away": 6.5603
-      },
-      "averageOdds": {
-        "Home": 1.5117,
-        "Draw": 4.5445,
-        "Away": 6.0283
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.56,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 183.0
-        },
-        "Draw": {
-          "odds": 4.8,
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 737.0
-        },
-        "Away": {
-          "odds": 6.6,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 183.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 4.812,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 20781925331112959,
-      "providerFixtureId": "7795976ceeb156b9e896e77099f21fd2",
-      "competition": "Major League Soccer",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T20:30:00Z",
-      "homeTeam": "FC Dallas",
-      "awayTeam": "St. Louis City SC",
-      "bookmakerCount": 5,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 49.012,
-        "Draw": 26.646,
-        "Away": 24.341
-      },
-      "fairOdds": {
-        "Home": 2.0403,
-        "Draw": 3.7529,
-        "Away": 4.1082
-      },
-      "averageOdds": {
-        "Home": 1.988,
-        "Draw": 3.604,
-        "Away": 3.94
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.02,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 92.0
-        },
-        "Draw": {
-          "odds": 3.7,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 92.0
-        },
-        "Away": {
-          "odds": 4.1,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 92.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 3.504,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 431171332814508945,
-      "providerFixtureId": "aba661b0c602a3553427ec30795e9166",
-      "competition": "Primeira Liga",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T20:30:00Z",
-      "homeTeam": "Famalicão",
-      "awayTeam": "Académico de Viseu",
-      "bookmakerCount": 34,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 44.73,
-        "Draw": 28.49,
-        "Away": 26.78
-      },
-      "fairOdds": {
-        "Home": 2.2356,
-        "Draw": 3.51,
-        "Away": 3.7341
-      },
-      "averageOdds": {
-        "Home": 2.1788,
-        "Draw": 3.3887,
-        "Away": 3.5984
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.26,
-          "bookmaker": "Matchbook",
-          "ageSec": 2016.0
-        },
-        "Draw": {
-          "odds": 3.435,
-          "bookmaker": "1xBit",
-          "ageSec": 2084.0
-        },
-        "Away": {
-          "odds": 3.9,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 55.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 3.248,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 432082625221058189,
-      "providerFixtureId": "9df25f501f4c24e57a277f3ab3e83db1",
-      "competition": "Chilean Primera Division",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T21:00:00Z",
-      "homeTeam": "O'Higgins",
-      "awayTeam": "Coquimbo Unido",
-      "bookmakerCount": 3,
-      "dataQuality": "limited",
-      "marketProbabilitiesPercent": {
-        "Home": 54.147,
-        "Draw": 24.423,
-        "Away": 21.43
-      },
-      "fairOdds": {
-        "Home": 1.8468,
-        "Draw": 4.0945,
-        "Away": 4.6664
-      },
-      "averageOdds": {
-        "Home": 1.7567,
-        "Draw": 3.75,
-        "Away": 4.2333
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.77,
-          "bookmaker": "Superbet GR",
-          "ageSec": 41.0
-        },
-        "Draw": {
-          "odds": 3.8,
-          "bookmaker": "bwin",
-          "ageSec": 3095.0
-        },
-        "Away": {
-          "odds": 4.3,
-          "bookmaker": "Superbet GR",
-          "ageSec": 41.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 7.229,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 726714065614007673,
-      "providerFixtureId": "9468712f744eeba1ca1f5bf00d0d53ca",
-      "competition": "Major League Soccer",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-06T23:30:00Z",
-      "homeTeam": "Vancouver Whitecaps",
-      "awayTeam": "San Jose Earthquakes",
-      "bookmakerCount": 4,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 69.722,
-        "Draw": 17.915,
-        "Away": 12.362
-      },
-      "fairOdds": {
-        "Home": 1.4343,
-        "Draw": 5.5818,
-        "Away": 8.0891
-      },
-      "averageOdds": {
-        "Home": 1.4055,
-        "Draw": 5.3025,
-        "Away": 7.545
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.41,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 486.0
-        },
-        "Draw": {
-          "odds": 5.5,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 486.0
-        },
-        "Away": {
-          "odds": 8.2,
-          "bookmaker": "Matchbook",
-          "ageSec": 596.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 3.381,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 732544762025693795,
-      "providerFixtureId": "26ed278277641b4d6d505f3d900fa667",
-      "competition": "Greek Super League",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-07T17:00:00Z",
-      "homeTeam": "Panetolikos",
-      "awayTeam": "Atromitos",
-      "bookmakerCount": 4,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 27.089,
-        "Draw": 28.892,
-        "Away": 44.019
-      },
-      "fairOdds": {
-        "Home": 3.6915,
-        "Draw": 3.4612,
-        "Away": 2.2717
-      },
-      "averageOdds": {
-        "Home": 3.4675,
-        "Draw": 3.2575,
-        "Away": 2.1725
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 3.62,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1073.0
-        },
-        "Draw": {
-          "odds": 3.28,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1073.0
-        },
-        "Away": {
-          "odds": 2.22,
-          "bookmaker": "Matchbook",
-          "ageSec": 1914.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 5.61,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 1041992223849209058,
-      "providerFixtureId": "219b91af022c3cc6c461878f49be3456",
-      "competition": "Turkish Super Lig",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-07T17:00:00Z",
-      "homeTeam": "Kasimpasa",
-      "awayTeam": "Goztepe",
-      "bookmakerCount": 5,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 36.94,
-        "Draw": 27.518,
-        "Away": 35.542
-      },
-      "fairOdds": {
-        "Home": 2.7071,
-        "Draw": 3.634,
-        "Away": 2.8136
-      },
-      "averageOdds": {
-        "Home": 2.612,
-        "Draw": 3.476,
-        "Away": 2.712
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.64,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1269.0
-        },
-        "Draw": {
-          "odds": 3.5,
-          "bookmaker": "Matchbook",
-          "ageSec": 1484.0
-        },
-        "Away": {
-          "odds": 2.74,
-          "bookmaker": "Pinnacle",
-          "ageSec": 1269.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 3.932,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 480022699670085915,
-      "providerFixtureId": "36f881fa4eacb0a1ec07a7d4ece73a1b",
-      "competition": "La Liga 2",
-      "leagueTier": 2,
-      "gender": "male",
-      "kickoff": "2026-12-07T17:30:00Z",
-      "homeTeam": "Córdoba",
-      "awayTeam": "Las Palmas",
-      "bookmakerCount": 5,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 53.613,
-        "Draw": 22.777,
-        "Away": 23.61
-      },
-      "fairOdds": {
-        "Home": 1.8652,
-        "Draw": 4.3904,
-        "Away": 4.2356
-      },
-      "averageOdds": {
-        "Home": 1.802,
-        "Draw": 4.12,
-        "Away": 3.98
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.81,
-          "bookmaker": "20Bet",
-          "ageSec": 126.0
+          "odds": 1.64,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1170.0
         },
         "Draw": {
           "odds": 4.2,
-          "bookmaker": "20Bet",
-          "ageSec": 126.0
-        },
-        "Away": {
-          "odds": 4.0,
-          "bookmaker": "20Bet",
-          "ageSec": 126.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 4.91,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 807120082583040636,
-      "providerFixtureId": "e4f3f21ca115159a9a7d84183a11d459",
-      "competition": "Serie A",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-07T17:30:00Z",
-      "homeTeam": "Venezia",
-      "awayTeam": "Sassuolo",
-      "bookmakerCount": 15,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 43.802,
-        "Draw": 27.601,
-        "Away": 28.596
-      },
-      "fairOdds": {
-        "Home": 2.283,
-        "Draw": 3.623,
-        "Away": 3.497
-      },
-      "averageOdds": {
-        "Home": 2.2087,
-        "Draw": 3.46,
-        "Away": 3.3433
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.28,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2859.0
-        },
-        "Draw": {
-          "odds": 3.65,
           "bookmaker": "Jack's NL",
-          "ageSec": 658.0
+          "ageSec": 1170.0
         },
         "Away": {
-          "odds": 3.6,
-          "bookmaker": "Matchbook",
-          "ageSec": 334.0
+          "odds": 5.8,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1170.0
         }
       },
-      "averageBookmakerOverroundPercent": 4.175,
+      "averageBookmakerOverroundPercent": 4.101,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
     {
-      "fixtureId": 388948459377379868,
-      "providerFixtureId": "58764cb8df3a23f5e4348509be20c95f",
-      "competition": "AFC Champions League Elite",
-      "leagueTier": 0,
-      "gender": "male",
-      "kickoff": "2026-12-07T18:15:00Z",
-      "homeTeam": "Al Sadd",
-      "awayTeam": "Air Force Club",
-      "bookmakerCount": 4,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 70.162,
-        "Draw": 16.67,
-        "Away": 13.168
-      },
-      "fairOdds": {
-        "Home": 1.4253,
-        "Draw": 5.9988,
-        "Away": 7.5939
-      },
-      "averageOdds": {
-        "Home": 1.3625,
-        "Draw": 5.2875,
-        "Away": 6.525
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.37,
-          "bookmaker": "Veikkaus",
-          "ageSec": 1765.0
-        },
-        "Draw": {
-          "odds": 5.35,
-          "bookmaker": "Veikkaus",
-          "ageSec": 1765.0
-        },
-        "Away": {
-          "odds": 6.6,
-          "bookmaker": "Superbet GR",
-          "ageSec": 1752.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 7.635,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 102557316070760486,
-      "providerFixtureId": "dca64fbca335c1a6be2616ccc9bd157b",
-      "competition": "Serie A",
+      "fixtureId": 765190188950814462,
+      "providerFixtureId": "a22ccc93657b510615438b396ea83de4",
+      "competition": "Premier League",
       "leagueTier": 1,
       "gender": "male",
-      "kickoff": "2026-12-07T19:45:00Z",
-      "homeTeam": "Fiorentina",
-      "awayTeam": "Cagliari",
-      "bookmakerCount": 16,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 57.954,
-        "Draw": 24.061,
-        "Away": 17.985
-      },
-      "fairOdds": {
-        "Home": 1.7255,
-        "Draw": 4.1562,
-        "Away": 5.5602
-      },
-      "averageOdds": {
-        "Home": 1.665,
-        "Draw": 3.8875,
-        "Away": 5.1125
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.74,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 3445.0
-        },
-        "Draw": {
-          "odds": 4.1,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 3445.0
-        },
-        "Away": {
-          "odds": 5.4,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 3445.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 5.404,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 1072443313534237108,
-      "providerFixtureId": "5a4da955841e15d818e5e33b676f361b",
-      "competition": "La Liga",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-07T20:00:00Z",
-      "homeTeam": "Sevilla",
-      "awayTeam": "Malaga",
-      "bookmakerCount": 3,
-      "dataQuality": "limited",
-      "marketProbabilitiesPercent": {
-        "Home": 67.322,
-        "Draw": 20.521,
-        "Away": 12.158
-      },
-      "fairOdds": {
-        "Home": 1.4854,
-        "Draw": 4.8731,
-        "Away": 8.2253
-      },
-      "averageOdds": {
-        "Home": 1.4683,
-        "Draw": 4.7433,
-        "Away": 7.9067
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.47,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2582.0
-        },
-        "Draw": {
-          "odds": 4.8,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2582.0
-        },
-        "Away": {
-          "odds": 8.2,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2582.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 1.877,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 514446101642297411,
-      "providerFixtureId": "857b70ddd24f497cd880f9df3a5f13fc",
-      "competition": "Primeira Liga",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2026-12-07T20:15:00Z",
-      "homeTeam": "Alverca",
-      "awayTeam": "Moreirense",
-      "bookmakerCount": 3,
-      "dataQuality": "limited",
-      "marketProbabilitiesPercent": {
-        "Home": 52.92,
-        "Draw": 26.548,
-        "Away": 20.532
-      },
-      "fairOdds": {
-        "Home": 1.8896,
-        "Draw": 3.7668,
-        "Away": 4.8704
-      },
-      "averageOdds": {
-        "Home": 1.85,
-        "Draw": 3.6333,
-        "Away": 4.6667
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.89,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2067.0
-        },
-        "Draw": {
-          "odds": 3.65,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2067.0
-        },
-        "Away": {
-          "odds": 4.8,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2067.0
-        }
-      },
-      "averageBookmakerOverroundPercent": 3.095,
-      "sourceResponseAgeSeconds": 0.0,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 942517770868206762,
-      "providerFixtureId": "4cd9d30b561b4b304506bfd04cdf46c4",
-      "competition": "Serie B",
-      "leagueTier": 2,
-      "gender": "male",
-      "kickoff": "2026-12-08T16:15:00Z",
-      "homeTeam": "Ascoli",
-      "awayTeam": "Juve Stabia",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "homeTeam": "Brighton and Hove Albion",
+      "awayTeam": "Everton",
       "bookmakerCount": 2,
       "dataQuality": "limited",
       "marketProbabilitiesPercent": {
-        "Home": 54.642,
-        "Draw": 24.522,
-        "Away": 20.836
+        "Home": 56.11,
+        "Draw": 24.335,
+        "Away": 19.555
       },
       "fairOdds": {
-        "Home": 1.8301,
-        "Draw": 4.078,
-        "Away": 4.7995
+        "Home": 1.7822,
+        "Draw": 4.1093,
+        "Away": 5.1139
       },
       "averageOdds": {
-        "Home": 1.765,
-        "Draw": 3.825,
-        "Away": 4.465
+        "Home": 1.78,
+        "Draw": 4.1,
+        "Away": 5.1
       },
       "bestPrices": {
         "Home": {
           "odds": 1.78,
-          "bookmaker": "Matchbook",
-          "ageSec": 2428.0
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3430.0
         },
         "Draw": {
-          "odds": 3.9,
-          "bookmaker": "Matchbook",
-          "ageSec": 2428.0
+          "odds": 4.1,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3430.0
         },
         "Away": {
-          "odds": 4.6,
-          "bookmaker": "Matchbook",
-          "ageSec": 2428.0
+          "odds": 5.1,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3430.0
         }
       },
-      "averageBookmakerOverroundPercent": 5.232,
+      "averageBookmakerOverroundPercent": 0.178,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 1047128954180003803,
+      "providerFixtureId": "1665e8f27e16d2b70fcdeaad688cf3c2",
+      "competition": "Premier League",
+      "leagueTier": 1,
+      "gender": "male",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Nottingham Forest",
+      "bookmakerCount": 4,
+      "dataQuality": "adequate",
+      "marketProbabilitiesPercent": {
+        "Home": 25.033,
+        "Draw": 30.357,
+        "Away": 44.61
+      },
+      "fairOdds": {
+        "Home": 3.9947,
+        "Draw": 3.2942,
+        "Away": 2.2416
+      },
+      "averageOdds": {
+        "Home": 3.8625,
+        "Draw": 3.2,
+        "Away": 2.1925
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 4.0,
+          "bookmaker": "Matchbook",
+          "ageSec": 1595.0
+        },
+        "Draw": {
+          "odds": 3.3,
+          "bookmaker": "Matchbook",
+          "ageSec": 1595.0
+        },
+        "Away": {
+          "odds": 2.22,
+          "bookmaker": "Matchbook",
+          "ageSec": 1595.0
+        }
+      },
+      "averageBookmakerOverroundPercent": 2.785,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
   ],
-  "fixtureCount": 23,
+  "fixtureCount": 3,
   "devigMethod": "shin",
-  "oddsSnapshotAt": "2026-12-06T17:32:49+00:00",
+  "oddsSnapshotAt": "2026-12-12T18:25:59+00:00",
   "predictionBasis": "bookmaker_market_consensus_only",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
