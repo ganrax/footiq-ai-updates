@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "leagues": {
   "epl": {
-   "checkedAt": "2026-12-12T10:13:31+00:00",
-   "coveredUntil": "2026-12-15T10:13:31+00:00",
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
    "events": [
     {
      "providerFixtureId": "1619d67be38a72389ed8c8e63a1cf0b3",
@@ -138,8 +138,8 @@
    ]
   },
   "efl_champ": {
-   "checkedAt": "2026-12-12T10:13:31+00:00",
-   "coveredUntil": "2026-12-15T10:13:31+00:00",
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
    "events": [
     {
      "providerFixtureId": "25f5bd8ac79f1c0058dc0789e13f2e1a",
@@ -287,8 +287,8 @@
    ]
   },
   "england_league1": {
-   "checkedAt": "2026-12-12T10:13:31+00:00",
-   "coveredUntil": "2026-12-15T10:13:31+00:00",
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
    "events": [
     {
      "providerFixtureId": "48d13a5580db65dc6db1229a573899ea",
@@ -432,12 +432,51 @@
      "homeTeam": "Doncaster Rovers",
      "awayTeam": "Bromley",
      "country": "England"
+    },
+    {
+     "providerFixtureId": "a08591b48478a3c675c7bb49d35d2733",
+     "fixtureId": 963278716621805491,
+     "competition": "English League One",
+     "league": "england_league1",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-15T19:45:00Z",
+     "homeTeam": "Peterborough United",
+     "awayTeam": "Notts County",
+     "country": "England"
+    },
+    {
+     "providerFixtureId": "bdf5102d3d33525111f41f47631460c0",
+     "fixtureId": 153085253526299032,
+     "competition": "English League One",
+     "league": "england_league1",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-15T19:45:00Z",
+     "homeTeam": "Doncaster Rovers",
+     "awayTeam": "Oxford United",
+     "country": "England"
+    },
+    {
+     "providerFixtureId": "c624a7814eb7201f5d68489735d2db90",
+     "fixtureId": 869291091062473522,
+     "competition": "English League One",
+     "league": "england_league1",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-15T19:45:00Z",
+     "homeTeam": "Barnsley",
+     "awayTeam": "Milton Keynes Dons",
+     "country": "England"
     }
    ]
   },
   "england_league2": {
-   "checkedAt": "2026-12-12T10:13:31+00:00",
-   "coveredUntil": "2026-12-15T10:13:31+00:00",
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
    "events": [
     {
      "providerFixtureId": "bd8647751afcf7f7b717770ed9d25ec6",
@@ -594,12 +633,25 @@
      "homeTeam": "Exeter City",
      "awayTeam": "Rochdale",
      "country": "England"
+    },
+    {
+     "providerFixtureId": "443efc75e798d3c25ce81cb751df2260",
+     "fixtureId": 941673503894690573,
+     "competition": "English League Two",
+     "league": "england_league2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-15T19:45:00Z",
+     "homeTeam": "Colchester United",
+     "awayTeam": "Port Vale",
+     "country": "England"
     }
    ]
   },
   "spl": {
-   "checkedAt": "2026-12-12T10:13:31+00:00",
-   "coveredUntil": "2026-12-15T10:13:31+00:00",
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
    "events": [
     {
      "providerFixtureId": "2f0d4b0c3a364ba95bb05ad6d05698be",
@@ -656,8 +708,8 @@
    ]
   },
   "scotland_championship": {
-   "checkedAt": "2026-12-12T10:13:31+00:00",
-   "coveredUntil": "2026-12-15T10:13:31+00:00",
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
    "events": [
     {
      "providerFixtureId": "25a18984668a3071c30ce92867febd28",
@@ -723,12 +775,25 @@
      "homeTeam": "Raith Rovers",
      "awayTeam": "Greenock Morton",
      "country": "Scotland"
+    },
+    {
+     "providerFixtureId": "871253f3901f9656a2b8b1aea7cfc87e",
+     "fixtureId": 962450166243175204,
+     "competition": "Scottish Championship",
+     "league": "scotland_championship",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-15T19:45:00Z",
+     "homeTeam": "Dunfermline Athletic",
+     "awayTeam": "Greenock Morton",
+     "country": "Scotland"
     }
    ]
   },
   "spain_la_liga": {
-   "checkedAt": "2026-12-12T10:13:31+00:00",
-   "coveredUntil": "2026-12-13T17:30:00+00:00",
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
    "events": [
     {
      "providerFixtureId": "f08f37f8e6667d678716d1d0e63a1b6f",
@@ -820,6 +885,792 @@
      "homeTeam": "Real Sociedad",
      "awayTeam": "Getafe",
      "country": "Spain"
+    },
+    {
+     "providerFixtureId": "129acffd1239b8a69dddf75066787766",
+     "fixtureId": 25304628333479276,
+     "competition": "La Liga",
+     "league": "spain_la_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T20:00:00Z",
+     "homeTeam": "Real Madrid",
+     "awayTeam": "Osasuna",
+     "country": "Spain"
+    },
+    {
+     "providerFixtureId": "d8c3ab1a067a586d2e220b67209e3553",
+     "fixtureId": 280315718062623169,
+     "competition": "La Liga",
+     "league": "spain_la_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T20:00:00Z",
+     "homeTeam": "Espanyol",
+     "awayTeam": "Celta Vigo",
+     "country": "Spain"
+    }
+   ]
+  },
+  "spain_segunda_division": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "cfa6d18f51bbdc1ce4b562f8de6ce4c1",
+     "fixtureId": 384619081280949447,
+     "competition": "La Liga 2",
+     "league": "spain_segunda_division",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T13:00:00Z",
+     "homeTeam": "Eibar",
+     "awayTeam": "Sporting Gijon",
+     "country": "Spain"
+    },
+    {
+     "providerFixtureId": "65e3bbf0c43adc4841fc41ff554c33d8",
+     "fixtureId": 543949104304664473,
+     "competition": "La Liga 2",
+     "league": "spain_segunda_division",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T15:15:00Z",
+     "homeTeam": "Granada",
+     "awayTeam": "Girona",
+     "country": "Spain"
+    },
+    {
+     "providerFixtureId": "221aec1eab7d2f24ffeb5a95aa2570d3",
+     "fixtureId": 974580760714768411,
+     "competition": "La Liga 2",
+     "league": "spain_segunda_division",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T17:30:00Z",
+     "homeTeam": "Córdoba",
+     "awayTeam": "Castellón",
+     "country": "Spain"
+    },
+    {
+     "providerFixtureId": "2ca7eea0ba19c379dc8fe01fae23142d",
+     "fixtureId": 386181454720648158,
+     "competition": "La Liga 2",
+     "league": "spain_segunda_division",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T17:30:00Z",
+     "homeTeam": "Mallorca",
+     "awayTeam": "Burgos",
+     "country": "Spain"
+    },
+    {
+     "providerFixtureId": "d100388a5ce875941260f0bddceec005",
+     "fixtureId": 107104384611602091,
+     "competition": "La Liga 2",
+     "league": "spain_segunda_division",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T20:00:00Z",
+     "homeTeam": "Real Valladolid",
+     "awayTeam": "Tenerife",
+     "country": "Spain"
+    },
+    {
+     "providerFixtureId": "3f825c40ca427df282e26822935a7a1d",
+     "fixtureId": 446451310293192367,
+     "competition": "La Liga 2",
+     "league": "spain_segunda_division",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T19:30:00Z",
+     "homeTeam": "Eldense",
+     "awayTeam": "FC Andorra",
+     "country": "Spain"
+    }
+   ]
+  },
+  "germany_bundesliga": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "08d067d0fec397763ec0b4c5bf9e682a",
+     "fixtureId": 905261975338145725,
+     "competition": "Bundesliga",
+     "league": "germany_bundesliga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T14:30:00Z",
+     "homeTeam": "1. FSV Mainz 05",
+     "awayTeam": "SC Freiburg",
+     "country": "Germany"
+    },
+    {
+     "providerFixtureId": "b0b470cee4cf91b20251be72d185fa46",
+     "fixtureId": 201253928180831399,
+     "competition": "Bundesliga",
+     "league": "germany_bundesliga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T16:30:00Z",
+     "homeTeam": "TSG Hoffenheim",
+     "awayTeam": "Bayern Munich",
+     "country": "Germany"
+    },
+    {
+     "providerFixtureId": "2d592ca6e0bc267859076319e654131b",
+     "fixtureId": 284412031402895680,
+     "competition": "Bundesliga",
+     "league": "germany_bundesliga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T18:30:00Z",
+     "homeTeam": "SV Werder Bremen",
+     "awayTeam": "Bayer Leverkusen",
+     "country": "Germany"
+    }
+   ]
+  },
+  "germany_bundesliga2": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "1cf68c6f1754b6da8f1e34fa932c2360",
+     "fixtureId": 56487864856076624,
+     "competition": "2. Bundesliga",
+     "league": "germany_bundesliga2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T12:30:00Z",
+     "homeTeam": "VfL Osnabruck",
+     "awayTeam": "FC St. Pauli",
+     "country": "Germany"
+    },
+    {
+     "providerFixtureId": "885f840439213331e961302148fc816e",
+     "fixtureId": 827407747686567275,
+     "competition": "2. Bundesliga",
+     "league": "germany_bundesliga2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T12:30:00Z",
+     "homeTeam": "VfL Bochum",
+     "awayTeam": "1. FC Heidenheim",
+     "country": "Germany"
+    },
+    {
+     "providerFixtureId": "a1a7b739f9a355f687a9fce812032ee8",
+     "fixtureId": 178076074174574869,
+     "competition": "2. Bundesliga",
+     "league": "germany_bundesliga2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T12:30:00Z",
+     "homeTeam": "SpVgg Greuther Fürth",
+     "awayTeam": "VfL Wolfsburg",
+     "country": "Germany"
+    }
+   ]
+  },
+  "italy_serie_a": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "2b56351c7b8aaed70bc00aca1e3b5c8e",
+     "fixtureId": 917672663720014545,
+     "competition": "Serie A",
+     "league": "italy_serie_a",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T11:30:00Z",
+     "homeTeam": "Lazio",
+     "awayTeam": "AS Roma",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "5586d06f01d950950ca547400191f130",
+     "fixtureId": 792736670644462925,
+     "competition": "Serie A",
+     "league": "italy_serie_a",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T14:00:00Z",
+     "homeTeam": "Inter Milan",
+     "awayTeam": "Torino",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "d1feddd83621077eb34fc7002e34c096",
+     "fixtureId": 387434295556071346,
+     "competition": "Serie A",
+     "league": "italy_serie_a",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T17:00:00Z",
+     "homeTeam": "Parma",
+     "awayTeam": "Fiorentina",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "12ec6a1e01e6325aae5a55bd226247f5",
+     "fixtureId": 505020596560318683,
+     "competition": "Serie A",
+     "league": "italy_serie_a",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T19:45:00Z",
+     "homeTeam": "Napoli",
+     "awayTeam": "AC Milan",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "a91960e4875c5d5ad851a8ddf2354a23",
+     "fixtureId": 231915022607967137,
+     "competition": "Serie A",
+     "league": "italy_serie_a",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T17:30:00Z",
+     "homeTeam": "Atalanta",
+     "awayTeam": "Genoa",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "4f524b4a7f19cc45a61857159d03e9c3",
+     "fixtureId": 574664144293026505,
+     "competition": "Serie A",
+     "league": "italy_serie_a",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T19:45:00Z",
+     "homeTeam": "Juventus",
+     "awayTeam": "Monza",
+     "country": "Italy"
+    }
+   ]
+  },
+  "italy_serie_b": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "1388a848074d169d88a46ae87df133e6",
+     "fixtureId": 760294569259952680,
+     "competition": "Serie B",
+     "league": "italy_serie_b",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T14:00:00Z",
+     "homeTeam": "Cremonese",
+     "awayTeam": "Carrarese",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "2f1d25ae33d642e0aaf87e213762c22e",
+     "fixtureId": 426608364122672087,
+     "competition": "Serie B",
+     "league": "italy_serie_b",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T14:00:00Z",
+     "homeTeam": "Virtus Entella",
+     "awayTeam": "Arezzo",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "34af8fbc2551065b6ec30205b9e98552",
+     "fixtureId": 35165552791194715,
+     "competition": "Serie B",
+     "league": "italy_serie_b",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T14:00:00Z",
+     "homeTeam": "Sudtirol",
+     "awayTeam": "Hellas Verona",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "e3538d2b60285186c07d79caa7118d23",
+     "fixtureId": 823439980519739349,
+     "competition": "Serie B",
+     "league": "italy_serie_b",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T16:15:00Z",
+     "homeTeam": "US Avellino",
+     "awayTeam": "Empoli",
+     "country": "Italy"
+    },
+    {
+     "providerFixtureId": "d03fee7953e79cef67e6e8b6b69aa8b3",
+     "fixtureId": 411746510414329239,
+     "competition": "Serie B",
+     "league": "italy_serie_b",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T18:30:00Z",
+     "homeTeam": "Modena",
+     "awayTeam": "Catanzaro",
+     "country": "Italy"
+    }
+   ]
+  },
+  "france_ligue_one": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "9384954a2c7a5ea2537029baaa360dd1",
+     "fixtureId": 487645509543093217,
+     "competition": "Ligue 1",
+     "league": "france_ligue_one",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T14:00:00Z",
+     "homeTeam": "Lorient",
+     "awayTeam": "Lille",
+     "country": "France"
+    },
+    {
+     "providerFixtureId": "ad0cf616ae25c0c8a59ed14a299733de",
+     "fixtureId": 421280852290547314,
+     "competition": "Ligue 1",
+     "league": "france_ligue_one",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T16:15:00Z",
+     "homeTeam": "Rennes",
+     "awayTeam": "Monaco",
+     "country": "France"
+    },
+    {
+     "providerFixtureId": "06698da339ce56b1d3371ac63a702b9b",
+     "fixtureId": 138642156942359577,
+     "competition": "Ligue 1",
+     "league": "france_ligue_one",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T19:45:00Z",
+     "homeTeam": "Lyon",
+     "awayTeam": "Marseille",
+     "country": "France"
+    }
+   ]
+  },
+  "france_ligue_two": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "0a22e921a68720206ce37c86c291a23a",
+     "fixtureId": 259158710301364145,
+     "competition": "Ligue 2",
+     "league": "france_ligue_two",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T19:45:00Z",
+     "homeTeam": "Sochaux",
+     "awayTeam": "Montpellier",
+     "country": "France"
+    }
+   ]
+  },
+  "netherlands_eredivisie": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "c9d2781d00977e80d32c00fd88181ba2",
+     "fixtureId": 49320763956346690,
+     "competition": "Eredivisie",
+     "league": "netherlands_eredivisie",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T11:15:00Z",
+     "homeTeam": "PSV Eindhoven",
+     "awayTeam": "SC Telstar",
+     "country": "Netherlands"
+    },
+    {
+     "providerFixtureId": "43740f6b33e005d6402aca72fca802be",
+     "fixtureId": 726338646063975760,
+     "competition": "Eredivisie",
+     "league": "netherlands_eredivisie",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T13:30:00Z",
+     "homeTeam": "Willem II",
+     "awayTeam": "ADO Den Haag",
+     "country": "Netherlands"
+    },
+    {
+     "providerFixtureId": "60a88831c7f384c46591a9f8bc5305a6",
+     "fixtureId": 538597837122692947,
+     "competition": "Eredivisie",
+     "league": "netherlands_eredivisie",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T13:30:00Z",
+     "homeTeam": "FC Groningen",
+     "awayTeam": "Feyenoord",
+     "country": "Netherlands"
+    },
+    {
+     "providerFixtureId": "5aa5770f004f17437bb2a8a965403c76",
+     "fixtureId": 60910176102537961,
+     "competition": "Eredivisie",
+     "league": "netherlands_eredivisie",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T15:45:00Z",
+     "homeTeam": "AZ Alkmaar",
+     "awayTeam": "NEC Nijmegen",
+     "country": "Netherlands"
+    },
+    {
+     "providerFixtureId": "4827728d4ba0966ed7d0be95694f9255",
+     "fixtureId": 216267651372305682,
+     "competition": "Eredivisie",
+     "league": "netherlands_eredivisie",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T19:00:00Z",
+     "homeTeam": "Ajax",
+     "awayTeam": "SC Cambuur",
+     "country": "Netherlands"
+    }
+   ]
+  },
+  "netherlands_eerste_divisie": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "0c6ad286355ad21fab3b673e9060150e",
+     "fixtureId": 78986184920544342,
+     "competition": "Eerste Divisie",
+     "league": "netherlands_eerste_divisie",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T19:00:00Z",
+     "homeTeam": "FC Volendam",
+     "awayTeam": "FC Eindhoven",
+     "country": "Netherlands"
+    },
+    {
+     "providerFixtureId": "42ad29f0b041e9179a399835115d834c",
+     "fixtureId": 235119559619306635,
+     "competition": "Eerste Divisie",
+     "league": "netherlands_eerste_divisie",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T19:00:00Z",
+     "homeTeam": "Emmen",
+     "awayTeam": "Helmond Sport",
+     "country": "Netherlands"
+    }
+   ]
+  },
+  "portugal_primeira_liga": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "77c1ec6c2e7ab842ad8653884f12e56d",
+     "fixtureId": 106503950259487169,
+     "competition": "Primeira Liga",
+     "league": "portugal_primeira_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T15:30:00Z",
+     "homeTeam": "Moreirense",
+     "awayTeam": "Famalicão",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "b5e7b3d65fede8ce444fe74473d7b0a3",
+     "fixtureId": 716811563693130089,
+     "competition": "Primeira Liga",
+     "league": "portugal_primeira_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T15:30:00Z",
+     "homeTeam": "Casa Pia",
+     "awayTeam": "CD Nacional",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "fd335b9c2f23e0b8e5786a51fe49a201",
+     "fixtureId": 941937877053814301,
+     "competition": "Primeira Liga",
+     "league": "portugal_primeira_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T18:00:00Z",
+     "homeTeam": "Vitória Guimarães",
+     "awayTeam": "Alverca",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "2f3dc7e5f2989bc5a4afc29bc476cf15",
+     "fixtureId": 830605703100663000,
+     "competition": "Primeira Liga",
+     "league": "portugal_primeira_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T20:30:00Z",
+     "homeTeam": "Porto",
+     "awayTeam": "Estrela da Amadora",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "b2e723db80db6f742c2770160fe32ee9",
+     "fixtureId": 570671803300965608,
+     "competition": "Primeira Liga",
+     "league": "portugal_primeira_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T20:15:00Z",
+     "homeTeam": "Benfica",
+     "awayTeam": "SC Braga",
+     "country": "Portugal"
+    }
+   ]
+  },
+  "portugal_liga_2": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "2656a4d8c9c50a273cffb1299edcfc24",
+     "fixtureId": 868169777212818312,
+     "competition": "Liga Portugal 2",
+     "league": "portugal_liga_2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T11:00:00Z",
+     "homeTeam": "Sporting CP B",
+     "awayTeam": "Academica",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "3c255567c928c5b73e9b15676fd15e66",
+     "fixtureId": 685423088093876181,
+     "competition": "Liga Portugal 2",
+     "league": "portugal_liga_2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T11:00:00Z",
+     "homeTeam": "Farense",
+     "awayTeam": "Amarante",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "6f814d0d0815333b40e903dc58f6d3e7",
+     "fixtureId": 904195077256861040,
+     "competition": "Liga Portugal 2",
+     "league": "portugal_liga_2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T14:00:00Z",
+     "homeTeam": "AVS",
+     "awayTeam": "Portimonense",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "8bff907c479775cbbfc885bf2452763d",
+     "fixtureId": 643783233834577771,
+     "competition": "Liga Portugal 2",
+     "league": "portugal_liga_2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T18:00:00Z",
+     "homeTeam": "Benfica B",
+     "awayTeam": "Vizela",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "5b743915806305bbb0b86363a4f63b1f",
+     "fixtureId": 549420229866679698,
+     "competition": "Liga Portugal 2",
+     "league": "portugal_liga_2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T18:45:00Z",
+     "homeTeam": "Felgueiras",
+     "awayTeam": "Torreense",
+     "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "3b289634b20c92d790ef1611ace77e46",
+     "fixtureId": 364310209733507066,
+     "competition": "Liga Portugal 2",
+     "league": "portugal_liga_2",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T20:45:00Z",
+     "homeTeam": "GD Chaves",
+     "awayTeam": "Porto B",
+     "country": "Portugal"
+    }
+   ]
+  },
+  "belgium_first_div": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "e0388bb409941fe19714df6f666a2412",
+     "fixtureId": 22037519245433120,
+     "competition": "Belgian Pro League",
+     "league": "belgium_first_div",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T12:30:00Z",
+     "homeTeam": "RSC Anderlecht",
+     "awayTeam": "Charleroi",
+     "country": "Belgium"
+    },
+    {
+     "providerFixtureId": "6ea5ed3db78f6bb3b5486a8bfea8866a",
+     "fixtureId": 542524007244871303,
+     "competition": "Belgian Pro League",
+     "league": "belgium_first_div",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T15:00:00Z",
+     "homeTeam": "Club Brugge",
+     "awayTeam": "KVC Westerlo",
+     "country": "Belgium"
+    },
+    {
+     "providerFixtureId": "d09c5014f3bfaf296e6ee6f55cdeea02",
+     "fixtureId": 838173704501204684,
+     "competition": "Belgian Pro League",
+     "league": "belgium_first_div",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T17:30:00Z",
+     "homeTeam": "KV Mechelen",
+     "awayTeam": "Union Saint-Gilloise",
+     "country": "Belgium"
+    },
+    {
+     "providerFixtureId": "8d6aabfb00ac57b40304bb9028844b24",
+     "fixtureId": 977886026144141473,
+     "competition": "Belgian Pro League",
+     "league": "belgium_first_div",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T18:15:00Z",
+     "homeTeam": "KAA Gent",
+     "awayTeam": "Sint-Truidense",
+     "country": "Belgium"
+    }
+   ]
+  },
+  "belgium_challenger_pro_league": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "events": [
+    {
+     "providerFixtureId": "8595e640f1cce7f0b885dffa41eeb26f",
+     "fixtureId": 226608192646847663,
+     "competition": "Challenger Pro League",
+     "league": "belgium_challenger_pro_league",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T15:00:00Z",
+     "homeTeam": "Dender",
+     "awayTeam": "Lierse SK",
+     "country": "Belgium"
+    },
+    {
+     "providerFixtureId": "a9573e5e0000ee75f56a9cc0123ff2f5",
+     "fixtureId": 1070253865575455549,
+     "competition": "Challenger Pro League",
+     "league": "belgium_challenger_pro_league",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T18:15:00Z",
+     "homeTeam": "Lokeren-Temse",
+     "awayTeam": "Club Brugge",
+     "country": "Belgium"
+    }
+   ]
+  },
+  "turkey_super_league": {
+   "checkedAt": "2026-12-13T04:31:03+00:00",
+   "coveredUntil": "2026-12-13T10:30:00+00:00",
+   "events": [
+    {
+     "providerFixtureId": "af1c98868aa27b5ae10bf9c552768306",
+     "fixtureId": 75887133581532127,
+     "competition": "Turkish Super Lig",
+     "league": "turkey_super_league",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-13T10:30:00Z",
+     "homeTeam": "Kocaelispor",
+     "awayTeam": "Genclerbirligi",
+     "country": "Turkey"
     }
    ]
   }
