@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-two-way-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T18:31:19Z",
+  "generatedAt": "2026-12-13T18:47:57Z",
   "label": "market_consensus_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
