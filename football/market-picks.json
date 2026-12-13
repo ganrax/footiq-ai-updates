@@ -1,0 +1,60 @@
+{
+  "feedType": "footiq-ai-market-picks-feed",
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-13T08:40:24Z",
+  "oddsSnapshotAt": "2026-12-13T08:40:24Z",
+  "label": "market_ranking_not_prediction",
+  "isModelPrediction": false,
+  "isBettingRecommendation": false,
+  "profitabilityClaimed": false,
+  "sportStatus": {
+    "soccer": "selected"
+  },
+  "evidence": {
+    "soccer": "Own backtest, 12 458 matches, 5 leagues, 2019-2026: 60-70% market favourites won 66%, 70-80% favourites won 75% (well calibrated). Backing favourites consistently still returned about -1% on average because of the bookmaker margin: this is a ranking by likelihood, not a profitable strategy."
+  },
+  "thresholds": {
+    "safe": {
+      "minProbabilityPercent": 70.0,
+      "maxPicks": 3
+    },
+    "top1": {
+      "minProbabilityPercent": 65.0,
+      "minBookmakers": 8,
+      "maxPicks": 1
+    },
+    "double": {
+      "minLegProbabilityPercent": 65.0,
+      "minCombinedProbabilityPercent": 45.0,
+      "maxPicks": 1
+    }
+  },
+  "candidateCount": 9,
+  "rowCount": 10,
+  "skippedReasons": {
+    "margin_missing_or_too_high": 1
+  },
+  "categories": {
+    "safe": [],
+    "top1": [
+      {
+        "fixtureId": 550866970540668860,
+        "sport": "soccer",
+        "competition": "La Liga",
+        "country": "Spain",
+        "homeTeam": "Atletico Madrid",
+        "awayTeam": "Valencia",
+        "kickoff": "2026-12-13T13:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Atletico Madrid",
+        "probabilityPercent": 69.19,
+        "fairOdds": 1.4454,
+        "bestPrice": 1.45,
+        "bestPriceBookmaker": "Superbet RS",
+        "bookmakerCount": 65,
+        "marginPercent": 3.62
+      }
+    ],
+    "double": []
+  }
+}
