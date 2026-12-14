@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "leagues": {
   "epl": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "1619d67be38a72389ed8c8e63a1cf0b3",
@@ -138,8 +138,8 @@
    ]
   },
   "efl_champ": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "25f5bd8ac79f1c0058dc0789e13f2e1a",
@@ -287,8 +287,8 @@
    ]
   },
   "england_league1": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "48d13a5580db65dc6db1229a573899ea",
@@ -475,8 +475,8 @@
    ]
   },
   "england_league2": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "bd8647751afcf7f7b717770ed9d25ec6",
@@ -650,8 +650,8 @@
    ]
   },
   "spl": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "2f0d4b0c3a364ba95bb05ad6d05698be",
@@ -708,8 +708,8 @@
    ]
   },
   "scotland_championship": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "25a18984668a3071c30ce92867febd28",
@@ -792,8 +792,8 @@
    ]
   },
   "spain_la_liga": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "f08f37f8e6667d678716d1d0e63a1b6f",
@@ -915,8 +915,8 @@
    ]
   },
   "spain_segunda_division": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "cfa6d18f51bbdc1ce4b562f8de6ce4c1",
@@ -999,8 +999,8 @@
    ]
   },
   "germany_bundesliga": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "08d067d0fec397763ec0b4c5bf9e682a",
@@ -1044,8 +1044,8 @@
    ]
   },
   "germany_bundesliga2": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "1cf68c6f1754b6da8f1e34fa932c2360",
@@ -1089,8 +1089,8 @@
    ]
   },
   "italy_serie_a": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "2b56351c7b8aaed70bc00aca1e3b5c8e",
@@ -1173,8 +1173,8 @@
    ]
   },
   "italy_serie_b": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "1388a848074d169d88a46ae87df133e6",
@@ -1244,8 +1244,8 @@
    ]
   },
   "france_ligue_one": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "9384954a2c7a5ea2537029baaa360dd1",
@@ -1289,8 +1289,8 @@
    ]
   },
   "france_ligue_two": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "0a22e921a68720206ce37c86c291a23a",
@@ -1308,8 +1308,8 @@
    ]
   },
   "netherlands_eredivisie": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "c9d2781d00977e80d32c00fd88181ba2",
@@ -1379,8 +1379,8 @@
    ]
   },
   "netherlands_eerste_divisie": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "0c6ad286355ad21fab3b673e9060150e",
@@ -1411,8 +1411,8 @@
    ]
   },
   "portugal_primeira_liga": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "77c1ec6c2e7ab842ad8653884f12e56d",
@@ -1482,8 +1482,8 @@
    ]
   },
   "portugal_liga_2": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "2656a4d8c9c50a273cffb1299edcfc24",
@@ -1566,8 +1566,8 @@
    ]
   },
   "belgium_first_div": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "e0388bb409941fe19714df6f666a2412",
@@ -1624,8 +1624,8 @@
    ]
   },
   "belgium_challenger_pro_league": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-16T04:31:03+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "8595e640f1cce7f0b885dffa41eeb26f",
@@ -1652,12 +1652,25 @@
      "homeTeam": "Lokeren-Temse",
      "awayTeam": "Club Brugge",
      "country": "Belgium"
+    },
+    {
+     "providerFixtureId": "e6a59ae32c8f9acd5998e47ce47ac322",
+     "fixtureId": 358393409358869842,
+     "competition": "Challenger Pro League",
+     "league": "belgium_challenger_pro_league",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-16T19:00:00Z",
+     "homeTeam": "Beerschot",
+     "awayTeam": "Club Brugge",
+     "country": "Belgium"
     }
    ]
   },
   "turkey_super_league": {
-   "checkedAt": "2026-12-13T04:31:03+00:00",
-   "coveredUntil": "2026-12-13T10:30:00+00:00",
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
    "events": [
     {
      "providerFixtureId": "af1c98868aa27b5ae10bf9c552768306",
@@ -1671,6 +1684,184 @@
      "homeTeam": "Kocaelispor",
      "awayTeam": "Genclerbirligi",
      "country": "Turkey"
+    },
+    {
+     "providerFixtureId": "82b68afe812538c3aafcdb113d33ef60",
+     "fixtureId": 79928585694373875,
+     "competition": "Turkish Super Lig",
+     "league": "turkey_super_league",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T17:00:00Z",
+     "homeTeam": "Gaziantep",
+     "awayTeam": "Besiktas",
+     "country": "Turkey"
+    }
+   ]
+  },
+  "turkey_1_lig": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": [
+    {
+     "providerFixtureId": "260f76f1c1d53a2b688fc87b8c29d670",
+     "fixtureId": 885970481334220083,
+     "competition": "Turkish 1. Lig",
+     "league": "turkey_1_lig",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T17:00:00Z",
+     "homeTeam": "Vanspor",
+     "awayTeam": "Esenler Erokspor",
+     "country": "Turkey"
+    }
+   ]
+  },
+  "greece_super_league": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": [
+    {
+     "providerFixtureId": "7c532309f308941a3f5a0c6b19ca95e1",
+     "fixtureId": 120958782586218012,
+     "competition": "Greek Super League",
+     "league": "greece_super_league",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T17:00:00Z",
+     "homeTeam": "Kifisia",
+     "awayTeam": "OFI Crete",
+     "country": "Greece"
+    },
+    {
+     "providerFixtureId": "63fcfa967b308f47f293e77d8f11d969",
+     "fixtureId": 662859075350358063,
+     "competition": "Greek Super League",
+     "league": "greece_super_league",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-16T17:00:00Z",
+     "homeTeam": "Atromitos",
+     "awayTeam": "AEK Athens",
+     "country": "Greece"
+    }
+   ]
+  },
+  "austria_bundesliga": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": []
+  },
+  "austria_2_liga": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": []
+  },
+  "switzerland_superleague": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": []
+  },
+  "switzerland_challenge_league": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": []
+  },
+  "norway_eliteserien": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": []
+  },
+  "poland_ekstraklasa": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": [
+    {
+     "providerFixtureId": "011486379f161645f79e281718fe2a9e",
+     "fixtureId": 7852545930498072,
+     "competition": "Polish Ekstraklasa",
+     "league": "poland_ekstraklasa",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T18:00:00Z",
+     "homeTeam": "Piast Gliwice",
+     "awayTeam": "Zaglebie Lubin",
+     "country": "Poland"
+    },
+    {
+     "providerFixtureId": "d1317c1994fde42da67c9e31b914301d",
+     "fixtureId": 569509463147500210,
+     "competition": "Polish Ekstraklasa",
+     "league": "poland_ekstraklasa",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-16T19:00:00Z",
+     "homeTeam": "Jagiellonia Bialystok",
+     "awayTeam": "Pogon Szczecin",
+     "country": "Poland"
+    }
+   ]
+  },
+  "poland_i_liga": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": [
+    {
+     "providerFixtureId": "0a2cf9aef220b342b110cf7f64668809",
+     "fixtureId": 51704208826701185,
+     "competition": "Polish I Liga",
+     "league": "poland_i_liga",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T17:00:00Z",
+     "homeTeam": "Chrobry Głogów",
+     "awayTeam": "Stal Rzeszów",
+     "country": "Poland"
+    }
+   ]
+  },
+  "czech_first_league": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": [
+    {
+     "providerFixtureId": "733b5df44b46425cda1b6e68270e05e5",
+     "fixtureId": 729925158295323687,
+     "competition": "Czech First League",
+     "league": "czech_first_league",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T18:00:00Z",
+     "homeTeam": "Teplice",
+     "awayTeam": "Sparta Prague",
+     "country": "Czechia"
+    }
+   ]
+  },
+  "hungary_nb_i": {
+   "checkedAt": "2026-12-14T08:58:49+00:00",
+   "coveredUntil": "2026-12-17T08:58:49+00:00",
+   "events": [
+    {
+     "providerFixtureId": "68c923fcf37a94377380ea92adc6fca6",
+     "fixtureId": 162353588974951712,
+     "competition": "Hungarian NB I",
+     "league": "hungary_nb_i",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2026-12-14T18:30:00Z",
+     "homeTeam": "Ferencvaros",
+     "awayTeam": "Puskas Akademia",
+     "country": "Hungary"
     }
    ]
   }
