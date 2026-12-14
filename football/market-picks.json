@@ -1,17 +1,19 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T18:47:58Z",
-  "oddsSnapshotAt": "2026-12-13T08:40:24Z",
+  "generatedAt": "2026-12-14T04:09:48Z",
+  "oddsSnapshotAt": "2026-12-14T04:09:47Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
   "profitabilityClaimed": false,
   "sportStatus": {
-    "soccer": "selected"
+    "soccer": "selected",
+    "americanfootball": "selected"
   },
   "evidence": {
-    "soccer": "Own backtest, 12 458 matches, 5 leagues, 2019-2026: 60-70% market favourites won 66%, 70-80% favourites won 75% (well calibrated). Backing favourites consistently still returned about -1% on average because of the bookmaker margin: this is a ranking by likelihood, not a profitable strategy."
+    "soccer": "Own backtest, 12 458 matches, 5 leagues, 2019-2026: 60-70% market favourites won 66%, 70-80% favourites won 75% (well calibrated). Backing favourites consistently still returned about -1% on average because of the bookmaker margin: this is a ranking by likelihood, not a profitable strategy.",
+    "americanfootball": "NFL closing moneylines 2006-2026, 5474 games (docs/CALIBRATION_NFL.md): favourites at 65% or more won 75.6%, at 70% or more 78.8%, at 75% or more 82.0%, within about one percentage point of the market probability. Backing them at the closing line still returned about -1.5% to -1.8% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed."
   },
   "thresholds": {
     "safe": {
@@ -45,16 +47,51 @@
         "minCombinedProbabilityPercent": 45.0,
         "maxPicks": 1
       }
+    },
+    "americanfootball": {
+      "safe": {
+        "minProbabilityPercent": 75.0,
+        "maxPicks": 3
+      },
+      "top1": {
+        "minProbabilityPercent": 70.0,
+        "minBookmakers": 8,
+        "maxPicks": 1
+      },
+      "double": {
+        "minLegProbabilityPercent": 65.0,
+        "minCombinedProbabilityPercent": 55.0,
+        "maxPicks": 1
+      }
     }
   },
-  "candidateCount": 2,
-  "rowCount": 10,
+  "candidateCount": 1,
+  "rowCount": 11,
   "skippedReasons": {
-    "already_started": 8
+    "already_started": 9,
+    "odds_snapshot_too_old": 1
   },
   "categories": {
     "safe": [],
-    "top1": [],
+    "top1": [
+      {
+        "fixtureId": 999680112082284451,
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Jacksonville Jaguars",
+        "awayTeam": "Pittsburgh Steelers",
+        "kickoff": "2026-12-15T01:15:00Z",
+        "selection": "Home",
+        "selectionLabel": "Jacksonville Jaguars",
+        "probabilityPercent": 71.89,
+        "fairOdds": 1.391,
+        "bestPrice": 1.39,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 72,
+        "marginPercent": 4.36
+      }
+    ],
     "double": []
   }
 }

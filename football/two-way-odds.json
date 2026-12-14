@@ -1,9 +1,44 @@
 {
   "feedType": "footiq-ai-two-way-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T18:47:57Z",
+  "generatedAt": "2026-12-14T04:09:46Z",
   "label": "market_consensus_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
-  "rows": []
+  "rows": [
+    {
+      "providerEventId": "22f45769378aabde1c165bd60612e43d",
+      "sport": "americanfootball",
+      "league": "nfl",
+      "homeTeam": "Jacksonville Jaguars",
+      "awayTeam": "Pittsburgh Steelers",
+      "kickoff": "2026-12-15T01:15:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 71.889,
+        "Away": 28.111
+      },
+      "fairOdds": {
+        "Home": 1.391,
+        "Away": 3.5573
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.39,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2374.0
+        },
+        "Away": {
+          "odds": 3.636,
+          "bookmaker": "Fanatics Markets",
+          "ageSec": 3420.0
+        }
+      },
+      "bookmakerCount": 72,
+      "averageBookmakerOverroundPercent": 4.355,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-14T04:09:47Z",
+      "fixtureId": 999680112082284451,
+      "competition": "NFL"
+    }
+  ]
 }
