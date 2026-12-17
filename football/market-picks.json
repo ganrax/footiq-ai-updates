@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:50:34Z",
+  "generatedAt": "2026-12-17T16:45:46Z",
   "oddsSnapshotAt": "2026-12-17T13:50:34Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -9,11 +9,15 @@
   "profitabilityClaimed": false,
   "sportStatus": {
     "soccer": "selected",
-    "americanfootball": "selected"
+    "americanfootball": "selected",
+    "basketball": "selected",
+    "icehockey": "selected"
   },
   "evidence": {
     "soccer": "Own backtest, 12 458 matches, 5 leagues, 2019-2026: 60-70% market favourites won 66%, 70-80% favourites won 75% (well calibrated). Backing favourites consistently still returned about -1% on average because of the bookmaker margin: this is a ranking by likelihood, not a profitable strategy.",
-    "americanfootball": "NFL closing moneylines 2006-2026, 5474 games (docs/CALIBRATION_NFL.md): favourites at 65% or more won 75.6%, at 70% or more 78.8%, at 75% or more 82.0%, within about one percentage point of the market probability. Backing them at the closing line still returned about -1.5% to -1.8% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed."
+    "americanfootball": "NFL closing moneylines 2006-2026, 5474 games (docs/CALIBRATION_NFL.md): favourites at 65% or more won 75.6%, at 70% or more 78.8%, at 75% or more 82.0%, within about one percentage point of the market probability. Backing them at the closing line still returned about -1.5% to -1.8% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
+    "basketball": "NBA, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 884 games: favourites won within about one percentage point of the market probability in every bin; at 65% or more they won 76.3%, at 70% or more 79.5%, at 75% or more 82.7%. Backing them at the closing line still returned about -4% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
+    "icehockey": "NHL, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 666 games: favourites won close to the market probability in every bin (within 1.4 standard errors); at 65% or more they won 70.3% (14% of games), at 70% or more 75.5% (4% of games). Strong hockey favourites are rare, so the thresholds are lower than in basketball. Backing favourites at the closing line returned about -1%: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines."
   },
   "thresholds": {
     "safe": {
@@ -63,12 +67,44 @@
         "minCombinedProbabilityPercent": 55.0,
         "maxPicks": 1
       }
+    },
+    "basketball": {
+      "safe": {
+        "minProbabilityPercent": 75.0,
+        "maxPicks": 3
+      },
+      "top1": {
+        "minProbabilityPercent": 70.0,
+        "minBookmakers": 8,
+        "maxPicks": 1
+      },
+      "double": {
+        "minLegProbabilityPercent": 65.0,
+        "minCombinedProbabilityPercent": 55.0,
+        "maxPicks": 1
+      }
+    },
+    "icehockey": {
+      "safe": {
+        "minProbabilityPercent": 70.0,
+        "maxPicks": 3
+      },
+      "top1": {
+        "minProbabilityPercent": 65.0,
+        "minBookmakers": 8,
+        "maxPicks": 1
+      },
+      "double": {
+        "minLegProbabilityPercent": 62.0,
+        "minCombinedProbabilityPercent": 40.0,
+        "maxPicks": 1
+      }
     }
   },
-  "candidateCount": 5,
-  "rowCount": 6,
+  "candidateCount": 12,
+  "rowCount": 13,
   "skippedReasons": {
-    "already_started": 1
+    "too_few_bookmakers": 1
   },
   "categories": {
     "safe": [
@@ -84,7 +120,7 @@
         "selectionLabel": "Inter Milan",
         "probabilityPercent": 75.37,
         "fairOdds": 1.3269,
-        "bestPrice": 1.32,
+        "bestPrice": null,
         "bestPriceBookmaker": "Bet3000",
         "bookmakerCount": 64,
         "marginPercent": 3.72
@@ -101,10 +137,27 @@
         "selectionLabel": "Bayern Munich",
         "probabilityPercent": 72.55,
         "fairOdds": 1.3783,
-        "bestPrice": 1.43,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 63,
         "marginPercent": 3.76
+      },
+      {
+        "fixtureId": 705381585366580328,
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Los Angeles Chargers",
+        "awayTeam": "San Francisco 49ers",
+        "kickoff": "2026-12-18T01:15:00Z",
+        "selection": "Away",
+        "selectionLabel": "San Francisco 49ers",
+        "probabilityPercent": 85.31,
+        "fairOdds": 1.1722,
+        "bestPrice": 1.194,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 78,
+        "marginPercent": 4.52
       }
     ],
     "top1": [
@@ -120,10 +173,61 @@
         "selectionLabel": "Inter Milan",
         "probabilityPercent": 75.37,
         "fairOdds": 1.3269,
-        "bestPrice": 1.32,
+        "bestPrice": null,
         "bestPriceBookmaker": "Bet3000",
         "bookmakerCount": 64,
         "marginPercent": 3.72
+      },
+      {
+        "fixtureId": 705381585366580328,
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Los Angeles Chargers",
+        "awayTeam": "San Francisco 49ers",
+        "kickoff": "2026-12-18T01:15:00Z",
+        "selection": "Away",
+        "selectionLabel": "San Francisco 49ers",
+        "probabilityPercent": 85.31,
+        "fairOdds": 1.1722,
+        "bestPrice": 1.194,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 78,
+        "marginPercent": 4.52
+      },
+      {
+        "fixtureId": 259094479539081202,
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Philadelphia 76ers",
+        "awayTeam": "Dallas Mavericks",
+        "kickoff": "2026-12-18T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Philadelphia 76ers",
+        "probabilityPercent": 73.96,
+        "fairOdds": 1.352,
+        "bestPrice": 1.361,
+        "bestPriceBookmaker": "Fanatics Markets",
+        "bookmakerCount": 93,
+        "marginPercent": 4.52
+      },
+      {
+        "fixtureId": 123055904205022127,
+        "sport": "icehockey",
+        "competition": "NHL",
+        "country": null,
+        "homeTeam": "Tampa Bay Lightning",
+        "awayTeam": "Calgary Flames",
+        "kickoff": "2026-12-18T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Tampa Bay Lightning",
+        "probabilityPercent": 68.29,
+        "fairOdds": 1.4644,
+        "bestPrice": 1.481,
+        "bestPriceBookmaker": "Fanatics Markets",
+        "bookmakerCount": 34,
+        "marginPercent": 4.14
       }
     ],
     "double": [
@@ -141,7 +245,7 @@
             "selectionLabel": "Inter Milan",
             "probabilityPercent": 75.37,
             "fairOdds": 1.3269,
-            "bestPrice": 1.32,
+            "bestPrice": null,
             "bestPriceBookmaker": "Bet3000",
             "bookmakerCount": 64,
             "marginPercent": 3.72
@@ -158,14 +262,55 @@
             "selectionLabel": "Bayern Munich",
             "probabilityPercent": 72.55,
             "fairOdds": 1.3783,
-            "bestPrice": 1.43,
+            "bestPrice": null,
             "bestPriceBookmaker": "Betfair Exchange",
             "bookmakerCount": 63,
             "marginPercent": 3.76
           }
         ],
         "combinedProbabilityPercent": 54.68,
-        "combinedBestPrice": 1.89,
+        "combinedBestPrice": null,
+        "independenceAssumed": true
+      },
+      {
+        "legs": [
+          {
+            "fixtureId": 123055904205022127,
+            "sport": "icehockey",
+            "competition": "NHL",
+            "country": null,
+            "homeTeam": "Tampa Bay Lightning",
+            "awayTeam": "Calgary Flames",
+            "kickoff": "2026-12-18T00:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Tampa Bay Lightning",
+            "probabilityPercent": 68.29,
+            "fairOdds": 1.4644,
+            "bestPrice": 1.481,
+            "bestPriceBookmaker": "Fanatics Markets",
+            "bookmakerCount": 34,
+            "marginPercent": 4.14
+          },
+          {
+            "fixtureId": 1142371087329090357,
+            "sport": "icehockey",
+            "competition": "NHL",
+            "country": null,
+            "homeTeam": "Washington Capitals",
+            "awayTeam": "Detroit Red Wings",
+            "kickoff": "2026-12-18T00:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Washington Capitals",
+            "probabilityPercent": 64.15,
+            "fairOdds": 1.5589,
+            "bestPrice": 1.56,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 34,
+            "marginPercent": 3.86
+          }
+        ],
+        "combinedProbabilityPercent": 43.81,
+        "combinedBestPrice": 2.31,
         "independenceAssumed": true
       }
     ]
