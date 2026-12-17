@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T04:09:48Z",
-  "oddsSnapshotAt": "2026-12-14T04:09:47Z",
+  "generatedAt": "2026-12-17T13:50:34Z",
+  "oddsSnapshotAt": "2026-12-17T13:50:34Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -65,33 +65,109 @@
       }
     }
   },
-  "candidateCount": 1,
-  "rowCount": 11,
+  "candidateCount": 5,
+  "rowCount": 6,
   "skippedReasons": {
-    "already_started": 9,
-    "odds_snapshot_too_old": 1
+    "already_started": 1
   },
   "categories": {
-    "safe": [],
-    "top1": [
+    "safe": [
       {
-        "fixtureId": 999680112082284451,
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Jacksonville Jaguars",
-        "awayTeam": "Pittsburgh Steelers",
-        "kickoff": "2026-12-15T01:15:00Z",
+        "fixtureId": 595475455275471962,
+        "sport": "soccer",
+        "competition": "Serie A",
+        "country": "Italy",
+        "homeTeam": "Lecce",
+        "awayTeam": "Inter Milan",
+        "kickoff": "2026-12-18T19:45:00Z",
+        "selection": "Away",
+        "selectionLabel": "Inter Milan",
+        "probabilityPercent": 75.37,
+        "fairOdds": 1.3269,
+        "bestPrice": 1.32,
+        "bestPriceBookmaker": "Bet3000",
+        "bookmakerCount": 64,
+        "marginPercent": 3.72
+      },
+      {
+        "fixtureId": 343796245650169254,
+        "sport": "soccer",
+        "competition": "Bundesliga",
+        "country": "Germany",
+        "homeTeam": "Bayern Munich",
+        "awayTeam": "SV Werder Bremen",
+        "kickoff": "2026-12-18T19:30:00Z",
         "selection": "Home",
-        "selectionLabel": "Jacksonville Jaguars",
-        "probabilityPercent": 71.89,
-        "fairOdds": 1.391,
-        "bestPrice": 1.39,
+        "selectionLabel": "Bayern Munich",
+        "probabilityPercent": 72.55,
+        "fairOdds": 1.3783,
+        "bestPrice": 1.43,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 72,
-        "marginPercent": 4.36
+        "bookmakerCount": 63,
+        "marginPercent": 3.76
       }
     ],
-    "double": []
+    "top1": [
+      {
+        "fixtureId": 595475455275471962,
+        "sport": "soccer",
+        "competition": "Serie A",
+        "country": "Italy",
+        "homeTeam": "Lecce",
+        "awayTeam": "Inter Milan",
+        "kickoff": "2026-12-18T19:45:00Z",
+        "selection": "Away",
+        "selectionLabel": "Inter Milan",
+        "probabilityPercent": 75.37,
+        "fairOdds": 1.3269,
+        "bestPrice": 1.32,
+        "bestPriceBookmaker": "Bet3000",
+        "bookmakerCount": 64,
+        "marginPercent": 3.72
+      }
+    ],
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 595475455275471962,
+            "sport": "soccer",
+            "competition": "Serie A",
+            "country": "Italy",
+            "homeTeam": "Lecce",
+            "awayTeam": "Inter Milan",
+            "kickoff": "2026-12-18T19:45:00Z",
+            "selection": "Away",
+            "selectionLabel": "Inter Milan",
+            "probabilityPercent": 75.37,
+            "fairOdds": 1.3269,
+            "bestPrice": 1.32,
+            "bestPriceBookmaker": "Bet3000",
+            "bookmakerCount": 64,
+            "marginPercent": 3.72
+          },
+          {
+            "fixtureId": 343796245650169254,
+            "sport": "soccer",
+            "competition": "Bundesliga",
+            "country": "Germany",
+            "homeTeam": "Bayern Munich",
+            "awayTeam": "SV Werder Bremen",
+            "kickoff": "2026-12-18T19:30:00Z",
+            "selection": "Home",
+            "selectionLabel": "Bayern Munich",
+            "probabilityPercent": 72.55,
+            "fairOdds": 1.3783,
+            "bestPrice": 1.43,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 63,
+            "marginPercent": 3.76
+          }
+        ],
+        "combinedProbabilityPercent": 54.68,
+        "combinedBestPrice": 1.89,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
