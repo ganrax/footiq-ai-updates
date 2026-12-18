@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:27:16Z",
+  "generatedAt": "2026-12-18T16:25:16Z",
   "oddsSnapshotAt": "2026-12-18T13:27:16Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -101,12 +101,9 @@
       }
     }
   },
-  "candidateCount": 4,
-  "rowCount": 12,
-  "skippedReasons": {
-    "already_started": 7,
-    "odds_snapshot_too_old": 1
-  },
+  "candidateCount": 11,
+  "rowCount": 11,
+  "skippedReasons": {},
   "categories": {
     "safe": [
       {
@@ -121,10 +118,44 @@
         "selectionLabel": "Manchester City",
         "probabilityPercent": 77.82,
         "fairOdds": 1.285,
-        "bestPrice": 1.27,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 9,
         "marginPercent": 4.61
+      },
+      {
+        "fixtureId": 659312427382949217,
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Philadelphia Eagles",
+        "awayTeam": "Seattle Seahawks",
+        "kickoff": "2026-12-19T22:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Seattle Seahawks",
+        "probabilityPercent": 86.14,
+        "fairOdds": 1.1609,
+        "bestPrice": 1.18,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 74,
+        "marginPercent": 4.91
+      },
+      {
+        "fixtureId": 948915600520576674,
+        "sport": "icehockey",
+        "competition": "NHL",
+        "country": null,
+        "homeTeam": "Ottawa Senators",
+        "awayTeam": "Chicago Blackhawks",
+        "kickoff": "2026-12-18T18:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Ottawa Senators",
+        "probabilityPercent": 76.79,
+        "fairOdds": 1.3023,
+        "bestPrice": 1.32,
+        "bestPriceBookmaker": "Matchbook",
+        "bookmakerCount": 34,
+        "marginPercent": 4.08
       }
     ],
     "top1": [
@@ -140,12 +171,88 @@
         "selectionLabel": "Manchester City",
         "probabilityPercent": 77.82,
         "fairOdds": 1.285,
-        "bestPrice": 1.27,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 9,
         "marginPercent": 4.61
+      },
+      {
+        "fixtureId": 659312427382949217,
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Philadelphia Eagles",
+        "awayTeam": "Seattle Seahawks",
+        "kickoff": "2026-12-19T22:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Seattle Seahawks",
+        "probabilityPercent": 86.14,
+        "fairOdds": 1.1609,
+        "bestPrice": 1.18,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 74,
+        "marginPercent": 4.91
+      },
+      {
+        "fixtureId": 948915600520576674,
+        "sport": "icehockey",
+        "competition": "NHL",
+        "country": null,
+        "homeTeam": "Ottawa Senators",
+        "awayTeam": "Chicago Blackhawks",
+        "kickoff": "2026-12-18T18:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Ottawa Senators",
+        "probabilityPercent": 76.79,
+        "fairOdds": 1.3023,
+        "bestPrice": 1.32,
+        "bestPriceBookmaker": "Matchbook",
+        "bookmakerCount": 34,
+        "marginPercent": 4.08
       }
     ],
-    "double": []
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 948915600520576674,
+            "sport": "icehockey",
+            "competition": "NHL",
+            "country": null,
+            "homeTeam": "Ottawa Senators",
+            "awayTeam": "Chicago Blackhawks",
+            "kickoff": "2026-12-18T18:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Ottawa Senators",
+            "probabilityPercent": 76.79,
+            "fairOdds": 1.3023,
+            "bestPrice": 1.32,
+            "bestPriceBookmaker": "Matchbook",
+            "bookmakerCount": 34,
+            "marginPercent": 4.08
+          },
+          {
+            "fixtureId": 847968908983933178,
+            "sport": "icehockey",
+            "competition": "NHL",
+            "country": null,
+            "homeTeam": "Pittsburgh Penguins",
+            "awayTeam": "Seattle Kraken",
+            "kickoff": "2026-12-19T00:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Pittsburgh Penguins",
+            "probabilityPercent": 63.66,
+            "fairOdds": 1.5709,
+            "bestPrice": 1.563,
+            "bestPriceBookmaker": "Kalshi",
+            "bookmakerCount": 33,
+            "marginPercent": 3.96
+          }
+        ],
+        "combinedProbabilityPercent": 48.88,
+        "combinedBestPrice": 2.06,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
