@@ -1,45 +1,11 @@
 {
   "feedType": "footiq-ai-two-way-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:25:15Z",
+  "generatedAt": "2026-12-18T22:57:22Z",
   "label": "market_consensus_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
   "rows": [
-    {
-      "providerEventId": "28165cb79aed9530ea5a0df4d63d7a2c",
-      "sport": "icehockey",
-      "league": "nhl",
-      "homeTeam": "Ottawa Senators",
-      "awayTeam": "Chicago Blackhawks",
-      "kickoff": "2026-12-18T18:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 76.786,
-        "Away": 23.214
-      },
-      "fairOdds": {
-        "Home": 1.3023,
-        "Away": 4.3077
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.32,
-          "bookmaker": "Matchbook",
-          "ageSec": 232.0
-        },
-        "Away": {
-          "odds": 4.2,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 353.0
-        }
-      },
-      "bookmakerCount": 34,
-      "averageBookmakerOverroundPercent": 4.082,
-      "dataQuality": "adequate",
-      "snapshotAt": "2026-12-18T16:25:16Z",
-      "fixtureId": 948915600520576674,
-      "competition": "NHL"
-    },
     {
       "providerEventId": "16b72f87593ad9a96105878b7daf4f0a",
       "sport": "icehockey",
@@ -48,29 +14,29 @@
       "awayTeam": "Detroit Red Wings",
       "kickoff": "2026-12-19T00:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 60.469,
-        "Away": 39.531
+        "Home": 57.871,
+        "Away": 42.129
       },
       "fairOdds": {
-        "Home": 1.6538,
-        "Away": 2.5296
+        "Home": 1.728,
+        "Away": 2.3737
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.606,
-          "bookmaker": "Pinnacle",
-          "ageSec": 143.0
+          "odds": 1.74,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 197.0
         },
         "Away": {
-          "odds": 2.49,
-          "bookmaker": "Pinnacle",
-          "ageSec": 143.0
+          "odds": 2.41,
+          "bookmaker": "Fanatics Markets",
+          "ageSec": 304.0
         }
       },
-      "bookmakerCount": 34,
-      "averageBookmakerOverroundPercent": 3.707,
+      "bookmakerCount": 31,
+      "averageBookmakerOverroundPercent": 3.622,
       "dataQuality": "adequate",
-      "snapshotAt": "2026-12-18T16:25:16Z",
+      "snapshotAt": "2026-12-18T22:57:22Z",
       "fixtureId": 14925625831428470,
       "competition": "NHL"
     },
@@ -82,29 +48,29 @@
       "awayTeam": "Nashville Predators",
       "kickoff": "2026-12-19T00:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 48.957,
-        "Away": 51.043
+        "Home": 47.188,
+        "Away": 52.812
       },
       "fairOdds": {
-        "Home": 2.0426,
-        "Away": 1.9591
+        "Home": 2.1192,
+        "Away": 1.8935
       },
       "bestPrices": {
         "Home": {
-          "odds": 2.01,
-          "bookmaker": "Pinnacle",
-          "ageSec": 143.0
+          "odds": 2.14,
+          "bookmaker": "Matchbook",
+          "ageSec": 120.0
         },
         "Away": {
-          "odds": 1.91,
-          "bookmaker": "Bally Bet",
-          "ageSec": 123.0
+          "odds": 1.905,
+          "bookmaker": "Fanatics Markets",
+          "ageSec": 2584.0
         }
       },
-      "bookmakerCount": 34,
-      "averageBookmakerOverroundPercent": 4.021,
+      "bookmakerCount": 31,
+      "averageBookmakerOverroundPercent": 3.835,
       "dataQuality": "adequate",
-      "snapshotAt": "2026-12-18T16:25:16Z",
+      "snapshotAt": "2026-12-18T22:57:22Z",
       "fixtureId": 294840310189242682,
       "competition": "NHL"
     },
@@ -116,29 +82,29 @@
       "awayTeam": "Oklahoma City Thunder",
       "kickoff": "2026-12-19T00:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 38.166,
-        "Away": 61.834
+        "Home": 39.599,
+        "Away": 60.401
       },
       "fairOdds": {
-        "Home": 2.6202,
-        "Away": 1.6172
+        "Home": 2.5253,
+        "Away": 1.6556
       },
       "bestPrices": {
         "Home": {
-          "odds": 2.56,
-          "bookmaker": "Smarkets",
-          "ageSec": 105.0
+          "odds": 2.52,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 280.0
         },
         "Away": {
-          "odds": 1.64,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 474.0
+          "odds": 1.65,
+          "bookmaker": "Smarkets",
+          "ageSec": 133.0
         }
       },
-      "bookmakerCount": 92,
-      "averageBookmakerOverroundPercent": 4.462,
+      "bookmakerCount": 86,
+      "averageBookmakerOverroundPercent": 4.689,
       "dataQuality": "adequate",
-      "snapshotAt": "2026-12-18T16:25:15Z",
+      "snapshotAt": "2026-12-18T22:57:22Z",
       "fixtureId": 305244094328731148,
       "competition": "NBA"
     },
@@ -150,29 +116,29 @@
       "awayTeam": "Seattle Kraken",
       "kickoff": "2026-12-19T00:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 63.66,
-        "Away": 36.34
+        "Home": 63.866,
+        "Away": 36.134
       },
       "fairOdds": {
-        "Home": 1.5709,
-        "Away": 2.7518
+        "Home": 1.5658,
+        "Away": 2.7675
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.563,
-          "bookmaker": "Kalshi",
-          "ageSec": 2151.0
+          "odds": 1.58,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 432.0
         },
         "Away": {
-          "odds": 2.778,
-          "bookmaker": "Kalshi",
-          "ageSec": 2151.0
+          "odds": 2.74,
+          "bookmaker": "Fanatics Markets",
+          "ageSec": 2644.0
         }
       },
-      "bookmakerCount": 33,
-      "averageBookmakerOverroundPercent": 3.961,
+      "bookmakerCount": 25,
+      "averageBookmakerOverroundPercent": 3.69,
       "dataQuality": "adequate",
-      "snapshotAt": "2026-12-18T16:25:16Z",
+      "snapshotAt": "2026-12-18T22:57:22Z",
       "fixtureId": 847968908983933178,
       "competition": "NHL"
     },
@@ -184,29 +150,29 @@
       "awayTeam": "Seattle Seahawks",
       "kickoff": "2026-12-19T22:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 13.863,
-        "Away": 86.137
+        "Home": 13.758,
+        "Away": 86.242
       },
       "fairOdds": {
-        "Home": 7.2132,
-        "Away": 1.1609
+        "Home": 7.2685,
+        "Away": 1.1595
       },
       "bestPrices": {
         "Home": {
-          "odds": 6.6,
+          "odds": 6.2,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 238.0
+          "ageSec": 1709.0
         },
         "Away": {
           "odds": 1.18,
-          "bookmaker": "Polymarket US",
-          "ageSec": 345.0
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 1709.0
         }
       },
-      "bookmakerCount": 74,
-      "averageBookmakerOverroundPercent": 4.908,
+      "bookmakerCount": 52,
+      "averageBookmakerOverroundPercent": 5.061,
       "dataQuality": "adequate",
-      "snapshotAt": "2026-12-18T16:25:14Z",
+      "snapshotAt": "2026-12-18T22:57:21Z",
       "fixtureId": 659312427382949217,
       "competition": "NFL"
     },
@@ -218,29 +184,29 @@
       "awayTeam": "Chicago Bears",
       "kickoff": "2026-12-20T01:20:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 59.341,
-        "Away": 40.659
+        "Home": 59.979,
+        "Away": 40.021
       },
       "fairOdds": {
-        "Home": 1.6852,
-        "Away": 2.4595
+        "Home": 1.6672,
+        "Away": 2.4987
       },
       "bestPrices": {
         "Home": {
           "odds": 1.65,
-          "bookmaker": "Matchbook",
-          "ageSec": 759.0
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3302.0
         },
         "Away": {
-          "odds": 2.532,
-          "bookmaker": "Polymarket US",
-          "ageSec": 517.0
+          "odds": 2.5,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 3302.0
         }
       },
-      "bookmakerCount": 74,
-      "averageBookmakerOverroundPercent": 4.476,
+      "bookmakerCount": 20,
+      "averageBookmakerOverroundPercent": 4.822,
       "dataQuality": "adequate",
-      "snapshotAt": "2026-12-18T16:25:14Z",
+      "snapshotAt": "2026-12-18T22:57:21Z",
       "fixtureId": 386954308520953605,
       "competition": "NFL"
     }
