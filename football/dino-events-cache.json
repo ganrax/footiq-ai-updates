@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "leagues": {
   "epl": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "1619d67be38a72389ed8c8e63a1cf0b3",
@@ -255,8 +255,8 @@
    ]
   },
   "efl_champ": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "25f5bd8ac79f1c0058dc0789e13f2e1a",
@@ -560,8 +560,8 @@
    ]
   },
   "england_league1": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "48d13a5580db65dc6db1229a573899ea",
@@ -904,8 +904,8 @@
    ]
   },
   "england_league2": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "bd8647751afcf7f7b717770ed9d25ec6",
@@ -1235,8 +1235,8 @@
    ]
   },
   "spl": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "2f0d4b0c3a364ba95bb05ad6d05698be",
@@ -1371,8 +1371,8 @@
    ]
   },
   "scotland_championship": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "25a18984668a3071c30ce92867febd28",
@@ -1520,8 +1520,8 @@
    ]
   },
   "spain_la_liga": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "f08f37f8e6667d678716d1d0e63a1b6f",
@@ -1760,8 +1760,8 @@
    ]
   },
   "spain_segunda_division": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "cfa6d18f51bbdc1ce4b562f8de6ce4c1",
@@ -1974,8 +1974,8 @@
    ]
   },
   "germany_bundesliga": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "08d067d0fec397763ec0b4c5bf9e682a",
@@ -2136,8 +2136,8 @@
    ]
   },
   "germany_bundesliga2": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "1cf68c6f1754b6da8f1e34fa932c2360",
@@ -2298,8 +2298,8 @@
    ]
   },
   "italy_serie_a": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "2b56351c7b8aaed70bc00aca1e3b5c8e",
@@ -2512,8 +2512,8 @@
    ]
   },
   "italy_serie_b": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "1388a848074d169d88a46ae87df133e6",
@@ -2713,8 +2713,8 @@
    ]
   },
   "france_ligue_one": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "9384954a2c7a5ea2537029baaa360dd1",
@@ -2758,8 +2758,8 @@
    ]
   },
   "france_ligue_two": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "0a22e921a68720206ce37c86c291a23a",
@@ -2777,8 +2777,8 @@
    ]
   },
   "netherlands_eredivisie": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "c9d2781d00977e80d32c00fd88181ba2",
@@ -2965,8 +2965,8 @@
    ]
   },
   "netherlands_eerste_divisie": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "0c6ad286355ad21fab3b673e9060150e",
@@ -3127,8 +3127,8 @@
    ]
   },
   "portugal_primeira_liga": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "77c1ec6c2e7ab842ad8653884f12e56d",
@@ -3263,8 +3263,8 @@
    ]
   },
   "portugal_liga_2": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "2656a4d8c9c50a273cffb1299edcfc24",
@@ -3412,8 +3412,8 @@
    ]
   },
   "belgium_first_div": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "e0388bb409941fe19714df6f666a2412",
@@ -3587,8 +3587,8 @@
    ]
   },
   "belgium_challenger_pro_league": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "8595e640f1cce7f0b885dffa41eeb26f",
@@ -3723,8 +3723,8 @@
    ]
   },
   "turkey_super_league": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "af1c98868aa27b5ae10bf9c552768306",
@@ -3859,8 +3859,8 @@
    ]
   },
   "turkey_1_lig": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "260f76f1c1d53a2b688fc87b8c29d670",
@@ -4021,8 +4021,8 @@
    ]
   },
   "greece_super_league": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "7c532309f308941a3f5a0c6b19ca95e1",
@@ -4144,18 +4144,18 @@
    ]
   },
   "austria_bundesliga": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": []
   },
   "austria_2_liga": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": []
   },
   "switzerland_superleague": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "379e61a91431bd41284a2a4306732fda",
@@ -4238,8 +4238,8 @@
    ]
   },
   "switzerland_challenge_league": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "08c823edefa123173a909c744bf03f7b",
@@ -4309,8 +4309,8 @@
    ]
   },
   "norway_eliteserien": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "d9cb5b19bc18a1b7e52cbbe204cc6ba5",
@@ -4328,8 +4328,8 @@
    ]
   },
   "poland_ekstraklasa": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "011486379f161645f79e281718fe2a9e",
@@ -4373,8 +4373,8 @@
    ]
   },
   "poland_i_liga": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "0a2cf9aef220b342b110cf7f64668809",
@@ -4392,8 +4392,8 @@
    ]
   },
   "czech_first_league": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "733b5df44b46425cda1b6e68270e05e5",
@@ -4411,8 +4411,8 @@
    ]
   },
   "hungary_nb_i": {
-   "checkedAt": "2026-12-17T21:11:34+00:00",
-   "coveredUntil": "2026-12-20T21:11:34+00:00",
+   "checkedAt": "2026-12-18T00:32:11+00:00",
+   "coveredUntil": "2026-12-21T00:32:11+00:00",
    "events": [
     {
      "providerFixtureId": "68c923fcf37a94377380ea92adc6fca6",
