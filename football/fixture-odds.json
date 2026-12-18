@@ -1,15 +1,15 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:02:00.029159Z",
-  "fixturesGeneratedAt": "2026-12-17T21:11:34+00:00",
+  "generatedAt": "2026-12-18T13:27:16.318309Z",
+  "fixturesGeneratedAt": "2026-12-18T06:32:54+00:00",
   "fixturesProvider": "DinoMarkets",
-  "oddsSnapshotAt": "2026-12-18T01:01:59+00:00",
-  "oddsGeneratedAt": "2026-12-18T01:01:58+00:00",
+  "oddsSnapshotAt": "2026-12-18T13:27:16+00:00",
+  "oddsGeneratedAt": "2026-12-18T13:27:15+00:00",
   "devigMethod": "shin",
   "fixtureCount": 197,
-  "oddsFixtureCount": 5,
-  "boundCount": 5,
+  "oddsFixtureCount": 4,
+  "boundCount": 4,
   "unmatchedOddsCount": 0,
   "rejectedCount": 0,
   "fixtures": [
@@ -19,40 +19,40 @@
       "awayTeam": "Newcastle United",
       "kickoff": "2026-12-19T12:30:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 48.859,
-        "Draw": 24.823,
-        "Away": 26.317
+        "Home": 48.839,
+        "Draw": 24.641,
+        "Away": 26.52
       },
       "fairOdds": {
-        "Home": 2.0467,
-        "Draw": 4.0284,
-        "Away": 3.7998
+        "Home": 2.0475,
+        "Draw": 4.0583,
+        "Away": 3.7708
       },
       "averageOdds": {
-        "Home": 1.9711,
-        "Draw": 3.7889,
-        "Away": 3.5833
+        "Home": 1.9753,
+        "Draw": 3.8267,
+        "Away": 3.5667
       },
       "bestPrices": {
         "Home": {
           "odds": 2.0,
           "bookmaker": "Bet3000",
-          "ageSec": 1246.0
+          "ageSec": 1030.0
         },
         "Draw": {
-          "odds": 3.9,
+          "odds": 3.95,
           "bookmaker": "Fortuna Czechia",
-          "ageSec": 3522.0
+          "ageSec": 2163.0
         },
         "Away": {
           "odds": 3.65,
-          "bookmaker": "Bet3000",
-          "ageSec": 1246.0
+          "bookmaker": "Fortuna Czechia",
+          "ageSec": 2163.0
         }
       },
-      "bookmakerCount": 9,
+      "bookmakerCount": 15,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 5.06,
+      "averageBookmakerOverroundPercent": 4.812,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
@@ -64,85 +64,40 @@
       "awayTeam": "Fulham",
       "kickoff": "2026-12-19T15:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 53.198,
-        "Draw": 25.746,
-        "Away": 21.057
+        "Home": 53.43,
+        "Draw": 25.664,
+        "Away": 20.906
       },
       "fairOdds": {
-        "Home": 1.8798,
-        "Draw": 3.8842,
-        "Away": 4.7491
+        "Home": 1.8716,
+        "Draw": 3.8965,
+        "Away": 4.7832
       },
       "averageOdds": {
-        "Home": 1.87,
-        "Draw": 3.85,
-        "Away": 4.7
+        "Home": 1.8191,
+        "Draw": 3.7136,
+        "Away": 4.5227
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.87,
+          "odds": 1.86,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 3216.0
+          "ageSec": 2067.0
         },
         "Draw": {
           "odds": 3.85,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 3216.0
+          "ageSec": 2067.0
         },
         "Away": {
-          "odds": 4.7,
+          "odds": 4.8,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 3216.0
+          "ageSec": 2067.0
         }
       },
-      "bookmakerCount": 2,
-      "dataQuality": "limited",
-      "averageBookmakerOverroundPercent": 0.727,
-      "binding": {
-        "reason": "same_provider_fixture_id",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 407835274226780162,
-      "homeTeam": "AFC Bournemouth",
-      "awayTeam": "Coventry City",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 69.714,
-        "Draw": 17.824,
-        "Away": 12.462
-      },
-      "fairOdds": {
-        "Home": 1.4344,
-        "Draw": 5.6105,
-        "Away": 8.0245
-      },
-      "averageOdds": {
-        "Home": 1.3893,
-        "Draw": 5.1536,
-        "Away": 7.1643
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.42,
-          "bookmaker": "Bet3000",
-          "ageSec": 1246.0
-        },
-        "Draw": {
-          "odds": 5.5,
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 2645.0
-        },
-        "Away": {
-          "odds": 7.7,
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 2645.0
-        }
-      },
-      "bookmakerCount": 14,
+      "bookmakerCount": 11,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 5.387,
+      "averageBookmakerOverroundPercent": 4.065,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
@@ -154,40 +109,40 @@
       "awayTeam": "Hull City",
       "kickoff": "2026-12-19T15:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 77.893,
-        "Draw": 13.336,
-        "Away": 8.771
+        "Home": 77.823,
+        "Draw": 13.416,
+        "Away": 8.76
       },
       "fairOdds": {
-        "Home": 1.2838,
-        "Draw": 7.4985,
-        "Away": 11.4018
+        "Home": 1.285,
+        "Draw": 7.4537,
+        "Away": 11.415
       },
       "averageOdds": {
-        "Home": 1.2486,
-        "Draw": 6.7821,
-        "Away": 9.95
+        "Home": 1.2523,
+        "Draw": 6.8089,
+        "Away": 10.1222
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.26,
-          "bookmaker": "Bet3000",
-          "ageSec": 128.0
+          "odds": 1.27,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 327.0
         },
         "Draw": {
           "odds": 7.4,
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 1108.0
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 327.0
         },
         "Away": {
-          "odds": 11.5,
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 1108.0
+          "odds": 12.0,
+          "bookmaker": "Veikkaus",
+          "ageSec": 1884.0
         }
       },
-      "bookmakerCount": 14,
+      "bookmakerCount": 9,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.978,
+      "averageBookmakerOverroundPercent": 4.61,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
@@ -199,40 +154,40 @@
       "awayTeam": "Tottenham Hotspur",
       "kickoff": "2026-12-19T17:30:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 52.317,
-        "Draw": 24.21,
-        "Away": 23.473
+        "Home": 52.622,
+        "Draw": 24.086,
+        "Away": 23.291
       },
       "fairOdds": {
-        "Home": 1.9114,
-        "Draw": 4.1306,
-        "Away": 4.2602
+        "Home": 1.9003,
+        "Draw": 4.1517,
+        "Away": 4.2935
       },
       "averageOdds": {
-        "Home": 1.8536,
-        "Draw": 3.9138,
-        "Away": 4.0323
+        "Home": 1.8311,
+        "Draw": 3.8889,
+        "Away": 4.0167
       },
       "bestPrices": {
         "Home": {
           "odds": 1.91,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 220.0
+          "bookmaker": "Matchbook",
+          "ageSec": 1705.0
         },
         "Draw": {
           "odds": 4.0,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 220.0
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 298.0
         },
         "Away": {
-          "odds": 4.2,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 220.0
+          "odds": 4.3,
+          "bookmaker": "Matchbook",
+          "ageSec": 1705.0
         }
       },
-      "bookmakerCount": 13,
+      "bookmakerCount": 9,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.349,
+      "averageBookmakerOverroundPercent": 5.263,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
