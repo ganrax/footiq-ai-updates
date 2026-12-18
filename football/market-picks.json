@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:56:16Z",
-  "oddsSnapshotAt": "2026-12-17T20:01:51Z",
+  "generatedAt": "2026-12-18T01:02:00Z",
+  "oddsSnapshotAt": "2026-12-17T22:56:14Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,13 +101,31 @@
       }
     }
   },
-  "candidateCount": 10,
+  "candidateCount": 7,
   "rowCount": 13,
   "skippedReasons": {
-    "too_few_bookmakers": 3
+    "too_few_bookmakers": 1,
+    "already_started": 5
   },
   "categories": {
     "safe": [
+      {
+        "fixtureId": 499074227314901045,
+        "sport": "soccer",
+        "competition": "Premier League",
+        "country": "England",
+        "homeTeam": "Manchester City",
+        "awayTeam": "Hull City",
+        "kickoff": "2026-12-19T15:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Manchester City",
+        "probabilityPercent": 77.89,
+        "fairOdds": 1.2838,
+        "bestPrice": 1.26,
+        "bestPriceBookmaker": "Bet3000",
+        "bookmakerCount": 14,
+        "marginPercent": 4.98
+      },
       {
         "fixtureId": 705381585366580328,
         "sport": "americanfootball",
@@ -120,7 +138,7 @@
         "selectionLabel": "San Francisco 49ers",
         "probabilityPercent": 83.61,
         "fairOdds": 1.196,
-        "bestPrice": 1.21,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 78,
         "marginPercent": 4.58
@@ -128,6 +146,23 @@
     ],
     "top1": [
       {
+        "fixtureId": 499074227314901045,
+        "sport": "soccer",
+        "competition": "Premier League",
+        "country": "England",
+        "homeTeam": "Manchester City",
+        "awayTeam": "Hull City",
+        "kickoff": "2026-12-19T15:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Manchester City",
+        "probabilityPercent": 77.89,
+        "fairOdds": 1.2838,
+        "bestPrice": 1.26,
+        "bestPriceBookmaker": "Bet3000",
+        "bookmakerCount": 14,
+        "marginPercent": 4.98
+      },
+      {
         "fixtureId": 705381585366580328,
         "sport": "americanfootball",
         "competition": "NFL",
@@ -139,86 +174,52 @@
         "selectionLabel": "San Francisco 49ers",
         "probabilityPercent": 83.61,
         "fairOdds": 1.196,
-        "bestPrice": 1.21,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 78,
         "marginPercent": 4.58
-      },
-      {
-        "fixtureId": 259094479539081202,
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Philadelphia 76ers",
-        "awayTeam": "Dallas Mavericks",
-        "kickoff": "2026-12-18T00:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Philadelphia 76ers",
-        "probabilityPercent": 74.28,
-        "fairOdds": 1.3462,
-        "bestPrice": 1.361,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 93,
-        "marginPercent": 4.58
-      },
-      {
-        "fixtureId": 123055904205022127,
-        "sport": "icehockey",
-        "competition": "NHL",
-        "country": null,
-        "homeTeam": "Tampa Bay Lightning",
-        "awayTeam": "Calgary Flames",
-        "kickoff": "2026-12-18T00:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Tampa Bay Lightning",
-        "probabilityPercent": 68.39,
-        "fairOdds": 1.4623,
-        "bestPrice": 1.481,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 21,
-        "marginPercent": 3.83
       }
     ],
     "double": [
       {
         "legs": [
           {
-            "fixtureId": 123055904205022127,
-            "sport": "icehockey",
-            "competition": "NHL",
-            "country": null,
-            "homeTeam": "Tampa Bay Lightning",
-            "awayTeam": "Calgary Flames",
-            "kickoff": "2026-12-18T00:00:00Z",
+            "fixtureId": 499074227314901045,
+            "sport": "soccer",
+            "competition": "Premier League",
+            "country": "England",
+            "homeTeam": "Manchester City",
+            "awayTeam": "Hull City",
+            "kickoff": "2026-12-19T15:00:00Z",
             "selection": "Home",
-            "selectionLabel": "Tampa Bay Lightning",
-            "probabilityPercent": 68.39,
-            "fairOdds": 1.4623,
-            "bestPrice": 1.481,
-            "bestPriceBookmaker": "Fanatics Markets",
-            "bookmakerCount": 21,
-            "marginPercent": 3.83
+            "selectionLabel": "Manchester City",
+            "probabilityPercent": 77.89,
+            "fairOdds": 1.2838,
+            "bestPrice": 1.26,
+            "bestPriceBookmaker": "Bet3000",
+            "bookmakerCount": 14,
+            "marginPercent": 4.98
           },
           {
-            "fixtureId": 1142371087329090357,
-            "sport": "icehockey",
-            "competition": "NHL",
-            "country": null,
-            "homeTeam": "Washington Capitals",
-            "awayTeam": "Detroit Red Wings",
-            "kickoff": "2026-12-18T00:00:00Z",
+            "fixtureId": 407835274226780162,
+            "sport": "soccer",
+            "competition": "Premier League",
+            "country": "England",
+            "homeTeam": "AFC Bournemouth",
+            "awayTeam": "Coventry City",
+            "kickoff": "2026-12-19T15:00:00Z",
             "selection": "Home",
-            "selectionLabel": "Washington Capitals",
-            "probabilityPercent": 62.04,
-            "fairOdds": 1.6119,
-            "bestPrice": 1.62,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 33,
-            "marginPercent": 3.92
+            "selectionLabel": "AFC Bournemouth",
+            "probabilityPercent": 69.71,
+            "fairOdds": 1.4344,
+            "bestPrice": 1.42,
+            "bestPriceBookmaker": "Bet3000",
+            "bookmakerCount": 14,
+            "marginPercent": 5.39
           }
         ],
-        "combinedProbabilityPercent": 42.43,
-        "combinedBestPrice": 2.4,
+        "combinedProbabilityPercent": 54.3,
+        "combinedBestPrice": 1.79,
         "independenceAssumed": true
       }
     ]
