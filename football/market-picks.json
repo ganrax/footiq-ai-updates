@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T19:22:10Z",
-  "oddsSnapshotAt": "2026-12-19T15:32:22Z",
+  "generatedAt": "2026-12-19T22:25:11Z",
+  "oddsSnapshotAt": "2026-12-19T19:22:10Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,11 +101,10 @@
       }
     }
   },
-  "candidateCount": 9,
+  "candidateCount": 11,
   "rowCount": 13,
   "skippedReasons": {
-    "too_few_bookmakers": 2,
-    "already_started": 2
+    "too_few_bookmakers": 2
   },
   "categories": {
     "safe": [
@@ -122,28 +121,10 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 71.22,
         "fairOdds": 1.4041,
-        "bestPrice": 1.42,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 18,
         "marginPercent": 3.49
-      },
-      {
-        "fixtureId": 659312427382949217,
-        "providerEventId": "ebcee058ec3948e85303c22cee8b5ea4",
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Philadelphia Eagles",
-        "awayTeam": "Seattle Seahawks",
-        "kickoff": "2026-12-19T22:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "Seattle Seahawks",
-        "probabilityPercent": 86.41,
-        "fairOdds": 1.1573,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 74,
-        "marginPercent": 4.77
       }
     ],
     "top1": [
@@ -160,28 +141,28 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 71.22,
         "fairOdds": 1.4041,
-        "bestPrice": 1.42,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 18,
         "marginPercent": 3.49
       },
       {
-        "fixtureId": 659312427382949217,
-        "providerEventId": "ebcee058ec3948e85303c22cee8b5ea4",
-        "sport": "americanfootball",
-        "competition": "NFL",
+        "fixtureId": 119490532281302891,
+        "providerEventId": "fd70f93d112780078509f8eb9b743b4c",
+        "sport": "basketball",
+        "competition": "NBA",
         "country": null,
-        "homeTeam": "Philadelphia Eagles",
-        "awayTeam": "Seattle Seahawks",
-        "kickoff": "2026-12-19T22:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "Seattle Seahawks",
-        "probabilityPercent": 86.41,
-        "fairOdds": 1.1573,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 74,
-        "marginPercent": 4.77
+        "homeTeam": "Denver Nuggets",
+        "awayTeam": "Los Angeles Lakers",
+        "kickoff": "2026-12-20T02:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Denver Nuggets",
+        "probabilityPercent": 71.59,
+        "fairOdds": 1.3968,
+        "bestPrice": 1.439,
+        "bestPriceBookmaker": "Fanatics Markets",
+        "bookmakerCount": 87,
+        "marginPercent": 4.66
       }
     ],
     "double": []
