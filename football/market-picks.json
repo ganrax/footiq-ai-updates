@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:55:27Z",
-  "oddsSnapshotAt": "2026-12-18T22:57:21Z",
+  "generatedAt": "2026-12-19T12:49:31Z",
+  "oddsSnapshotAt": "2026-12-19T12:49:31Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -104,82 +104,94 @@
   "candidateCount": 4,
   "rowCount": 10,
   "skippedReasons": {
-    "too_few_bookmakers": 2,
-    "already_started": 4
+    "already_started": 4,
+    "odds_snapshot_too_old": 2
   },
   "categories": {
     "safe": [
       {
-        "fixtureId": 407835274226780162,
+        "fixtureId": 499074227314901045,
+        "providerEventId": "62932287428b8d40588bd246e30852b3",
         "sport": "soccer",
         "competition": "Premier League",
         "country": "England",
-        "homeTeam": "AFC Bournemouth",
-        "awayTeam": "Coventry City",
+        "homeTeam": "Manchester City",
+        "awayTeam": "Hull City",
         "kickoff": "2026-12-19T15:00:00Z",
         "selection": "Home",
-        "selectionLabel": "AFC Bournemouth",
-        "probabilityPercent": 70.18,
-        "fairOdds": 1.4248,
-        "bestPrice": 1.42,
-        "bestPriceBookmaker": "MaxBet",
-        "bookmakerCount": 9,
-        "marginPercent": 4.45
-      },
-      {
-        "fixtureId": 659312427382949217,
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Philadelphia Eagles",
-        "awayTeam": "Seattle Seahawks",
-        "kickoff": "2026-12-19T22:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "Seattle Seahawks",
-        "probabilityPercent": 86.24,
-        "fairOdds": 1.1595,
-        "bestPrice": null,
+        "selectionLabel": "Manchester City",
+        "probabilityPercent": 79.3,
+        "fairOdds": 1.2611,
+        "bestPrice": 1.25,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 52,
-        "marginPercent": 5.06
+        "bookmakerCount": 22,
+        "marginPercent": 4.59
       }
     ],
     "top1": [
       {
-        "fixtureId": 407835274226780162,
+        "fixtureId": 499074227314901045,
+        "providerEventId": "62932287428b8d40588bd246e30852b3",
         "sport": "soccer",
         "competition": "Premier League",
         "country": "England",
-        "homeTeam": "AFC Bournemouth",
-        "awayTeam": "Coventry City",
+        "homeTeam": "Manchester City",
+        "awayTeam": "Hull City",
         "kickoff": "2026-12-19T15:00:00Z",
         "selection": "Home",
-        "selectionLabel": "AFC Bournemouth",
-        "probabilityPercent": 70.18,
-        "fairOdds": 1.4248,
-        "bestPrice": 1.42,
-        "bestPriceBookmaker": "MaxBet",
-        "bookmakerCount": 9,
-        "marginPercent": 4.45
-      },
-      {
-        "fixtureId": 659312427382949217,
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Philadelphia Eagles",
-        "awayTeam": "Seattle Seahawks",
-        "kickoff": "2026-12-19T22:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "Seattle Seahawks",
-        "probabilityPercent": 86.24,
-        "fairOdds": 1.1595,
-        "bestPrice": null,
+        "selectionLabel": "Manchester City",
+        "probabilityPercent": 79.3,
+        "fairOdds": 1.2611,
+        "bestPrice": 1.25,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 52,
-        "marginPercent": 5.06
+        "bookmakerCount": 22,
+        "marginPercent": 4.59
       }
     ],
-    "double": []
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 499074227314901045,
+            "providerEventId": "62932287428b8d40588bd246e30852b3",
+            "sport": "soccer",
+            "competition": "Premier League",
+            "country": "England",
+            "homeTeam": "Manchester City",
+            "awayTeam": "Hull City",
+            "kickoff": "2026-12-19T15:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Manchester City",
+            "probabilityPercent": 79.3,
+            "fairOdds": 1.2611,
+            "bestPrice": 1.25,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 22,
+            "marginPercent": 4.59
+          },
+          {
+            "fixtureId": 407835274226780162,
+            "providerEventId": "6b104000c666406771df74bdb13af340",
+            "sport": "soccer",
+            "competition": "Premier League",
+            "country": "England",
+            "homeTeam": "AFC Bournemouth",
+            "awayTeam": "Coventry City",
+            "kickoff": "2026-12-19T15:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "AFC Bournemouth",
+            "probabilityPercent": 68.97,
+            "fairOdds": 1.4498,
+            "bestPrice": 1.44,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 31,
+            "marginPercent": 4.18
+          }
+        ],
+        "combinedProbabilityPercent": 54.69,
+        "combinedBestPrice": 1.8,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
