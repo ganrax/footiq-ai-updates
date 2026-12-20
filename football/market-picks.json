@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:44:45Z",
-  "oddsSnapshotAt": "2026-12-20T12:55:12Z",
+  "generatedAt": "2026-12-20T19:37:54Z",
+  "oddsSnapshotAt": "2026-12-20T15:44:44Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,31 +101,31 @@
       }
     }
   },
-  "candidateCount": 13,
-  "rowCount": 17,
+  "candidateCount": 10,
+  "rowCount": 16,
   "skippedReasons": {
-    "already_started": 3,
-    "too_few_bookmakers": 1
+    "too_few_bookmakers": 1,
+    "already_started": 5
   },
   "categories": {
     "safe": [
       {
-        "fixtureId": 1011154545949628788,
-        "providerEventId": "296d9b7afd3f885f55601e0e703b61c6",
+        "fixtureId": 153715898094406095,
+        "providerEventId": "d9a044ca2db59048365011a43dc0a19f",
         "sport": "soccer",
-        "competition": "Premier League",
-        "country": "England",
-        "homeTeam": "Arsenal",
-        "awayTeam": "Manchester United",
-        "kickoff": "2026-12-20T16:30:00Z",
-        "selection": "Home",
-        "selectionLabel": "Arsenal",
-        "probabilityPercent": 71.95,
-        "fairOdds": 1.3898,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 67,
-        "marginPercent": 3.32
+        "competition": "La Liga",
+        "country": "Spain",
+        "homeTeam": "Deportivo La Coruna",
+        "awayTeam": "Real Madrid",
+        "kickoff": "2026-12-20T20:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Real Madrid",
+        "probabilityPercent": 82.12,
+        "fairOdds": 1.2177,
+        "bestPrice": 1.23,
+        "bestPriceBookmaker": "bwin",
+        "bookmakerCount": 35,
+        "marginPercent": 4.9
       },
       {
         "fixtureId": 278925590620264535,
@@ -140,7 +140,7 @@
         "selectionLabel": "Miami Heat",
         "probabilityPercent": 85.14,
         "fairOdds": 1.1745,
-        "bestPrice": 1.18,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 89,
         "marginPercent": 4.68
@@ -148,22 +148,22 @@
     ],
     "top1": [
       {
-        "fixtureId": 1011154545949628788,
-        "providerEventId": "296d9b7afd3f885f55601e0e703b61c6",
+        "fixtureId": 153715898094406095,
+        "providerEventId": "d9a044ca2db59048365011a43dc0a19f",
         "sport": "soccer",
-        "competition": "Premier League",
-        "country": "England",
-        "homeTeam": "Arsenal",
-        "awayTeam": "Manchester United",
-        "kickoff": "2026-12-20T16:30:00Z",
-        "selection": "Home",
-        "selectionLabel": "Arsenal",
-        "probabilityPercent": 71.95,
-        "fairOdds": 1.3898,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 67,
-        "marginPercent": 3.32
+        "competition": "La Liga",
+        "country": "Spain",
+        "homeTeam": "Deportivo La Coruna",
+        "awayTeam": "Real Madrid",
+        "kickoff": "2026-12-20T20:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Real Madrid",
+        "probabilityPercent": 82.12,
+        "fairOdds": 1.2177,
+        "bestPrice": 1.23,
+        "bestPriceBookmaker": "bwin",
+        "bookmakerCount": 35,
+        "marginPercent": 4.9
       },
       {
         "fixtureId": 278925590620264535,
@@ -178,7 +178,7 @@
         "selectionLabel": "Miami Heat",
         "probabilityPercent": 85.14,
         "fairOdds": 1.1745,
-        "bestPrice": 1.18,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 89,
         "marginPercent": 4.68
@@ -200,7 +200,7 @@
             "selectionLabel": "Miami Heat",
             "probabilityPercent": 85.14,
             "fairOdds": 1.1745,
-            "bestPrice": 1.18,
+            "bestPrice": null,
             "bestPriceBookmaker": "Betfair Exchange",
             "bookmakerCount": 89,
             "marginPercent": 4.68
@@ -218,14 +218,14 @@
             "selectionLabel": "Houston Rockets",
             "probabilityPercent": 73.49,
             "fairOdds": 1.3607,
-            "bestPrice": 1.36,
+            "bestPrice": null,
             "bestPriceBookmaker": "Matchbook",
             "bookmakerCount": 91,
             "marginPercent": 4.67
           }
         ],
         "combinedProbabilityPercent": 62.57,
-        "combinedBestPrice": 1.6,
+        "combinedBestPrice": null,
         "independenceAssumed": true
       }
     ]
