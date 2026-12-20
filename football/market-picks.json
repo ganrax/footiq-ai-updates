@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:25:11Z",
-  "oddsSnapshotAt": "2026-12-19T19:22:10Z",
+  "generatedAt": "2026-12-20T00:08:24Z",
+  "oddsSnapshotAt": "2026-12-19T22:25:09Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,50 +101,51 @@
       }
     }
   },
-  "candidateCount": 11,
-  "rowCount": 13,
+  "candidateCount": 5,
+  "rowCount": 12,
   "skippedReasons": {
-    "too_few_bookmakers": 2
+    "too_few_bookmakers": 1,
+    "already_started": 6
   },
   "categories": {
     "safe": [
       {
-        "fixtureId": 1011154545949628788,
-        "providerEventId": "296d9b7afd3f885f55601e0e703b61c6",
+        "fixtureId": 782442972823710873,
+        "providerEventId": "d9aa6b40df7ac45f22eac221fc08c969",
         "sport": "soccer",
         "competition": "Premier League",
         "country": "England",
-        "homeTeam": "Arsenal",
-        "awayTeam": "Manchester United",
-        "kickoff": "2026-12-20T16:30:00Z",
+        "homeTeam": "Brighton and Hove Albion",
+        "awayTeam": "Ipswich Town",
+        "kickoff": "2026-12-20T14:00:00Z",
         "selection": "Home",
-        "selectionLabel": "Arsenal",
-        "probabilityPercent": 71.22,
-        "fairOdds": 1.4041,
-        "bestPrice": null,
+        "selectionLabel": "Brighton and Hove Albion",
+        "probabilityPercent": 74.3,
+        "fairOdds": 1.3458,
+        "bestPrice": 1.35,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 18,
-        "marginPercent": 3.49
+        "bookmakerCount": 10,
+        "marginPercent": 4.24
       }
     ],
     "top1": [
       {
-        "fixtureId": 1011154545949628788,
-        "providerEventId": "296d9b7afd3f885f55601e0e703b61c6",
+        "fixtureId": 782442972823710873,
+        "providerEventId": "d9aa6b40df7ac45f22eac221fc08c969",
         "sport": "soccer",
         "competition": "Premier League",
         "country": "England",
-        "homeTeam": "Arsenal",
-        "awayTeam": "Manchester United",
-        "kickoff": "2026-12-20T16:30:00Z",
+        "homeTeam": "Brighton and Hove Albion",
+        "awayTeam": "Ipswich Town",
+        "kickoff": "2026-12-20T14:00:00Z",
         "selection": "Home",
-        "selectionLabel": "Arsenal",
-        "probabilityPercent": 71.22,
-        "fairOdds": 1.4041,
-        "bestPrice": null,
+        "selectionLabel": "Brighton and Hove Albion",
+        "probabilityPercent": 74.3,
+        "fairOdds": 1.3458,
+        "bestPrice": 1.35,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 18,
-        "marginPercent": 3.49
+        "bookmakerCount": 10,
+        "marginPercent": 4.24
       },
       {
         "fixtureId": 119490532281302891,
@@ -159,12 +160,56 @@
         "selectionLabel": "Denver Nuggets",
         "probabilityPercent": 71.59,
         "fairOdds": 1.3968,
-        "bestPrice": 1.439,
+        "bestPrice": null,
         "bestPriceBookmaker": "Fanatics Markets",
         "bookmakerCount": 87,
         "marginPercent": 4.66
       }
     ],
-    "double": []
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 782442972823710873,
+            "providerEventId": "d9aa6b40df7ac45f22eac221fc08c969",
+            "sport": "soccer",
+            "competition": "Premier League",
+            "country": "England",
+            "homeTeam": "Brighton and Hove Albion",
+            "awayTeam": "Ipswich Town",
+            "kickoff": "2026-12-20T14:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Brighton and Hove Albion",
+            "probabilityPercent": 74.3,
+            "fairOdds": 1.3458,
+            "bestPrice": 1.35,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 10,
+            "marginPercent": 4.24
+          },
+          {
+            "fixtureId": 1011154545949628788,
+            "providerEventId": "296d9b7afd3f885f55601e0e703b61c6",
+            "sport": "soccer",
+            "competition": "Premier League",
+            "country": "England",
+            "homeTeam": "Arsenal",
+            "awayTeam": "Manchester United",
+            "kickoff": "2026-12-20T16:30:00Z",
+            "selection": "Home",
+            "selectionLabel": "Arsenal",
+            "probabilityPercent": 69.74,
+            "fairOdds": 1.4339,
+            "bestPrice": 1.42,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 12,
+            "marginPercent": 4.31
+          }
+        ],
+        "combinedProbabilityPercent": 51.82,
+        "combinedBestPrice": 1.92,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
