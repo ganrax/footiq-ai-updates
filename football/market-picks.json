@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:08:24Z",
-  "oddsSnapshotAt": "2026-12-19T22:25:09Z",
+  "generatedAt": "2026-12-20T12:55:12Z",
+  "oddsSnapshotAt": "2026-12-20T12:55:12Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,11 +101,11 @@
       }
     }
   },
-  "candidateCount": 5,
-  "rowCount": 12,
+  "candidateCount": 4,
+  "rowCount": 14,
   "skippedReasons": {
     "too_few_bookmakers": 1,
-    "already_started": 6
+    "already_started": 9
   },
   "categories": {
     "safe": [
@@ -120,12 +120,30 @@
         "kickoff": "2026-12-20T14:00:00Z",
         "selection": "Home",
         "selectionLabel": "Brighton and Hove Albion",
-        "probabilityPercent": 74.3,
-        "fairOdds": 1.3458,
-        "bestPrice": 1.35,
+        "probabilityPercent": 76.37,
+        "fairOdds": 1.3094,
+        "bestPrice": 1.31,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 10,
-        "marginPercent": 4.24
+        "bookmakerCount": 34,
+        "marginPercent": 4.22
+      },
+      {
+        "fixtureId": 1011154545949628788,
+        "providerEventId": "296d9b7afd3f885f55601e0e703b61c6",
+        "sport": "soccer",
+        "competition": "Premier League",
+        "country": "England",
+        "homeTeam": "Arsenal",
+        "awayTeam": "Manchester United",
+        "kickoff": "2026-12-20T16:30:00Z",
+        "selection": "Home",
+        "selectionLabel": "Arsenal",
+        "probabilityPercent": 71.95,
+        "fairOdds": 1.3898,
+        "bestPrice": 1.41,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 67,
+        "marginPercent": 3.32
       }
     ],
     "top1": [
@@ -140,30 +158,12 @@
         "kickoff": "2026-12-20T14:00:00Z",
         "selection": "Home",
         "selectionLabel": "Brighton and Hove Albion",
-        "probabilityPercent": 74.3,
-        "fairOdds": 1.3458,
-        "bestPrice": 1.35,
+        "probabilityPercent": 76.37,
+        "fairOdds": 1.3094,
+        "bestPrice": 1.31,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 10,
-        "marginPercent": 4.24
-      },
-      {
-        "fixtureId": 119490532281302891,
-        "providerEventId": "fd70f93d112780078509f8eb9b743b4c",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Denver Nuggets",
-        "awayTeam": "Los Angeles Lakers",
-        "kickoff": "2026-12-20T02:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Denver Nuggets",
-        "probabilityPercent": 71.59,
-        "fairOdds": 1.3968,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 87,
-        "marginPercent": 4.66
+        "bookmakerCount": 34,
+        "marginPercent": 4.22
       }
     ],
     "double": [
@@ -180,12 +180,12 @@
             "kickoff": "2026-12-20T14:00:00Z",
             "selection": "Home",
             "selectionLabel": "Brighton and Hove Albion",
-            "probabilityPercent": 74.3,
-            "fairOdds": 1.3458,
-            "bestPrice": 1.35,
+            "probabilityPercent": 76.37,
+            "fairOdds": 1.3094,
+            "bestPrice": 1.31,
             "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 10,
-            "marginPercent": 4.24
+            "bookmakerCount": 34,
+            "marginPercent": 4.22
           },
           {
             "fixtureId": 1011154545949628788,
@@ -198,16 +198,16 @@
             "kickoff": "2026-12-20T16:30:00Z",
             "selection": "Home",
             "selectionLabel": "Arsenal",
-            "probabilityPercent": 69.74,
-            "fairOdds": 1.4339,
-            "bestPrice": 1.42,
+            "probabilityPercent": 71.95,
+            "fairOdds": 1.3898,
+            "bestPrice": 1.41,
             "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 12,
-            "marginPercent": 4.31
+            "bookmakerCount": 67,
+            "marginPercent": 3.32
           }
         ],
-        "combinedProbabilityPercent": 51.82,
-        "combinedBestPrice": 1.92,
+        "combinedProbabilityPercent": 54.95,
+        "combinedBestPrice": 1.85,
         "independenceAssumed": true
       }
     ]
