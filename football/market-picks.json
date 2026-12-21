@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T22:38:11Z",
+  "generatedAt": "2026-12-21T00:46:29Z",
   "oddsSnapshotAt": "2026-12-20T22:38:09Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -101,15 +101,32 @@
       }
     }
   },
-  "candidateCount": 4,
-  "rowCount": 8,
+  "candidateCount": 7,
+  "rowCount": 9,
   "skippedReasons": {
-    "already_started": 3,
-    "too_few_bookmakers": 1
+    "already_started": 2
   },
   "categories": {
     "safe": [
       {
+        "fixtureId": 286144173546672840,
+        "providerEventId": "6b8187112bd4bc12b909a9860237cb48",
+        "sport": "soccer",
+        "competition": "Primeira Liga",
+        "country": "Portugal",
+        "homeTeam": "Rio Ave",
+        "awayTeam": "Benfica",
+        "kickoff": "2026-12-21T18:45:00Z",
+        "selection": "Away",
+        "selectionLabel": "Benfica",
+        "probabilityPercent": 87.52,
+        "fairOdds": 1.1426,
+        "bestPrice": 1.14,
+        "bestPriceBookmaker": "Bet3000",
+        "bookmakerCount": 56,
+        "marginPercent": 4.25
+      },
+      {
         "fixtureId": 554430053141717042,
         "providerEventId": "9fbf15318c605933dfad9536a4fa7b85",
         "sport": "americanfootball",
@@ -122,32 +139,32 @@
         "selectionLabel": "Kansas City Chiefs",
         "probabilityPercent": 84.03,
         "fairOdds": 1.19,
-        "bestPrice": 1.18,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 11,
         "marginPercent": 3.45
-      },
-      {
-        "fixtureId": 278925590620264535,
-        "providerEventId": "a447e8a7557baa1da0ed435e17c96ced",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Miami Heat",
-        "awayTeam": "Sacramento Kings",
-        "kickoff": "2026-12-20T23:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Miami Heat",
-        "probabilityPercent": 87.07,
-        "fairOdds": 1.1484,
-        "bestPrice": 1.163,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 92,
-        "marginPercent": 4.65
       }
     ],
     "top1": [
       {
+        "fixtureId": 286144173546672840,
+        "providerEventId": "6b8187112bd4bc12b909a9860237cb48",
+        "sport": "soccer",
+        "competition": "Primeira Liga",
+        "country": "Portugal",
+        "homeTeam": "Rio Ave",
+        "awayTeam": "Benfica",
+        "kickoff": "2026-12-21T18:45:00Z",
+        "selection": "Away",
+        "selectionLabel": "Benfica",
+        "probabilityPercent": 87.52,
+        "fairOdds": 1.1426,
+        "bestPrice": 1.14,
+        "bestPriceBookmaker": "Bet3000",
+        "bookmakerCount": 56,
+        "marginPercent": 4.25
+      },
+      {
         "fixtureId": 554430053141717042,
         "providerEventId": "9fbf15318c605933dfad9536a4fa7b85",
         "sport": "americanfootball",
@@ -160,30 +177,56 @@
         "selectionLabel": "Kansas City Chiefs",
         "probabilityPercent": 84.03,
         "fairOdds": 1.19,
-        "bestPrice": 1.18,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 11,
         "marginPercent": 3.45
-      },
-      {
-        "fixtureId": 278925590620264535,
-        "providerEventId": "a447e8a7557baa1da0ed435e17c96ced",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Miami Heat",
-        "awayTeam": "Sacramento Kings",
-        "kickoff": "2026-12-20T23:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Miami Heat",
-        "probabilityPercent": 87.07,
-        "fairOdds": 1.1484,
-        "bestPrice": 1.163,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 92,
-        "marginPercent": 4.65
       }
     ],
-    "double": []
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 286144173546672840,
+            "providerEventId": "6b8187112bd4bc12b909a9860237cb48",
+            "sport": "soccer",
+            "competition": "Primeira Liga",
+            "country": "Portugal",
+            "homeTeam": "Rio Ave",
+            "awayTeam": "Benfica",
+            "kickoff": "2026-12-21T18:45:00Z",
+            "selection": "Away",
+            "selectionLabel": "Benfica",
+            "probabilityPercent": 87.52,
+            "fairOdds": 1.1426,
+            "bestPrice": 1.14,
+            "bestPriceBookmaker": "Bet3000",
+            "bookmakerCount": 56,
+            "marginPercent": 4.25
+          },
+          {
+            "fixtureId": 840137826837392648,
+            "providerEventId": "1e9846b1300c72e461d5b686b3dc677c",
+            "sport": "soccer",
+            "competition": "Primeira Liga",
+            "country": "Portugal",
+            "homeTeam": "Famalicão",
+            "awayTeam": "Porto",
+            "kickoff": "2026-12-21T20:45:00Z",
+            "selection": "Away",
+            "selectionLabel": "Porto",
+            "probabilityPercent": 69.31,
+            "fairOdds": 1.4429,
+            "bestPrice": 1.43,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 56,
+            "marginPercent": 4.63
+          }
+        ],
+        "combinedProbabilityPercent": 60.66,
+        "combinedBestPrice": 1.63,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
