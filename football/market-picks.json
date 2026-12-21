@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:46:29Z",
-  "oddsSnapshotAt": "2026-12-20T22:38:09Z",
+  "generatedAt": "2026-12-21T16:20:05Z",
+  "oddsSnapshotAt": "2026-12-21T16:20:05Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,10 +101,11 @@
       }
     }
   },
-  "candidateCount": 7,
+  "candidateCount": 5,
   "rowCount": 9,
   "skippedReasons": {
-    "already_started": 2
+    "already_started": 3,
+    "odds_snapshot_too_old": 1
   },
   "categories": {
     "safe": [
@@ -119,30 +120,30 @@
         "kickoff": "2026-12-21T18:45:00Z",
         "selection": "Away",
         "selectionLabel": "Benfica",
-        "probabilityPercent": 87.52,
-        "fairOdds": 1.1426,
-        "bestPrice": 1.14,
-        "bestPriceBookmaker": "Bet3000",
-        "bookmakerCount": 56,
-        "marginPercent": 4.25
+        "probabilityPercent": 89.59,
+        "fairOdds": 1.1162,
+        "bestPrice": 1.11,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 25,
+        "marginPercent": 5.29
       },
       {
-        "fixtureId": 554430053141717042,
-        "providerEventId": "9fbf15318c605933dfad9536a4fa7b85",
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Kansas City Chiefs",
-        "awayTeam": "New England Patriots",
-        "kickoff": "2026-12-22T01:15:00Z",
-        "selection": "Home",
-        "selectionLabel": "Kansas City Chiefs",
-        "probabilityPercent": 84.03,
-        "fairOdds": 1.19,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 11,
-        "marginPercent": 3.45
+        "fixtureId": 840137826837392648,
+        "providerEventId": "1e9846b1300c72e461d5b686b3dc677c",
+        "sport": "soccer",
+        "competition": "Primeira Liga",
+        "country": "Portugal",
+        "homeTeam": "Famalicão",
+        "awayTeam": "Porto",
+        "kickoff": "2026-12-21T20:45:00Z",
+        "selection": "Away",
+        "selectionLabel": "Porto",
+        "probabilityPercent": 72.36,
+        "fairOdds": 1.3819,
+        "bestPrice": 1.39,
+        "bestPriceBookmaker": "Matchbook",
+        "bookmakerCount": 9,
+        "marginPercent": 5.37
       }
     ],
     "top1": [
@@ -157,30 +158,12 @@
         "kickoff": "2026-12-21T18:45:00Z",
         "selection": "Away",
         "selectionLabel": "Benfica",
-        "probabilityPercent": 87.52,
-        "fairOdds": 1.1426,
-        "bestPrice": 1.14,
-        "bestPriceBookmaker": "Bet3000",
-        "bookmakerCount": 56,
-        "marginPercent": 4.25
-      },
-      {
-        "fixtureId": 554430053141717042,
-        "providerEventId": "9fbf15318c605933dfad9536a4fa7b85",
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Kansas City Chiefs",
-        "awayTeam": "New England Patriots",
-        "kickoff": "2026-12-22T01:15:00Z",
-        "selection": "Home",
-        "selectionLabel": "Kansas City Chiefs",
-        "probabilityPercent": 84.03,
-        "fairOdds": 1.19,
-        "bestPrice": null,
+        "probabilityPercent": 89.59,
+        "fairOdds": 1.1162,
+        "bestPrice": 1.11,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 11,
-        "marginPercent": 3.45
+        "bookmakerCount": 25,
+        "marginPercent": 5.29
       }
     ],
     "double": [
@@ -197,12 +180,12 @@
             "kickoff": "2026-12-21T18:45:00Z",
             "selection": "Away",
             "selectionLabel": "Benfica",
-            "probabilityPercent": 87.52,
-            "fairOdds": 1.1426,
-            "bestPrice": 1.14,
-            "bestPriceBookmaker": "Bet3000",
-            "bookmakerCount": 56,
-            "marginPercent": 4.25
+            "probabilityPercent": 89.59,
+            "fairOdds": 1.1162,
+            "bestPrice": 1.11,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 25,
+            "marginPercent": 5.29
           },
           {
             "fixtureId": 840137826837392648,
@@ -215,16 +198,16 @@
             "kickoff": "2026-12-21T20:45:00Z",
             "selection": "Away",
             "selectionLabel": "Porto",
-            "probabilityPercent": 69.31,
-            "fairOdds": 1.4429,
-            "bestPrice": 1.43,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 56,
-            "marginPercent": 4.63
+            "probabilityPercent": 72.36,
+            "fairOdds": 1.3819,
+            "bestPrice": 1.39,
+            "bestPriceBookmaker": "Matchbook",
+            "bookmakerCount": 9,
+            "marginPercent": 5.37
           }
         ],
-        "combinedProbabilityPercent": 60.66,
-        "combinedBestPrice": 1.63,
+        "combinedProbabilityPercent": 64.83,
+        "combinedBestPrice": 1.54,
         "independenceAssumed": true
       }
     ]
