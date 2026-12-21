@@ -1,28 +1,12 @@
 {
  "provider": "DinoMarkets",
- "generatedAt": "2026-12-21T07:16:39+00:00",
+ "generatedAt": "2026-12-21T16:55:00+00:00",
  "from": "2026-12-21",
  "to": "2026-12-23",
- "fixtureCount": 18,
+ "fixtureCount": 17,
  "skippedEventCount": 0,
  "source": "dino_free_discovery_allowlisted_senior_events",
  "fixtures": [
-  {
-   "id": 235274474399173679,
-   "providerFixtureId": "6a32294930806ad2dd3ff1efdf06d874",
-   "homeTeamId": 28143052,
-   "awayTeamId": 1997422060,
-   "competition": "Turkish 1. Lig",
-   "country": "Turkey",
-   "date": "2026-12-21T14:00:00Z",
-   "homeTeam": "Mardin Buyuksehir Belediyespor",
-   "awayTeam": "Pendikspor",
-   "status": "NS",
-   "leagueId": 959457371,
-   "leagueTier": 2,
-   "gender": "male",
-   "competitionVerification": "verified_global_domestic_tier_1_or_2"
-  },
   {
    "id": 646572516700009584,
    "providerFixtureId": "3fc8bdc7b6c44e0b953280044bfe7891",
@@ -300,7 +284,7 @@
   "leaguesQueried": 32,
   "leaguesFailed": 0,
   "windowHours": 72,
-  "eventsDiscovered": 18,
+  "eventsDiscovered": 17,
   "leaguesInScope": 64,
   "leaguesCached": 32
  }
