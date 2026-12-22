@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:53:05Z",
-  "oddsSnapshotAt": "2026-12-21T16:20:05Z",
+  "generatedAt": "2026-12-22T01:02:59Z",
+  "oddsSnapshotAt": "2026-12-21T19:53:03Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,30 +101,30 @@
       }
     }
   },
-  "candidateCount": 13,
-  "rowCount": 14,
+  "candidateCount": 4,
+  "rowCount": 10,
   "skippedReasons": {
-    "already_started": 1
+    "already_started": 6
   },
   "categories": {
     "safe": [
       {
-        "fixtureId": 840137826837392648,
-        "providerEventId": "1e9846b1300c72e461d5b686b3dc677c",
+        "fixtureId": 36245400655761323,
+        "providerEventId": "8b2304ec51d4ba7489ea0e1252825947",
         "sport": "soccer",
         "competition": "Primeira Liga",
         "country": "Portugal",
-        "homeTeam": "Famalicão",
-        "awayTeam": "Porto",
-        "kickoff": "2026-12-21T20:45:00Z",
-        "selection": "Away",
-        "selectionLabel": "Porto",
-        "probabilityPercent": 72.36,
-        "fairOdds": 1.3819,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Matchbook",
-        "bookmakerCount": 9,
-        "marginPercent": 5.37
+        "homeTeam": "Sporting CP",
+        "awayTeam": "Estoril",
+        "kickoff": "2026-12-22T20:45:00Z",
+        "selection": "Home",
+        "selectionLabel": "Sporting CP",
+        "probabilityPercent": 82.0,
+        "fairOdds": 1.2195,
+        "bestPrice": 1.19,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 7,
+        "marginPercent": 5.66
       },
       {
         "fixtureId": 554430053141717042,
@@ -139,46 +139,10 @@
         "selectionLabel": "Kansas City Chiefs",
         "probabilityPercent": 84.22,
         "fairOdds": 1.1874,
-        "bestPrice": 1.18,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 34,
         "marginPercent": 4.11
-      },
-      {
-        "fixtureId": 359241394549879615,
-        "providerEventId": "624e4a1b9be2022d3ffc7680d41b24d1",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Orlando Magic",
-        "awayTeam": "Sacramento Kings",
-        "kickoff": "2026-12-22T00:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Orlando Magic",
-        "probabilityPercent": 82.37,
-        "fairOdds": 1.214,
-        "bestPrice": 1.21,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 86,
-        "marginPercent": 4.71
-      },
-      {
-        "fixtureId": 675309959908156372,
-        "providerEventId": "240147baa3ebfb90b91a61cb1fd44f6d",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Brooklyn Nets",
-        "awayTeam": "Portland Trail Blazers",
-        "kickoff": "2026-12-22T00:30:00Z",
-        "selection": "Away",
-        "selectionLabel": "Portland Trail Blazers",
-        "probabilityPercent": 75.58,
-        "fairOdds": 1.3232,
-        "bestPrice": 1.325,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 92,
-        "marginPercent": 4.61
       },
       {
         "fixtureId": 659316988197555550,
@@ -193,7 +157,7 @@
         "selectionLabel": "Utah Mammoth",
         "probabilityPercent": 72.5,
         "fairOdds": 1.3793,
-        "bestPrice": 1.36,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 24,
         "marginPercent": 3.93
@@ -201,24 +165,6 @@
     ],
     "top1": [
       {
-        "fixtureId": 840137826837392648,
-        "providerEventId": "1e9846b1300c72e461d5b686b3dc677c",
-        "sport": "soccer",
-        "competition": "Primeira Liga",
-        "country": "Portugal",
-        "homeTeam": "Famalicão",
-        "awayTeam": "Porto",
-        "kickoff": "2026-12-21T20:45:00Z",
-        "selection": "Away",
-        "selectionLabel": "Porto",
-        "probabilityPercent": 72.36,
-        "fairOdds": 1.3819,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Matchbook",
-        "bookmakerCount": 9,
-        "marginPercent": 5.37
-      },
-      {
         "fixtureId": 554430053141717042,
         "providerEventId": "9fbf15318c605933dfad9536a4fa7b85",
         "sport": "americanfootball",
@@ -231,28 +177,10 @@
         "selectionLabel": "Kansas City Chiefs",
         "probabilityPercent": 84.22,
         "fairOdds": 1.1874,
-        "bestPrice": 1.18,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 34,
         "marginPercent": 4.11
-      },
-      {
-        "fixtureId": 359241394549879615,
-        "providerEventId": "624e4a1b9be2022d3ffc7680d41b24d1",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Orlando Magic",
-        "awayTeam": "Sacramento Kings",
-        "kickoff": "2026-12-22T00:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Orlando Magic",
-        "probabilityPercent": 82.37,
-        "fairOdds": 1.214,
-        "bestPrice": 1.21,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 86,
-        "marginPercent": 4.71
       },
       {
         "fixtureId": 659316988197555550,
@@ -267,142 +195,12 @@
         "selectionLabel": "Utah Mammoth",
         "probabilityPercent": 72.5,
         "fairOdds": 1.3793,
-        "bestPrice": 1.36,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 24,
         "marginPercent": 3.93
       }
     ],
-    "double": [
-      {
-        "legs": [
-          {
-            "fixtureId": 840137826837392648,
-            "providerEventId": "1e9846b1300c72e461d5b686b3dc677c",
-            "sport": "soccer",
-            "competition": "Primeira Liga",
-            "country": "Portugal",
-            "homeTeam": "Famalicão",
-            "awayTeam": "Porto",
-            "kickoff": "2026-12-21T20:45:00Z",
-            "selection": "Away",
-            "selectionLabel": "Porto",
-            "probabilityPercent": 72.36,
-            "fairOdds": 1.3819,
-            "bestPrice": null,
-            "bestPriceBookmaker": "Matchbook",
-            "bookmakerCount": 9,
-            "marginPercent": 5.37
-          },
-          {
-            "fixtureId": 155920197678495126,
-            "providerEventId": "7357980244370c04b7af3289a882de5a",
-            "sport": "soccer",
-            "competition": "Primeira Liga",
-            "country": "Portugal",
-            "homeTeam": "SC Braga",
-            "awayTeam": "Académico de Viseu",
-            "kickoff": "2026-12-22T18:45:00Z",
-            "selection": "Home",
-            "selectionLabel": "SC Braga",
-            "probabilityPercent": 68.49,
-            "fairOdds": 1.4601,
-            "bestPrice": null,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 8,
-            "marginPercent": 5.97
-          }
-        ],
-        "combinedProbabilityPercent": 49.56,
-        "combinedBestPrice": null,
-        "independenceAssumed": true
-      },
-      {
-        "legs": [
-          {
-            "fixtureId": 359241394549879615,
-            "providerEventId": "624e4a1b9be2022d3ffc7680d41b24d1",
-            "sport": "basketball",
-            "competition": "NBA",
-            "country": null,
-            "homeTeam": "Orlando Magic",
-            "awayTeam": "Sacramento Kings",
-            "kickoff": "2026-12-22T00:00:00Z",
-            "selection": "Home",
-            "selectionLabel": "Orlando Magic",
-            "probabilityPercent": 82.37,
-            "fairOdds": 1.214,
-            "bestPrice": 1.21,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 86,
-            "marginPercent": 4.71
-          },
-          {
-            "fixtureId": 675309959908156372,
-            "providerEventId": "240147baa3ebfb90b91a61cb1fd44f6d",
-            "sport": "basketball",
-            "competition": "NBA",
-            "country": null,
-            "homeTeam": "Brooklyn Nets",
-            "awayTeam": "Portland Trail Blazers",
-            "kickoff": "2026-12-22T00:30:00Z",
-            "selection": "Away",
-            "selectionLabel": "Portland Trail Blazers",
-            "probabilityPercent": 75.58,
-            "fairOdds": 1.3232,
-            "bestPrice": 1.325,
-            "bestPriceBookmaker": "Fanatics Markets",
-            "bookmakerCount": 92,
-            "marginPercent": 4.61
-          }
-        ],
-        "combinedProbabilityPercent": 62.26,
-        "combinedBestPrice": 1.6,
-        "independenceAssumed": true
-      },
-      {
-        "legs": [
-          {
-            "fixtureId": 659316988197555550,
-            "providerEventId": "a1aabf6da43da3714fa662ba42855946",
-            "sport": "icehockey",
-            "competition": "NHL",
-            "country": null,
-            "homeTeam": "Vancouver Canucks",
-            "awayTeam": "Utah Mammoth",
-            "kickoff": "2026-12-22T02:00:00Z",
-            "selection": "Away",
-            "selectionLabel": "Utah Mammoth",
-            "probabilityPercent": 72.5,
-            "fairOdds": 1.3793,
-            "bestPrice": 1.36,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 24,
-            "marginPercent": 3.93
-          },
-          {
-            "fixtureId": 1006548719939439951,
-            "providerEventId": "3cacc8cd1cbf37303e356240df7241eb",
-            "sport": "icehockey",
-            "competition": "NHL",
-            "country": null,
-            "homeTeam": "Florida Panthers",
-            "awayTeam": "St. Louis Blues",
-            "kickoff": "2026-12-22T00:00:00Z",
-            "selection": "Home",
-            "selectionLabel": "Florida Panthers",
-            "probabilityPercent": 67.3,
-            "fairOdds": 1.4858,
-            "bestPrice": 1.49,
-            "bestPriceBookmaker": "Matchbook",
-            "bookmakerCount": 34,
-            "marginPercent": 4.05
-          }
-        ],
-        "combinedProbabilityPercent": 48.79,
-        "combinedBestPrice": 2.03,
-        "independenceAssumed": true
-      }
-    ]
+    "double": []
   }
 }

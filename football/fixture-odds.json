@@ -1,238 +1,58 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T16:20:05.804341Z",
-  "fixturesGeneratedAt": "2026-12-21T07:16:39+00:00",
+  "generatedAt": "2026-12-22T01:02:59.437972Z",
+  "fixturesGeneratedAt": "2026-12-21T23:34:22+00:00",
   "fixturesProvider": "DinoMarkets",
-  "oddsSnapshotAt": "2026-12-21T16:20:05+00:00",
-  "oddsGeneratedAt": "2026-12-21T16:20:04+00:00",
+  "oddsSnapshotAt": "2026-12-22T01:02:58+00:00",
+  "oddsGeneratedAt": "2026-12-22T01:02:58+00:00",
   "devigMethod": "shin",
-  "fixtureCount": 18,
-  "oddsFixtureCount": 5,
-  "boundCount": 5,
+  "fixtureCount": 10,
+  "oddsFixtureCount": 1,
+  "boundCount": 1,
   "unmatchedOddsCount": 0,
   "rejectedCount": 0,
   "fixtures": [
     {
-      "dataSportsFixtureId": 286144173546672840,
-      "homeTeam": "Rio Ave",
-      "awayTeam": "Benfica",
-      "kickoff": "2026-12-21T18:45:00Z",
+      "dataSportsFixtureId": 36245400655761323,
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Estoril",
+      "kickoff": "2026-12-22T20:45:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 3.155,
-        "Draw": 7.258,
-        "Away": 89.587
+        "Home": 81.999,
+        "Draw": 11.12,
+        "Away": 6.881
       },
       "fairOdds": {
-        "Home": 31.6922,
-        "Draw": 13.7788,
-        "Away": 1.1162
+        "Home": 1.2195,
+        "Draw": 8.9927,
+        "Away": 14.5323
       },
       "averageOdds": {
-        "Home": 22.9084,
-        "Draw": 11.492,
-        "Away": 1.0861
+        "Home": 1.1829,
+        "Draw": 7.9071,
+        "Away": 12.2143
       },
       "bestPrices": {
         "Home": {
-          "odds": 34.0,
+          "odds": 1.19,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2161.0
+          "ageSec": 110.4
         },
         "Draw": {
-          "odds": 13.5,
+          "odds": 9.4,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2161.0
+          "ageSec": 110.4
         },
         "Away": {
-          "odds": 1.11,
+          "odds": 16.5,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2161.0
+          "ageSec": 110.4
         }
       },
-      "bookmakerCount": 25,
+      "bookmakerCount": 7,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 5.289,
-      "binding": {
-        "reason": "same_provider_fixture_id",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 205679826684343800,
-      "homeTeam": "Chelsea",
-      "awayTeam": "Aston Villa",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 47.801,
-        "Draw": 24.55,
-        "Away": 27.649
-      },
-      "fairOdds": {
-        "Home": 2.092,
-        "Draw": 4.0733,
-        "Away": 3.6168
-      },
-      "averageOdds": {
-        "Home": 2.0213,
-        "Draw": 3.85,
-        "Away": 3.4361
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.12,
-          "bookmaker": "Matchbook",
-          "ageSec": 3538.0
-        },
-        "Draw": {
-          "odds": 3.9,
-          "bookmaker": "Matchbook",
-          "ageSec": 3538.0
-        },
-        "Away": {
-          "odds": 3.6,
-          "bookmaker": "Matchbook",
-          "ageSec": 3538.0
-        }
-      },
-      "bookmakerCount": 23,
-      "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.577,
-      "binding": {
-        "reason": "same_provider_fixture_id",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 814385335756678416,
-      "homeTeam": "Athletic Bilbao",
-      "awayTeam": "Real Betis",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 50.205,
-        "Draw": 24.368,
-        "Away": 25.427
-      },
-      "fairOdds": {
-        "Home": 1.9918,
-        "Draw": 4.1037,
-        "Away": 3.9329
-      },
-      "averageOdds": {
-        "Home": 1.9474,
-        "Draw": 3.9477,
-        "Away": 3.7904
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.984,
-          "bookmaker": "1xBit",
-          "ageSec": 1761.0
-        },
-        "Draw": {
-          "odds": 4.0,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1004.0
-        },
-        "Away": {
-          "odds": 4.0,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1004.0
-        }
-      },
-      "bookmakerCount": 49,
-      "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 3.121,
-      "binding": {
-        "reason": "same_provider_fixture_id",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 840137826837392648,
-      "homeTeam": "Famalicão",
-      "awayTeam": "Porto",
-      "kickoff": "2026-12-21T20:45:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 9.257,
-        "Draw": 18.379,
-        "Away": 72.363
-      },
-      "fairOdds": {
-        "Home": 10.8023,
-        "Draw": 5.4408,
-        "Away": 1.3819
-      },
-      "averageOdds": {
-        "Home": 9.3711,
-        "Draw": 5.0156,
-        "Away": 1.3398
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 10.5,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2489.0
-        },
-        "Draw": {
-          "odds": 5.5,
-          "bookmaker": "Matchbook",
-          "ageSec": 92.0
-        },
-        "Away": {
-          "odds": 1.39,
-          "bookmaker": "Matchbook",
-          "ageSec": 92.0
-        }
-      },
-      "bookmakerCount": 9,
-      "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 5.365,
-      "binding": {
-        "reason": "same_provider_fixture_id",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 155920197678495126,
-      "homeTeam": "SC Braga",
-      "awayTeam": "Académico de Viseu",
-      "kickoff": "2026-12-22T18:45:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 68.486,
-        "Draw": 19.741,
-        "Away": 11.773
-      },
-      "fairOdds": {
-        "Home": 1.4601,
-        "Draw": 5.0657,
-        "Away": 8.4941
-      },
-      "averageOdds": {
-        "Home": 1.4087,
-        "Draw": 4.65,
-        "Away": 7.5125
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.43,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2293.0
-        },
-        "Draw": {
-          "odds": 5.0,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2293.0
-        },
-        "Away": {
-          "odds": 8.8,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2293.0
-        }
-      },
-      "bookmakerCount": 8,
-      "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 5.975,
+      "averageBookmakerOverroundPercent": 5.664,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
