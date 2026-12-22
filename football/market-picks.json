@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T14:40:07Z",
+  "generatedAt": "2026-12-22T17:38:35Z",
   "oddsSnapshotAt": "2026-12-22T14:40:07Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -9,13 +9,11 @@
   "profitabilityClaimed": false,
   "sportStatus": {
     "soccer": "selected",
-    "americanfootball": "selected",
     "basketball": "selected",
     "icehockey": "selected"
   },
   "evidence": {
     "soccer": "Own backtest, 12 458 matches, 5 leagues, 2019-2026: 60-70% market favourites won 66%, 70-80% favourites won 75% (well calibrated). Backing favourites consistently still returned about -1% on average because of the bookmaker margin: this is a ranking by likelihood, not a profitable strategy.",
-    "americanfootball": "NFL closing moneylines 2006-2026, 5474 games (docs/CALIBRATION_NFL.md): favourites at 65% or more won 75.6%, at 70% or more 78.8%, at 75% or more 82.0%, within about one percentage point of the market probability. Backing them at the closing line still returned about -1.5% to -1.8% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
     "basketball": "NBA, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 884 games: favourites won within about one percentage point of the market probability in every bin; at 65% or more they won 76.3%, at 70% or more 79.5%, at 75% or more 82.7%. Backing them at the closing line still returned about -4% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
     "icehockey": "NHL, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 666 games: favourites won close to the market probability in every bin (within 1.4 standard errors); at 65% or more they won 70.3% (14% of games), at 70% or more 75.5% (4% of games). Strong hockey favourites are rare, so the thresholds are lower than in basketball. Backing favourites at the closing line returned about -1%: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines."
   },
@@ -52,22 +50,6 @@
         "maxPicks": 1
       }
     },
-    "americanfootball": {
-      "safe": {
-        "minProbabilityPercent": 75.0,
-        "maxPicks": 3
-      },
-      "top1": {
-        "minProbabilityPercent": 70.0,
-        "minBookmakers": 8,
-        "maxPicks": 1
-      },
-      "double": {
-        "minLegProbabilityPercent": 65.0,
-        "minCombinedProbabilityPercent": 55.0,
-        "maxPicks": 1
-      }
-    },
     "basketball": {
       "safe": {
         "minProbabilityPercent": 75.0,
@@ -101,10 +83,10 @@
       }
     }
   },
-  "candidateCount": 3,
-  "rowCount": 12,
+  "candidateCount": 10,
+  "rowCount": 11,
   "skippedReasons": {
-    "already_started": 9
+    "too_few_bookmakers": 1
   },
   "categories": {
     "safe": [
@@ -121,7 +103,7 @@
         "selectionLabel": "Sporting CP",
         "probabilityPercent": 82.11,
         "fairOdds": 1.2179,
-        "bestPrice": 1.2,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 22,
         "marginPercent": 5.39
@@ -141,10 +123,28 @@
         "selectionLabel": "Sporting CP",
         "probabilityPercent": 82.11,
         "fairOdds": 1.2179,
-        "bestPrice": 1.2,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 22,
         "marginPercent": 5.39
+      },
+      {
+        "fixtureId": 194152649472606776,
+        "providerEventId": "493387cdd98444a66a759786f2d88e42",
+        "sport": "icehockey",
+        "competition": "NHL",
+        "country": null,
+        "homeTeam": "Tampa Bay Lightning",
+        "awayTeam": "St. Louis Blues",
+        "kickoff": "2026-12-23T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Tampa Bay Lightning",
+        "probabilityPercent": 67.65,
+        "fairOdds": 1.4782,
+        "bestPrice": 1.47,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 30,
+        "marginPercent": 3.86
       }
     ],
     "double": [
@@ -163,7 +163,7 @@
             "selectionLabel": "Sporting CP",
             "probabilityPercent": 82.11,
             "fairOdds": 1.2179,
-            "bestPrice": 1.2,
+            "bestPrice": null,
             "bestPriceBookmaker": "Betfair Exchange",
             "bookmakerCount": 22,
             "marginPercent": 5.39
@@ -181,14 +181,14 @@
             "selectionLabel": "SC Braga",
             "probabilityPercent": 66.41,
             "fairOdds": 1.5058,
-            "bestPrice": 1.47,
+            "bestPrice": null,
             "bestPriceBookmaker": "20Bet",
             "bookmakerCount": 17,
             "marginPercent": 5.09
           }
         ],
         "combinedProbabilityPercent": 54.53,
-        "combinedBestPrice": 1.76,
+        "combinedBestPrice": null,
         "independenceAssumed": true
       }
     ]
