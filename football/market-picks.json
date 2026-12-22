@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T17:38:35Z",
-  "oddsSnapshotAt": "2026-12-22T14:40:07Z",
+  "generatedAt": "2026-12-22T21:05:05Z",
+  "oddsSnapshotAt": "2026-12-22T17:38:34Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -83,51 +83,14 @@
       }
     }
   },
-  "candidateCount": 10,
-  "rowCount": 11,
+  "candidateCount": 7,
+  "rowCount": 9,
   "skippedReasons": {
-    "too_few_bookmakers": 1
+    "too_few_bookmakers": 2
   },
   "categories": {
-    "safe": [
-      {
-        "fixtureId": 36245400655761323,
-        "providerEventId": "8b2304ec51d4ba7489ea0e1252825947",
-        "sport": "soccer",
-        "competition": "Primeira Liga",
-        "country": "Portugal",
-        "homeTeam": "Sporting CP",
-        "awayTeam": "Estoril",
-        "kickoff": "2026-12-22T20:45:00Z",
-        "selection": "Home",
-        "selectionLabel": "Sporting CP",
-        "probabilityPercent": 82.11,
-        "fairOdds": 1.2179,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 22,
-        "marginPercent": 5.39
-      }
-    ],
+    "safe": [],
     "top1": [
-      {
-        "fixtureId": 36245400655761323,
-        "providerEventId": "8b2304ec51d4ba7489ea0e1252825947",
-        "sport": "soccer",
-        "competition": "Primeira Liga",
-        "country": "Portugal",
-        "homeTeam": "Sporting CP",
-        "awayTeam": "Estoril",
-        "kickoff": "2026-12-22T20:45:00Z",
-        "selection": "Home",
-        "selectionLabel": "Sporting CP",
-        "probabilityPercent": 82.11,
-        "fairOdds": 1.2179,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 22,
-        "marginPercent": 5.39
-      },
       {
         "fixtureId": 194152649472606776,
         "providerEventId": "493387cdd98444a66a759786f2d88e42",
@@ -141,56 +104,12 @@
         "selectionLabel": "Tampa Bay Lightning",
         "probabilityPercent": 67.65,
         "fairOdds": 1.4782,
-        "bestPrice": 1.47,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 30,
         "marginPercent": 3.86
       }
     ],
-    "double": [
-      {
-        "legs": [
-          {
-            "fixtureId": 36245400655761323,
-            "providerEventId": "8b2304ec51d4ba7489ea0e1252825947",
-            "sport": "soccer",
-            "competition": "Primeira Liga",
-            "country": "Portugal",
-            "homeTeam": "Sporting CP",
-            "awayTeam": "Estoril",
-            "kickoff": "2026-12-22T20:45:00Z",
-            "selection": "Home",
-            "selectionLabel": "Sporting CP",
-            "probabilityPercent": 82.11,
-            "fairOdds": 1.2179,
-            "bestPrice": null,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 22,
-            "marginPercent": 5.39
-          },
-          {
-            "fixtureId": 155920197678495126,
-            "providerEventId": "7357980244370c04b7af3289a882de5a",
-            "sport": "soccer",
-            "competition": "Primeira Liga",
-            "country": "Portugal",
-            "homeTeam": "SC Braga",
-            "awayTeam": "Académico de Viseu",
-            "kickoff": "2026-12-22T18:45:00Z",
-            "selection": "Home",
-            "selectionLabel": "SC Braga",
-            "probabilityPercent": 66.41,
-            "fairOdds": 1.5058,
-            "bestPrice": null,
-            "bestPriceBookmaker": "20Bet",
-            "bookmakerCount": 17,
-            "marginPercent": 5.09
-          }
-        ],
-        "combinedProbabilityPercent": 54.53,
-        "combinedBestPrice": null,
-        "independenceAssumed": true
-      }
-    ]
+    "double": []
   }
 }
