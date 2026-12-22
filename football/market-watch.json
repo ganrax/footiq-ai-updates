@@ -3,14 +3,14 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-22T01:02:58+00:00",
+  "generatedAt": "2026-12-22T14:40:06+00:00",
   "status": "ready",
-  "candidateCount": 1,
-  "eligibleCandidateCount": 1,
+  "candidateCount": 3,
+  "eligibleCandidateCount": 3,
   "rawFixtureCount": 5,
-  "consensusFixtureCount": 3,
-  "freshBookmakerGatePassCount": 1,
-  "excludedStaleBookmakerQuoteCount": 271,
+  "consensusFixtureCount": 4,
+  "freshBookmakerGatePassCount": 3,
+  "excludedStaleBookmakerQuoteCount": 221,
   "bookmakerMaxAgeSeconds": 3600,
   "candidates": [
     {
@@ -21,16 +21,144 @@
       "homeTeam": "Sporting CP",
       "awayTeam": "Estoril",
       "selection": "Home",
-      "marketProbabilityPercent": 81.999,
-      "averageOdds": 1.1829,
-      "marketFairOdds": 1.2195,
-      "bookmakerCount": 7,
-      "averageBookmakerOverroundPercent": 5.664,
-      "sourceResponseAgeSeconds": 0.37,
+      "marketProbabilityPercent": 82.108,
+      "averageOdds": 1.1828,
+      "marketFairOdds": 1.2179,
+      "bookmakerCount": 22,
+      "averageBookmakerOverroundPercent": 5.393,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 155920197678495126,
+      "providerFixtureId": "7357980244370c04b7af3289a882de5a",
+      "competition": "Primeira Liga",
+      "kickoff": "2026-12-22T18:45:00Z",
+      "homeTeam": "SC Braga",
+      "awayTeam": "Académico de Viseu",
+      "selection": "Home",
+      "marketProbabilityPercent": 66.41,
+      "averageOdds": 1.4596,
+      "marketFairOdds": 1.5058,
+      "bookmakerCount": 17,
+      "averageBookmakerOverroundPercent": 5.093,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 432188504437791543,
+      "providerFixtureId": "e37e1523fc9bd160a02b9c0a3a7a20e7",
+      "competition": "English League One",
+      "kickoff": "2026-12-22T19:45:00Z",
+      "homeTeam": "Mansfield Town",
+      "awayTeam": "Leyton Orient",
+      "selection": "Home",
+      "marketProbabilityPercent": 47.451,
+      "averageOdds": 2.0233,
+      "marketFairOdds": 2.1074,
+      "bookmakerCount": 6,
+      "averageBookmakerOverroundPercent": 5.402,
+      "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
   ],
   "fixtures": [
+    {
+      "fixtureId": 155920197678495126,
+      "providerFixtureId": "7357980244370c04b7af3289a882de5a",
+      "competition": "Primeira Liga",
+      "leagueTier": 1,
+      "gender": "male",
+      "kickoff": "2026-12-22T18:45:00Z",
+      "homeTeam": "SC Braga",
+      "awayTeam": "Académico de Viseu",
+      "bookmakerCount": 17,
+      "dataQuality": "adequate",
+      "marketProbabilitiesPercent": {
+        "Home": 66.41,
+        "Draw": 19.567,
+        "Away": 14.023
+      },
+      "fairOdds": {
+        "Home": 1.5058,
+        "Draw": 5.1106,
+        "Away": 7.1311
+      },
+      "averageOdds": {
+        "Home": 1.4596,
+        "Draw": 4.7429,
+        "Away": 6.5341
+      },
+      "lesvonal": null,
+      "bestPrices": {
+        "Home": {
+          "odds": 1.47,
+          "bookmaker": "20Bet",
+          "ageSec": 2152.0
+        },
+        "Draw": {
+          "odds": 4.9,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 48.0
+        },
+        "Away": {
+          "odds": 8.2,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 48.0
+        }
+      },
+      "averageBookmakerOverroundPercent": 5.093,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 432188504437791543,
+      "providerFixtureId": "e37e1523fc9bd160a02b9c0a3a7a20e7",
+      "competition": "English League One",
+      "leagueTier": 2,
+      "gender": "male",
+      "kickoff": "2026-12-22T19:45:00Z",
+      "homeTeam": "Mansfield Town",
+      "awayTeam": "Leyton Orient",
+      "bookmakerCount": 6,
+      "dataQuality": "adequate",
+      "marketProbabilitiesPercent": {
+        "Home": 47.451,
+        "Draw": 26.293,
+        "Away": 26.256
+      },
+      "fairOdds": {
+        "Home": 2.1074,
+        "Draw": 3.8033,
+        "Away": 3.8086
+      },
+      "averageOdds": {
+        "Home": 2.0233,
+        "Draw": 3.575,
+        "Away": 3.58
+      },
+      "lesvonal": null,
+      "bestPrices": {
+        "Home": {
+          "odds": 2.1,
+          "bookmaker": "Matchbook",
+          "ageSec": 1765.0
+        },
+        "Draw": {
+          "odds": 3.8,
+          "bookmaker": "Matchbook",
+          "ageSec": 1765.0
+        },
+        "Away": {
+          "odds": 3.8,
+          "bookmaker": "Matchbook",
+          "ageSec": 1765.0
+        }
+      },
+      "averageBookmakerOverroundPercent": 5.402,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
     {
       "fixtureId": 36245400655761323,
       "providerFixtureId": "8b2304ec51d4ba7489ea0e1252825947",
@@ -40,49 +168,49 @@
       "kickoff": "2026-12-22T20:45:00Z",
       "homeTeam": "Sporting CP",
       "awayTeam": "Estoril",
-      "bookmakerCount": 7,
+      "bookmakerCount": 22,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 81.999,
-        "Draw": 11.12,
-        "Away": 6.881
+        "Home": 82.108,
+        "Draw": 11.364,
+        "Away": 6.528
       },
       "fairOdds": {
-        "Home": 1.2195,
-        "Draw": 8.9927,
-        "Away": 14.5323
+        "Home": 1.2179,
+        "Draw": 8.8,
+        "Away": 15.318
       },
       "averageOdds": {
-        "Home": 1.1829,
-        "Draw": 7.9071,
-        "Away": 12.2143
+        "Home": 1.1828,
+        "Draw": 7.79,
+        "Away": 12.7505
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 1.19,
+          "odds": 1.2,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 110.4
+          "ageSec": 332.0
         },
         "Draw": {
-          "odds": 9.4,
+          "odds": 9.2,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 110.4
+          "ageSec": 332.0
         },
         "Away": {
-          "odds": 16.5,
+          "odds": 15.5,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 110.4
+          "ageSec": 332.0
         }
       },
-      "averageBookmakerOverroundPercent": 5.664,
-      "sourceResponseAgeSeconds": 0.37,
+      "averageBookmakerOverroundPercent": 5.393,
+      "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
   ],
-  "fixtureCount": 1,
+  "fixtureCount": 3,
   "devigMethod": "shin",
-  "oddsSnapshotAt": "2026-12-22T01:02:58+00:00",
+  "oddsSnapshotAt": "2026-12-22T14:40:07+00:00",
   "predictionBasis": "bookmaker_market_consensus_only",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
