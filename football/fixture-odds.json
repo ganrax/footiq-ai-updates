@@ -1,11 +1,11 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T01:49:11.036077Z",
-  "fixturesGeneratedAt": "2026-12-22T20:50:39+00:00",
+  "generatedAt": "2026-12-23T14:26:41.700678Z",
+  "fixturesGeneratedAt": "2026-12-23T08:45:01+00:00",
   "fixturesProvider": "DinoMarkets",
-  "oddsSnapshotAt": "2026-12-23T01:49:10+00:00",
-  "oddsGeneratedAt": "2026-12-23T01:49:10+00:00",
+  "oddsSnapshotAt": "2026-12-23T14:26:41+00:00",
+  "oddsGeneratedAt": "2026-12-23T14:26:41+00:00",
   "devigMethod": "shin",
   "fixtureCount": 5,
   "oddsFixtureCount": 2,
@@ -14,45 +14,45 @@
   "rejectedCount": 0,
   "fixtures": [
     {
-      "dataSportsFixtureId": 1078599106947784163,
-      "homeTeam": "Portimonense",
-      "awayTeam": "Lusitania",
-      "kickoff": "2026-12-23T18:00:00Z",
+      "dataSportsFixtureId": 1115464285000711983,
+      "homeTeam": "Tondela",
+      "awayTeam": "Benfica B",
+      "kickoff": "2026-12-23T20:15:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 40.264,
-        "Draw": 29.194,
-        "Away": 30.542
+        "Home": 47.429,
+        "Draw": 24.793,
+        "Away": 27.778
       },
       "fairOdds": {
-        "Home": 2.4836,
-        "Draw": 3.4254,
-        "Away": 3.2742
+        "Home": 2.1084,
+        "Draw": 4.0334,
+        "Away": 3.6
       },
       "averageOdds": {
-        "Home": 2.3433,
-        "Draw": 3.1833,
-        "Away": 3.05
+        "Home": 2.002,
+        "Draw": 3.715,
+        "Away": 3.3383
       },
       "bestPrices": {
         "Home": {
-          "odds": 2.35,
+          "odds": 2.02,
           "bookmaker": "Superbet GR",
-          "ageSec": 219.4
+          "ageSec": 1956.0
         },
         "Draw": {
-          "odds": 3.2,
-          "bookmaker": "TonyBet",
-          "ageSec": 205.4
+          "odds": 3.94,
+          "bookmaker": "Pinnacle",
+          "ageSec": 884.0
         },
         "Away": {
-          "odds": 3.05,
-          "bookmaker": "Superbet GR",
-          "ageSec": 219.4
+          "odds": 3.54,
+          "bookmaker": "Pinnacle",
+          "ageSec": 884.0
         }
       },
-      "bookmakerCount": 3,
-      "dataQuality": "limited",
-      "averageBookmakerOverroundPercent": 6.877,
+      "bookmakerCount": 6,
+      "dataQuality": "adequate",
+      "averageBookmakerOverroundPercent": 6.871,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
