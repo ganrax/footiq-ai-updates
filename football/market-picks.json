@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T23:54:51Z",
+  "generatedAt": "2026-12-23T01:49:11Z",
   "oddsSnapshotAt": "2026-12-22T23:54:50Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -83,33 +83,15 @@
       }
     }
   },
-  "candidateCount": 8,
+  "candidateCount": 2,
   "rowCount": 9,
   "skippedReasons": {
-    "too_few_bookmakers": 1
+    "too_few_bookmakers": 1,
+    "already_started": 6
   },
   "categories": {
     "safe": [],
-    "top1": [
-      {
-        "fixtureId": 194152649472606776,
-        "providerEventId": "493387cdd98444a66a759786f2d88e42",
-        "sport": "icehockey",
-        "competition": "NHL",
-        "country": null,
-        "homeTeam": "Tampa Bay Lightning",
-        "awayTeam": "St. Louis Blues",
-        "kickoff": "2026-12-23T00:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Tampa Bay Lightning",
-        "probabilityPercent": 68.25,
-        "fairOdds": 1.4652,
-        "bestPrice": 1.45,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 20,
-        "marginPercent": 4.07
-      }
-    ],
+    "top1": [],
     "double": []
   }
 }

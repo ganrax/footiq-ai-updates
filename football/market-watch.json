@@ -3,16 +3,33 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-22T21:05:04+00:00",
-  "status": "empty",
-  "candidateCount": 0,
-  "eligibleCandidateCount": 0,
+  "generatedAt": "2026-12-23T01:49:10+00:00",
+  "status": "ready",
+  "candidateCount": 1,
+  "eligibleCandidateCount": 1,
   "rawFixtureCount": 5,
   "consensusFixtureCount": 3,
-  "freshBookmakerGatePassCount": 0,
-  "excludedStaleBookmakerQuoteCount": 158,
+  "freshBookmakerGatePassCount": 1,
+  "excludedStaleBookmakerQuoteCount": 145,
   "bookmakerMaxAgeSeconds": 3600,
-  "candidates": [],
+  "candidates": [
+    {
+      "fixtureId": 856949303335188036,
+      "providerFixtureId": "e5bc341c77c6bbc1c73ec4aa8e6df48e",
+      "competition": "Greek Super League",
+      "kickoff": "2026-12-23T18:00:00Z",
+      "homeTeam": "Olympiacos",
+      "awayTeam": "AEK Athens",
+      "selection": "Home",
+      "marketProbabilityPercent": 51.444,
+      "averageOdds": 1.8594,
+      "marketFairOdds": 1.9439,
+      "bookmakerCount": 7,
+      "averageBookmakerOverroundPercent": 6.196,
+      "sourceResponseAgeSeconds": 0.395,
+      "label": "market_consensus_not_prediction"
+    }
+  ],
   "fixtures": [
     {
       "fixtureId": 856949303335188036,
@@ -23,97 +40,97 @@
       "kickoff": "2026-12-23T18:00:00Z",
       "homeTeam": "Olympiacos",
       "awayTeam": "AEK Athens",
-      "bookmakerCount": 2,
-      "dataQuality": "limited",
+      "bookmakerCount": 7,
+      "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 52.157,
-        "Draw": 25.328,
-        "Away": 22.515
+        "Home": 51.444,
+        "Draw": 25.744,
+        "Away": 22.813
       },
       "fairOdds": {
-        "Home": 1.9173,
-        "Draw": 3.9482,
-        "Away": 4.4415
+        "Home": 1.9439,
+        "Draw": 3.8845,
+        "Away": 4.3835
       },
       "averageOdds": {
-        "Home": 1.8685,
-        "Draw": 3.78,
-        "Away": 4.235
+        "Home": 1.8594,
+        "Draw": 3.6129,
+        "Away": 4.0557
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 1.89,
-          "bookmaker": "Matchbook",
-          "ageSec": 1616.4
+          "odds": 1.87,
+          "bookmaker": "bwin",
+          "ageSec": 1653.4
         },
         "Draw": {
-          "odds": 3.81,
+          "odds": 3.74,
           "bookmaker": "Pinnacle",
-          "ageSec": 597.4
+          "ageSec": 1529.4
         },
         "Away": {
-          "odds": 4.3,
+          "odds": 4.4,
           "bookmaker": "Matchbook",
-          "ageSec": 1616.4
+          "ageSec": 54.4
         }
       },
-      "averageBookmakerOverroundPercent": 3.601,
-      "sourceResponseAgeSeconds": 0.392,
+      "averageBookmakerOverroundPercent": 6.196,
+      "sourceResponseAgeSeconds": 0.395,
       "label": "market_consensus_not_prediction"
     },
     {
-      "fixtureId": 1115464285000711983,
-      "providerFixtureId": "a53fece3fe3d98cdd39bec94a7d19713",
+      "fixtureId": 1078599106947784163,
+      "providerFixtureId": "06e945f265e75475fabfff83eba13c6b",
       "competition": "Liga Portugal 2",
       "leagueTier": 2,
       "gender": "male",
-      "kickoff": "2026-12-23T20:15:00Z",
-      "homeTeam": "Tondela",
-      "awayTeam": "Benfica B",
+      "kickoff": "2026-12-23T18:00:00Z",
+      "homeTeam": "Portimonense",
+      "awayTeam": "Lusitania",
       "bookmakerCount": 3,
       "dataQuality": "limited",
       "marketProbabilitiesPercent": {
-        "Home": 48.545,
-        "Draw": 25.697,
-        "Away": 25.759
+        "Home": 40.264,
+        "Draw": 29.194,
+        "Away": 30.542
       },
       "fairOdds": {
-        "Home": 2.06,
-        "Draw": 3.8916,
-        "Away": 3.8822
+        "Home": 2.4836,
+        "Draw": 3.4254,
+        "Away": 3.2742
       },
       "averageOdds": {
-        "Home": 1.9637,
-        "Draw": 3.61,
-        "Away": 3.6
+        "Home": 2.3433,
+        "Draw": 3.1833,
+        "Away": 3.05
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 1.971,
-          "bookmaker": "Pinnacle",
-          "ageSec": 2353.4
+          "odds": 2.35,
+          "bookmaker": "Superbet GR",
+          "ageSec": 219.4
         },
         "Draw": {
-          "odds": 3.73,
-          "bookmaker": "Pinnacle",
-          "ageSec": 2353.4
+          "odds": 3.2,
+          "bookmaker": "TonyBet",
+          "ageSec": 205.4
         },
         "Away": {
-          "odds": 3.6,
-          "bookmaker": "Pinnacle",
-          "ageSec": 2353.4
+          "odds": 3.05,
+          "bookmaker": "Superbet GR",
+          "ageSec": 219.4
         }
       },
-      "averageBookmakerOverroundPercent": 6.419,
-      "sourceResponseAgeSeconds": 0.392,
+      "averageBookmakerOverroundPercent": 6.877,
+      "sourceResponseAgeSeconds": 0.395,
       "label": "market_consensus_not_prediction"
     }
   ],
   "fixtureCount": 2,
   "devigMethod": "shin",
-  "oddsSnapshotAt": "2026-12-22T21:05:04+00:00",
+  "oddsSnapshotAt": "2026-12-23T01:49:10+00:00",
   "predictionBasis": "bookmaker_market_consensus_only",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
