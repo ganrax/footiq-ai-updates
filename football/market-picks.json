@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:27:26Z",
+  "generatedAt": "2026-12-24T17:23:38Z",
   "oddsSnapshotAt": "2026-12-24T14:27:26Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -83,17 +83,34 @@
       }
     }
   },
-  "candidateCount": 1,
-  "rowCount": 5,
+  "candidateCount": 6,
+  "rowCount": 8,
   "skippedReasons": {
     "too_few_bookmakers": 1,
-    "margin_missing_or_too_high": 1,
-    "already_started": 1,
-    "odds_snapshot_too_old": 1
+    "margin_missing_or_too_high": 1
   },
   "categories": {
     "safe": [],
-    "top1": [],
+    "top1": [
+      {
+        "fixtureId": 597123790850372903,
+        "providerEventId": "d363f68d89e26e55a87b9858b9c89797",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Philadelphia Eagles",
+        "awayTeam": "Houston Texans",
+        "kickoff": "2026-12-25T01:15:00Z",
+        "selection": "Away",
+        "selectionLabel": "Houston Texans",
+        "probabilityPercent": 73.3,
+        "fairOdds": 1.3642,
+        "bestPrice": 1.375,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 38,
+        "marginPercent": 4.06
+      }
+    ],
     "double": []
   }
 }

@@ -1,46 +1,11 @@
 {
   "feedType": "footiq-ai-two-way-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T23:48:16Z",
+  "generatedAt": "2026-12-24T17:23:37Z",
   "label": "market_consensus_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
   "rows": [
-    {
-      "providerEventId": "7978c7fb710c4fb4a1c94183dd080bce",
-      "lesvonal": null,
-      "sport": "basketball",
-      "league": "nba",
-      "homeTeam": "Orlando Magic",
-      "awayTeam": "Charlotte Hornets",
-      "kickoff": "2026-12-24T00:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 60.514,
-        "Away": 39.486
-      },
-      "fairOdds": {
-        "Home": 1.6525,
-        "Away": 2.5325
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.64,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 132.0
-        },
-        "Away": {
-          "odds": 2.564,
-          "bookmaker": "Kalshi",
-          "ageSec": 494.0
-        }
-      },
-      "bookmakerCount": 81,
-      "averageBookmakerOverroundPercent": 4.809,
-      "dataQuality": "adequate",
-      "snapshotAt": "2026-12-23T23:48:16Z",
-      "fixtureId": 364507530683126936,
-      "competition": "NBA"
-    },
     {
       "providerEventId": "d363f68d89e26e55a87b9858b9c89797",
       "lesvonal": null,
@@ -50,31 +15,171 @@
       "awayTeam": "Houston Texans",
       "kickoff": "2026-12-25T01:15:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 24.372,
-        "Away": 75.628
+        "Home": 26.699,
+        "Away": 73.301
       },
       "fairOdds": {
-        "Home": 4.103,
-        "Away": 1.3223
+        "Home": 3.7454,
+        "Away": 1.3642
       },
       "bestPrices": {
         "Home": {
-          "odds": 4.124,
-          "bookmaker": "Polymarket US",
-          "ageSec": 2234.0
+          "odds": 3.704,
+          "bookmaker": "Kalshi",
+          "ageSec": 3461.0
         },
         "Away": {
-          "odds": 1.316,
+          "odds": 1.375,
           "bookmaker": "Polymarket US",
-          "ageSec": 2234.0
+          "ageSec": 3106.0
         }
       },
-      "bookmakerCount": 26,
-      "averageBookmakerOverroundPercent": 4.736,
+      "bookmakerCount": 38,
+      "averageBookmakerOverroundPercent": 4.062,
       "dataQuality": "adequate",
-      "snapshotAt": "2026-12-23T23:48:15Z",
+      "snapshotAt": "2026-12-24T17:23:36Z",
       "fixtureId": 597123790850372903,
       "competition": "NFL"
+    },
+    {
+      "providerEventId": "63eef09baf95db876894bfa1d0976d8f",
+      "lesvonal": null,
+      "sport": "basketball",
+      "league": "nba",
+      "homeTeam": "New York Knicks",
+      "awayTeam": "San Antonio Spurs",
+      "kickoff": "2026-12-25T17:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 36.299,
+        "Away": 63.701
+      },
+      "fairOdds": {
+        "Home": 2.7549,
+        "Away": 1.5698
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 2.786,
+          "bookmaker": "Polymarket US",
+          "ageSec": 219.0
+        },
+        "Away": {
+          "odds": 1.558,
+          "bookmaker": "Polymarket US",
+          "ageSec": 219.0
+        }
+      },
+      "bookmakerCount": 81,
+      "averageBookmakerOverroundPercent": 4.543,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-24T17:23:37Z",
+      "fixtureId": 68702389193917643,
+      "competition": "NBA"
+    },
+    {
+      "providerEventId": "27a85a3f658711a3135b5f54b142194b",
+      "lesvonal": null,
+      "sport": "basketball",
+      "league": "nba",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Miami Heat",
+      "kickoff": "2026-12-25T19:30:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 67.798,
+        "Away": 32.202
+      },
+      "fairOdds": {
+        "Home": 1.475,
+        "Away": 3.1054
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.504,
+          "bookmaker": "Fanatics Markets",
+          "ageSec": 351.0
+        },
+        "Away": {
+          "odds": 3.021,
+          "bookmaker": "Polymarket US",
+          "ageSec": 406.0
+        }
+      },
+      "bookmakerCount": 54,
+      "averageBookmakerOverroundPercent": 4.27,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-24T17:23:37Z",
+      "fixtureId": 106230441460381173,
+      "competition": "NBA"
+    },
+    {
+      "providerEventId": "fd958e67a97c3fc773793aecbf3bd686",
+      "lesvonal": null,
+      "sport": "basketball",
+      "league": "nba",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Philadelphia 76ers",
+      "kickoff": "2026-12-25T22:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 59.902,
+        "Away": 40.098
+      },
+      "fairOdds": {
+        "Home": 1.6694,
+        "Away": 2.4939
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.681,
+          "bookmaker": "Polymarket US",
+          "ageSec": 219.0
+        },
+        "Away": {
+          "odds": 2.48,
+          "bookmaker": "Matchbook",
+          "ageSec": 120.0
+        }
+      },
+      "bookmakerCount": 77,
+      "averageBookmakerOverroundPercent": 4.593,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-24T17:23:37Z",
+      "fixtureId": 198649375108405246,
+      "competition": "NBA"
+    },
+    {
+      "providerEventId": "241bfd8b63f1abfad7a5fe699b262b5e",
+      "lesvonal": null,
+      "sport": "basketball",
+      "league": "nba",
+      "homeTeam": "Minnesota Timberwolves",
+      "awayTeam": "Oklahoma City Thunder",
+      "kickoff": "2026-12-26T01:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 66.55,
+        "Away": 33.45
+      },
+      "fairOdds": {
+        "Home": 1.5026,
+        "Away": 2.9896
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.493,
+          "bookmaker": "Polymarket US",
+          "ageSec": 2762.0
+        },
+        "Away": {
+          "odds": 3.021,
+          "bookmaker": "Polymarket US",
+          "ageSec": 2762.0
+        }
+      },
+      "bookmakerCount": 84,
+      "averageBookmakerOverroundPercent": 4.44,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-24T17:23:37Z",
+      "fixtureId": 952444291009011288,
+      "competition": "NBA"
     }
   ]
 }
