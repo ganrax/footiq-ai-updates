@@ -3,16 +3,32 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-24T14:27:26+00:00",
+  "generatedAt": "2026-12-24T20:54:18+00:00",
   "status": "ready",
   "candidateCount": 2,
   "eligibleCandidateCount": 2,
-  "rawFixtureCount": 4,
-  "consensusFixtureCount": 4,
+  "rawFixtureCount": 5,
+  "consensusFixtureCount": 3,
   "freshBookmakerGatePassCount": 2,
-  "excludedStaleBookmakerQuoteCount": 208,
+  "excludedStaleBookmakerQuoteCount": 345,
   "bookmakerMaxAgeSeconds": 3600,
   "candidates": [
+    {
+      "fixtureId": 132616611072838333,
+      "providerFixtureId": "4dff5a9245e2bdd9b94c25745569e766",
+      "competition": "Premier League",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford",
+      "selection": "Away",
+      "marketProbabilityPercent": 57.244,
+      "averageOdds": 1.6983,
+      "marketFairOdds": 1.7469,
+      "bookmakerCount": 6,
+      "averageBookmakerOverroundPercent": 4.212,
+      "sourceResponseAgeSeconds": 0.473,
+      "label": "market_consensus_not_prediction"
+    },
     {
       "fixtureId": 311013065029687040,
       "providerFixtureId": "28db953ae26da00500936781ea1849b6",
@@ -21,80 +37,16 @@
       "homeTeam": "Aston Villa",
       "awayTeam": "Leeds United",
       "selection": "Home",
-      "marketProbabilityPercent": 44.28,
-      "averageOdds": 2.1633,
-      "marketFairOdds": 2.2583,
-      "bookmakerCount": 6,
-      "averageBookmakerOverroundPercent": 5.407,
-      "sourceResponseAgeSeconds": 0.611,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 893952074775626982,
-      "providerFixtureId": "d12c5208dca74bd1e6dd46c3bb035a96",
-      "competition": "English Championship",
-      "kickoff": "2026-12-26T12:30:00Z",
-      "homeTeam": "Bolton Wanderers",
-      "awayTeam": "Burnley",
-      "selection": "Home",
-      "marketProbabilityPercent": 41.445,
-      "averageOdds": 2.282,
-      "marketFairOdds": 2.4129,
-      "bookmakerCount": 15,
-      "averageBookmakerOverroundPercent": 6.739,
-      "sourceResponseAgeSeconds": 0.611,
+      "marketProbabilityPercent": 45.086,
+      "averageOdds": 2.1569,
+      "marketFairOdds": 2.218,
+      "bookmakerCount": 13,
+      "averageBookmakerOverroundPercent": 3.624,
+      "sourceResponseAgeSeconds": 0.473,
       "label": "market_consensus_not_prediction"
     }
   ],
   "fixtures": [
-    {
-      "fixtureId": 162955247961800297,
-      "providerFixtureId": "0c4a93c6f55a74c64529f18493a7e190",
-      "competition": "English Championship",
-      "leagueTier": 2,
-      "gender": "male",
-      "kickoff": "2026-12-26T12:30:00Z",
-      "homeTeam": "Sheffield United",
-      "awayTeam": "Middlesbrough",
-      "bookmakerCount": 2,
-      "dataQuality": "limited",
-      "marketProbabilitiesPercent": {
-        "Home": 29.857,
-        "Draw": 26.776,
-        "Away": 43.367
-      },
-      "fairOdds": {
-        "Home": 3.3493,
-        "Draw": 3.7346,
-        "Away": 2.3059
-      },
-      "averageOdds": {
-        "Home": 3.3,
-        "Draw": 3.675,
-        "Away": 2.28
-      },
-      "lesvonal": null,
-      "bestPrices": {
-        "Home": {
-          "odds": 3.3,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 347.6
-        },
-        "Draw": {
-          "odds": 3.7,
-          "bookmaker": "Matchbook",
-          "ageSec": 1407.6
-        },
-        "Away": {
-          "odds": 2.28,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 347.6
-        }
-      },
-      "averageBookmakerOverroundPercent": 1.375,
-      "sourceResponseAgeSeconds": 0.611,
-      "label": "market_consensus_not_prediction"
-    },
     {
       "fixtureId": 311013065029687040,
       "providerFixtureId": "28db953ae26da00500936781ea1849b6",
@@ -104,97 +56,97 @@
       "kickoff": "2026-12-26T12:30:00Z",
       "homeTeam": "Aston Villa",
       "awayTeam": "Leeds United",
-      "bookmakerCount": 6,
+      "bookmakerCount": 13,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 44.28,
-        "Draw": 26.846,
-        "Away": 28.873
+        "Home": 45.086,
+        "Draw": 26.786,
+        "Away": 28.127
       },
       "fairOdds": {
-        "Home": 2.2583,
-        "Draw": 3.7249,
-        "Away": 3.4634
+        "Home": 2.218,
+        "Draw": 3.7332,
+        "Away": 3.5553
       },
       "averageOdds": {
-        "Home": 2.1633,
-        "Draw": 3.5017,
-        "Away": 3.2667
+        "Home": 2.1569,
+        "Draw": 3.5808,
+        "Away": 3.4154
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 2.21,
-          "bookmaker": "Pinnacle",
-          "ageSec": 503.6
+          "odds": 2.2,
+          "bookmaker": "BetMGM NL",
+          "ageSec": 1255.5
         },
         "Draw": {
-          "odds": 3.57,
-          "bookmaker": "Pinnacle",
-          "ageSec": 503.6
+          "odds": 3.6,
+          "bookmaker": "20Bet",
+          "ageSec": 2741.5
         },
         "Away": {
-          "odds": 3.35,
-          "bookmaker": "Pinnacle",
-          "ageSec": 503.6
+          "odds": 3.45,
+          "bookmaker": "BetMGM NL",
+          "ageSec": 1255.5
         }
       },
-      "averageBookmakerOverroundPercent": 5.407,
-      "sourceResponseAgeSeconds": 0.611,
+      "averageBookmakerOverroundPercent": 3.624,
+      "sourceResponseAgeSeconds": 0.473,
       "label": "market_consensus_not_prediction"
     },
     {
-      "fixtureId": 893952074775626982,
-      "providerFixtureId": "d12c5208dca74bd1e6dd46c3bb035a96",
-      "competition": "English Championship",
-      "leagueTier": 2,
+      "fixtureId": 132616611072838333,
+      "providerFixtureId": "4dff5a9245e2bdd9b94c25745569e766",
+      "competition": "Premier League",
+      "leagueTier": 1,
       "gender": "male",
-      "kickoff": "2026-12-26T12:30:00Z",
-      "homeTeam": "Bolton Wanderers",
-      "awayTeam": "Burnley",
-      "bookmakerCount": 15,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford",
+      "bookmakerCount": 6,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 41.445,
-        "Draw": 26.173,
-        "Away": 32.382
+        "Home": 20.213,
+        "Draw": 22.543,
+        "Away": 57.244
       },
       "fairOdds": {
-        "Home": 2.4129,
-        "Draw": 3.8207,
-        "Away": 3.0881
+        "Home": 4.9473,
+        "Draw": 4.4359,
+        "Away": 1.7469
       },
       "averageOdds": {
-        "Home": 2.282,
-        "Draw": 3.5353,
-        "Away": 2.8893
+        "Home": 4.6667,
+        "Draw": 4.2,
+        "Away": 1.6983
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 2.35,
-          "bookmaker": "LeoVegas SE",
-          "ageSec": 2177.6
+          "odds": 5.0,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 527.5
         },
         "Draw": {
-          "odds": 3.75,
-          "bookmaker": "Pinnacle",
-          "ageSec": 830.6
+          "odds": 4.4,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 527.5
         },
         "Away": {
-          "odds": 3.0,
-          "bookmaker": "LeoVegas SE",
-          "ageSec": 2177.6
+          "odds": 1.74,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 527.5
         }
       },
-      "averageBookmakerOverroundPercent": 6.739,
-      "sourceResponseAgeSeconds": 0.611,
+      "averageBookmakerOverroundPercent": 4.212,
+      "sourceResponseAgeSeconds": 0.473,
       "label": "market_consensus_not_prediction"
     }
   ],
-  "fixtureCount": 3,
+  "fixtureCount": 2,
   "devigMethod": "shin",
-  "oddsSnapshotAt": "2026-12-24T14:27:26+00:00",
+  "oddsSnapshotAt": "2026-12-24T20:54:18+00:00",
   "predictionBasis": "bookmaker_market_consensus_only",
   "isModelPrediction": false,
   "isBettingRecommendation": false,

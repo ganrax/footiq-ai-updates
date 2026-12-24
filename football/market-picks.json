@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:23:38Z",
-  "oddsSnapshotAt": "2026-12-24T14:27:26Z",
+  "generatedAt": "2026-12-24T20:54:18Z",
+  "oddsSnapshotAt": "2026-12-24T17:23:36Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -83,12 +83,9 @@
       }
     }
   },
-  "candidateCount": 6,
-  "rowCount": 8,
-  "skippedReasons": {
-    "too_few_bookmakers": 1,
-    "margin_missing_or_too_high": 1
-  },
+  "candidateCount": 7,
+  "rowCount": 7,
+  "skippedReasons": {},
   "categories": {
     "safe": [],
     "top1": [
@@ -105,7 +102,7 @@
         "selectionLabel": "Houston Texans",
         "probabilityPercent": 73.3,
         "fairOdds": 1.3642,
-        "bestPrice": 1.375,
+        "bestPrice": null,
         "bestPriceBookmaker": "Polymarket US",
         "bookmakerCount": 38,
         "marginPercent": 4.06
