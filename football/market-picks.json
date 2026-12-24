@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:54:18Z",
-  "oddsSnapshotAt": "2026-12-24T17:23:36Z",
+  "generatedAt": "2026-12-24T23:39:27Z",
+  "oddsSnapshotAt": "2026-12-24T20:54:18Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -10,12 +10,14 @@
   "sportStatus": {
     "soccer": "selected",
     "americanfootball": "selected",
-    "basketball": "selected"
+    "basketball": "selected",
+    "icehockey": "selected"
   },
   "evidence": {
     "soccer": "Own backtest, 12 458 matches, 5 leagues, 2019-2026: 60-70% market favourites won 66%, 70-80% favourites won 75% (well calibrated). Backing favourites consistently still returned about -1% on average because of the bookmaker margin: this is a ranking by likelihood, not a profitable strategy.",
     "americanfootball": "NFL closing moneylines 2006-2026, 5474 games (docs/CALIBRATION_NFL.md): favourites at 65% or more won 75.6%, at 70% or more 78.8%, at 75% or more 82.0%, within about one percentage point of the market probability. Backing them at the closing line still returned about -1.5% to -1.8% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
-    "basketball": "NBA, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 884 games: favourites won within about one percentage point of the market probability in every bin; at 65% or more they won 76.3%, at 70% or more 79.5%, at 75% or more 82.7%. Backing them at the closing line still returned about -4% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed."
+    "basketball": "NBA, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 884 games: favourites won within about one percentage point of the market probability in every bin; at 65% or more they won 76.3%, at 70% or more 79.5%, at 75% or more 82.7%. Backing them at the closing line still returned about -4% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
+    "icehockey": "NHL, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 666 games: favourites won close to the market probability in every bin (within 1.4 standard errors); at 65% or more they won 70.3% (14% of games), at 70% or more 75.5% (4% of games). Strong hockey favourites are rare, so the thresholds are lower than in basketball. Backing favourites at the closing line returned about -1%: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines."
   },
   "thresholds": {
     "safe": {
@@ -81,10 +83,26 @@
         "minCombinedProbabilityPercent": 55.0,
         "maxPicks": 1
       }
+    },
+    "icehockey": {
+      "safe": {
+        "minProbabilityPercent": 70.0,
+        "maxPicks": 3
+      },
+      "top1": {
+        "minProbabilityPercent": 65.0,
+        "minBookmakers": 8,
+        "maxPicks": 1
+      },
+      "double": {
+        "minLegProbabilityPercent": 62.0,
+        "minCombinedProbabilityPercent": 40.0,
+        "maxPicks": 1
+      }
     }
   },
-  "candidateCount": 7,
-  "rowCount": 7,
+  "candidateCount": 8,
+  "rowCount": 8,
   "skippedReasons": {},
   "categories": {
     "safe": [],
@@ -100,12 +118,12 @@
         "kickoff": "2026-12-25T01:15:00Z",
         "selection": "Away",
         "selectionLabel": "Houston Texans",
-        "probabilityPercent": 73.3,
-        "fairOdds": 1.3642,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 38,
-        "marginPercent": 4.06
+        "probabilityPercent": 73.68,
+        "fairOdds": 1.3572,
+        "bestPrice": 1.37,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 65,
+        "marginPercent": 4.24
       }
     ],
     "double": []
