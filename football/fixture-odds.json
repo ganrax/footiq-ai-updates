@@ -1,72 +1,155 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:26:41.700678Z",
-  "fixturesGeneratedAt": "2026-12-23T08:45:01+00:00",
+  "generatedAt": "2026-12-24T14:27:26.946863Z",
+  "fixturesGeneratedAt": "2026-12-24T10:16:00+00:00",
   "fixturesProvider": "DinoMarkets",
-  "oddsSnapshotAt": "2026-12-23T14:26:41+00:00",
-  "oddsGeneratedAt": "2026-12-23T14:26:41+00:00",
+  "oddsSnapshotAt": "2026-12-24T14:27:26+00:00",
+  "oddsGeneratedAt": "2026-12-24T14:27:26+00:00",
   "devigMethod": "shin",
-  "fixtureCount": 5,
-  "oddsFixtureCount": 2,
-  "boundCount": 1,
-  "unmatchedOddsCount": 1,
+  "fixtureCount": 57,
+  "oddsFixtureCount": 3,
+  "boundCount": 3,
+  "unmatchedOddsCount": 0,
   "rejectedCount": 0,
   "fixtures": [
     {
-      "dataSportsFixtureId": 1115464285000711983,
-      "homeTeam": "Tondela",
-      "awayTeam": "Benfica B",
-      "kickoff": "2026-12-23T20:15:00Z",
+      "dataSportsFixtureId": 162955247961800297,
+      "homeTeam": "Sheffield United",
+      "awayTeam": "Middlesbrough",
+      "kickoff": "2026-12-26T12:30:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 47.429,
-        "Draw": 24.793,
-        "Away": 27.778
+        "Home": 29.857,
+        "Draw": 26.776,
+        "Away": 43.367
       },
       "fairOdds": {
-        "Home": 2.1084,
-        "Draw": 4.0334,
-        "Away": 3.6
+        "Home": 3.3493,
+        "Draw": 3.7346,
+        "Away": 2.3059
       },
       "averageOdds": {
-        "Home": 2.002,
-        "Draw": 3.715,
-        "Away": 3.3383
+        "Home": 3.3,
+        "Draw": 3.675,
+        "Away": 2.28
       },
       "bestPrices": {
         "Home": {
-          "odds": 2.02,
-          "bookmaker": "Superbet GR",
-          "ageSec": 1956.0
+          "odds": 3.3,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 347.6
         },
         "Draw": {
-          "odds": 3.94,
-          "bookmaker": "Pinnacle",
-          "ageSec": 884.0
+          "odds": 3.7,
+          "bookmaker": "Matchbook",
+          "ageSec": 1407.6
         },
         "Away": {
-          "odds": 3.54,
+          "odds": 2.28,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 347.6
+        }
+      },
+      "bookmakerCount": 2,
+      "dataQuality": "limited",
+      "averageBookmakerOverroundPercent": 1.375,
+      "binding": {
+        "reason": "same_provider_fixture_id",
+        "kickoffDifferenceSeconds": 0
+      }
+    },
+    {
+      "dataSportsFixtureId": 311013065029687040,
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds United",
+      "kickoff": "2026-12-26T12:30:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 44.28,
+        "Draw": 26.846,
+        "Away": 28.873
+      },
+      "fairOdds": {
+        "Home": 2.2583,
+        "Draw": 3.7249,
+        "Away": 3.4634
+      },
+      "averageOdds": {
+        "Home": 2.1633,
+        "Draw": 3.5017,
+        "Away": 3.2667
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 2.21,
           "bookmaker": "Pinnacle",
-          "ageSec": 884.0
+          "ageSec": 503.6
+        },
+        "Draw": {
+          "odds": 3.57,
+          "bookmaker": "Pinnacle",
+          "ageSec": 503.6
+        },
+        "Away": {
+          "odds": 3.35,
+          "bookmaker": "Pinnacle",
+          "ageSec": 503.6
         }
       },
       "bookmakerCount": 6,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 6.871,
+      "averageBookmakerOverroundPercent": 5.407,
+      "binding": {
+        "reason": "same_provider_fixture_id",
+        "kickoffDifferenceSeconds": 0
+      }
+    },
+    {
+      "dataSportsFixtureId": 893952074775626982,
+      "homeTeam": "Bolton Wanderers",
+      "awayTeam": "Burnley",
+      "kickoff": "2026-12-26T12:30:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 41.445,
+        "Draw": 26.173,
+        "Away": 32.382
+      },
+      "fairOdds": {
+        "Home": 2.4129,
+        "Draw": 3.8207,
+        "Away": 3.0881
+      },
+      "averageOdds": {
+        "Home": 2.282,
+        "Draw": 3.5353,
+        "Away": 2.8893
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 2.35,
+          "bookmaker": "LeoVegas SE",
+          "ageSec": 2177.6
+        },
+        "Draw": {
+          "odds": 3.75,
+          "bookmaker": "Pinnacle",
+          "ageSec": 830.6
+        },
+        "Away": {
+          "odds": 3.0,
+          "bookmaker": "LeoVegas SE",
+          "ageSec": 2177.6
+        }
+      },
+      "bookmakerCount": 15,
+      "dataQuality": "adequate",
+      "averageBookmakerOverroundPercent": 6.739,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
       }
     }
   ],
-  "unmatchedOdds": [
-    {
-      "homeTeam": "Olympiacos",
-      "awayTeam": "AEK Athens",
-      "kickoff": "2026-12-23T18:00:00Z",
-      "competition": "Greek Super League"
-    }
-  ],
+  "unmatchedOdds": [],
   "rejectedBindings": [],
   "aliasCandidates": [],
   "label": "market_consensus_not_prediction",
