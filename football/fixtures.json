@@ -1,9 +1,9 @@
 {
  "provider": "DinoMarkets",
- "generatedAt": "2026-12-25T17:42:36+00:00",
+ "generatedAt": "2026-12-25T22:50:36+00:00",
  "from": "2026-12-26",
- "to": "2026-12-27",
- "fixtureCount": 79,
+ "to": "2026-12-28",
+ "fixtureCount": 82,
  "skippedEventCount": 0,
  "source": "dino_free_discovery_allowlisted_senior_events",
  "fixtures": [
@@ -1270,13 +1270,61 @@
    "leagueTier": 2,
    "gender": "male",
    "competitionVerification": "verified_global_domestic_tier_1_or_2"
+  },
+  {
+   "id": 481592011318786887,
+   "providerFixtureId": "f75905e49aab9273740a3c1b446878ae",
+   "homeTeamId": 736613386,
+   "awayTeamId": 730856145,
+   "competition": "Primeira Liga",
+   "country": "Portugal",
+   "date": "2026-12-28T18:00:00Z",
+   "homeTeam": "Marítimo",
+   "awayTeam": "SC Braga",
+   "status": "NS",
+   "leagueId": 1700687769,
+   "leagueTier": 1,
+   "gender": "male",
+   "competitionVerification": "verified_global_domestic_tier_1_or_2"
+  },
+  {
+   "id": 149161472627883749,
+   "providerFixtureId": "ef7aa43556ec231c42525cd3e10cbee1",
+   "homeTeamId": 1115410177,
+   "awayTeamId": 1014661712,
+   "competition": "Primeira Liga",
+   "country": "Portugal",
+   "date": "2026-12-28T18:45:00Z",
+   "homeTeam": "Gil Vicente",
+   "awayTeam": "Arouca",
+   "status": "NS",
+   "leagueId": 1700687769,
+   "leagueTier": 1,
+   "gender": "male",
+   "competitionVerification": "verified_global_domestic_tier_1_or_2"
+  },
+  {
+   "id": 525980290213372071,
+   "providerFixtureId": "1f092cee05cfaf220b7de64b1ee2d4a3",
+   "homeTeamId": 1795663224,
+   "awayTeamId": 1464687647,
+   "competition": "Primeira Liga",
+   "country": "Portugal",
+   "date": "2026-12-28T20:45:00Z",
+   "homeTeam": "Porto",
+   "awayTeam": "CD Nacional",
+   "status": "NS",
+   "leagueId": 1700687769,
+   "leagueTier": 1,
+   "gender": "male",
+   "competitionVerification": "verified_global_domestic_tier_1_or_2"
   }
  ],
  "discovery": {
   "leaguesQueried": 32,
   "leaguesFailed": 0,
   "windowHours": 72,
-  "eventsDiscovered": 79,
+  "eventsDiscovered": 82,
   "leaguesInScope": 64,
   "leaguesCached": 32
  }
