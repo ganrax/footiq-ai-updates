@@ -3,16 +3,64 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-25T01:55:49+00:00",
+  "generatedAt": "2026-12-25T14:21:10+00:00",
   "status": "ready",
-  "candidateCount": 1,
-  "eligibleCandidateCount": 1,
+  "candidateCount": 4,
+  "eligibleCandidateCount": 4,
   "rawFixtureCount": 5,
-  "consensusFixtureCount": 2,
-  "freshBookmakerGatePassCount": 1,
-  "excludedStaleBookmakerQuoteCount": 361,
+  "consensusFixtureCount": 4,
+  "freshBookmakerGatePassCount": 4,
+  "excludedStaleBookmakerQuoteCount": 258,
   "bookmakerMaxAgeSeconds": 3600,
   "candidates": [
+    {
+      "fixtureId": 132616611072838333,
+      "providerFixtureId": "4dff5a9245e2bdd9b94c25745569e766",
+      "competition": "Premier League",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford",
+      "selection": "Away",
+      "marketProbabilityPercent": 57.73,
+      "averageOdds": 1.682,
+      "marketFairOdds": 1.7322,
+      "bookmakerCount": 20,
+      "averageBookmakerOverroundPercent": 4.396,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 400320633553612284,
+      "providerFixtureId": "b7d73ed7535af163b7a7b4385449d5f9",
+      "competition": "Premier League",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "homeTeam": "Everton",
+      "awayTeam": "Sunderland",
+      "selection": "Home",
+      "marketProbabilityPercent": 52.494,
+      "averageOdds": 1.8455,
+      "marketFairOdds": 1.905,
+      "bookmakerCount": 22,
+      "averageBookmakerOverroundPercent": 4.469,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 822967993022749587,
+      "providerFixtureId": "489b8488c1ffaf9d279eadf3a3a1207c",
+      "competition": "Premier League",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "homeTeam": "Fulham",
+      "awayTeam": "Brighton and Hove Albion",
+      "selection": "Away",
+      "marketProbabilityPercent": 51.799,
+      "averageOdds": 1.8768,
+      "marketFairOdds": 1.9305,
+      "bookmakerCount": 22,
+      "averageBookmakerOverroundPercent": 3.949,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
     {
       "fixtureId": 311013065029687040,
       "providerFixtureId": "28db953ae26da00500936781ea1849b6",
@@ -21,12 +69,12 @@
       "homeTeam": "Aston Villa",
       "awayTeam": "Leeds United",
       "selection": "Home",
-      "marketProbabilityPercent": 45.634,
-      "averageOdds": 2.122,
-      "marketFairOdds": 2.1913,
-      "bookmakerCount": 5,
-      "averageBookmakerOverroundPercent": 4.206,
-      "sourceResponseAgeSeconds": 0.25,
+      "marketProbabilityPercent": 44.88,
+      "averageOdds": 2.1563,
+      "marketFairOdds": 2.2282,
+      "bookmakerCount": 27,
+      "averageBookmakerOverroundPercent": 4.166,
+      "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
   ],
@@ -40,43 +88,154 @@
       "kickoff": "2026-12-26T12:30:00Z",
       "homeTeam": "Aston Villa",
       "awayTeam": "Leeds United",
-      "bookmakerCount": 5,
+      "bookmakerCount": 27,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 45.634,
-        "Draw": 26.84,
-        "Away": 27.525
+        "Home": 44.88,
+        "Draw": 26.612,
+        "Away": 28.508
       },
       "fairOdds": {
-        "Home": 2.1913,
-        "Draw": 3.7257,
-        "Away": 3.633
+        "Home": 2.2282,
+        "Draw": 3.7577,
+        "Away": 3.5078
       },
       "averageOdds": {
-        "Home": 2.122,
-        "Draw": 3.55,
-        "Away": 3.47
+        "Home": 2.1563,
+        "Draw": 3.5826,
+        "Away": 3.3515
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 2.2,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1057.2
+          "odds": 2.26,
+          "bookmaker": "Matchbook",
+          "ageSec": 92.0
         },
         "Draw": {
-          "odds": 3.55,
-          "bookmaker": "20Bet",
-          "ageSec": 809.2
+          "odds": 3.7,
+          "bookmaker": "BetMGM NL",
+          "ageSec": 1396.0
         },
         "Away": {
-          "odds": 3.65,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1057.2
+          "odds": 3.5,
+          "bookmaker": "Matchbook",
+          "ageSec": 92.0
         }
       },
-      "averageBookmakerOverroundPercent": 4.206,
-      "sourceResponseAgeSeconds": 0.25,
+      "averageBookmakerOverroundPercent": 4.166,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 132616611072838333,
+      "providerFixtureId": "4dff5a9245e2bdd9b94c25745569e766",
+      "competition": "Premier League",
+      "leagueTier": 1,
+      "gender": "male",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "homeTeam": "Ipswich Town",
+      "awayTeam": "Brentford",
+      "bookmakerCount": 20,
+      "dataQuality": "adequate",
+      "marketProbabilitiesPercent": {
+        "Home": 19.712,
+        "Draw": 22.559,
+        "Away": 57.73
+      },
+      "fairOdds": {
+        "Home": 5.0731,
+        "Draw": 4.4329,
+        "Away": 1.7322
+      },
+      "averageOdds": {
+        "Home": 4.76,
+        "Draw": 4.185,
+        "Away": 1.682
+      },
+      "lesvonal": null,
+      "bestPrices": {
+        "Home": {
+          "odds": 4.9,
+          "bookmaker": "BetMGM NL",
+          "ageSec": 3204.0
+        },
+        "Draw": {
+          "odds": 4.3,
+          "bookmaker": "BetMGM NL",
+          "ageSec": 3204.0
+        },
+        "Away": {
+          "odds": 1.7,
+          "bookmaker": "BetMGM NL",
+          "ageSec": 3204.0
+        }
+      },
+      "averageBookmakerOverroundPercent": 4.396,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 400320633553612284,
+      "providerFixtureId": "b7d73ed7535af163b7a7b4385449d5f9",
+      "competition": "Premier League",
+      "leagueTier": 1,
+      "gender": "male",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "homeTeam": "Everton",
+      "awayTeam": "Sunderland",
+      "bookmakerCount": 22,
+      "dataQuality": "adequate",
+      "marketProbabilitiesPercent": {
+        "Home": 52.494,
+        "Draw": 27.066,
+        "Away": 20.44
+      },
+      "fairOdds": {
+        "Home": 1.905,
+        "Draw": 3.6946,
+        "Away": 4.8925
+      },
+      "averageOdds": {
+        "Home": 1.8455,
+        "Draw": 3.5114,
+        "Away": 4.5959
+      },
+      "lesvonal": {
+        "market": "regular_time_1x2",
+        "books": [
+          "paf",
+          "unibet_eu",
+          "tonybet",
+          "sport888"
+        ],
+        "oldestSec": 1352.0,
+        "newestSec": 1247.0,
+        "floor": [
+          0.5085268660553603,
+          0.27144802541988194,
+          0.206536541080345
+        ]
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.901,
+          "bookmaker": "Pinnacle",
+          "ageSec": 1947.0
+        },
+        "Draw": {
+          "odds": 3.6,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1257.0
+        },
+        "Away": {
+          "odds": 4.8,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1257.0
+        }
+      },
+      "averageBookmakerOverroundPercent": 4.469,
+      "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
     {
@@ -88,49 +247,49 @@
       "kickoff": "2026-12-26T15:00:00Z",
       "homeTeam": "Fulham",
       "awayTeam": "Brighton and Hove Albion",
-      "bookmakerCount": 2,
-      "dataQuality": "limited",
+      "bookmakerCount": 22,
+      "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 23.037,
-        "Draw": 25.418,
-        "Away": 51.544
+        "Home": 22.818,
+        "Draw": 25.382,
+        "Away": 51.799
       },
       "fairOdds": {
-        "Home": 4.3408,
-        "Draw": 3.9342,
-        "Away": 1.9401
+        "Home": 4.3824,
+        "Draw": 3.9397,
+        "Away": 1.9305
       },
       "averageOdds": {
-        "Home": 4.3,
-        "Draw": 3.9,
-        "Away": 1.93
+        "Home": 4.1636,
+        "Draw": 3.7591,
+        "Away": 1.8768
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
           "odds": 4.3,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 3359.2
+          "ageSec": 3482.0
         },
         "Draw": {
-          "odds": 3.9,
+          "odds": 3.85,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 3359.2
+          "ageSec": 3482.0
         },
         "Away": {
-          "odds": 1.93,
+          "odds": 1.95,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 3359.2
+          "ageSec": 3482.0
         }
       },
-      "averageBookmakerOverroundPercent": 0.71,
-      "sourceResponseAgeSeconds": 0.25,
+      "averageBookmakerOverroundPercent": 3.949,
+      "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
   ],
-  "fixtureCount": 2,
+  "fixtureCount": 4,
   "devigMethod": "shin",
-  "oddsSnapshotAt": "2026-12-25T01:55:49+00:00",
+  "oddsSnapshotAt": "2026-12-25T14:21:11+00:00",
   "predictionBasis": "bookmaker_market_consensus_only",
   "isModelPrediction": false,
   "isBettingRecommendation": false,

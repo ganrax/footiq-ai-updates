@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T01:55:50Z",
-  "oddsSnapshotAt": "2026-12-24T23:39:26Z",
+  "generatedAt": "2026-12-25T14:21:11Z",
+  "oddsSnapshotAt": "2026-12-25T14:21:11Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,11 +101,11 @@
       }
     }
   },
-  "candidateCount": 5,
-  "rowCount": 8,
+  "candidateCount": 4,
+  "rowCount": 10,
   "skippedReasons": {
-    "too_few_bookmakers": 2,
-    "already_started": 1
+    "already_started": 1,
+    "odds_snapshot_too_old": 5
   },
   "categories": {
     "safe": [],
