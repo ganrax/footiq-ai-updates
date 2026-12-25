@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T14:21:11Z",
+  "generatedAt": "2026-12-25T17:17:51Z",
   "oddsSnapshotAt": "2026-12-25T14:21:11Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -101,15 +101,52 @@
       }
     }
   },
-  "candidateCount": 4,
-  "rowCount": 10,
+  "candidateCount": 11,
+  "rowCount": 12,
   "skippedReasons": {
-    "already_started": 1,
-    "odds_snapshot_too_old": 5
+    "too_few_bookmakers": 1
   },
   "categories": {
-    "safe": [],
-    "top1": [],
+    "safe": [
+      {
+        "fixtureId": 619933247995992274,
+        "providerEventId": "d2739b162612e9be54be88cae9c96597",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Indianapolis Colts",
+        "awayTeam": "Cincinnati Bengals",
+        "kickoff": "2026-12-26T21:30:00Z",
+        "selection": "Away",
+        "selectionLabel": "Cincinnati Bengals",
+        "probabilityPercent": 77.41,
+        "fairOdds": 1.2918,
+        "bestPrice": 1.28,
+        "bestPriceBookmaker": "Matchbook",
+        "bookmakerCount": 20,
+        "marginPercent": 4.62
+      }
+    ],
+    "top1": [
+      {
+        "fixtureId": 619933247995992274,
+        "providerEventId": "d2739b162612e9be54be88cae9c96597",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Indianapolis Colts",
+        "awayTeam": "Cincinnati Bengals",
+        "kickoff": "2026-12-26T21:30:00Z",
+        "selection": "Away",
+        "selectionLabel": "Cincinnati Bengals",
+        "probabilityPercent": 77.41,
+        "fairOdds": 1.2918,
+        "bestPrice": 1.28,
+        "bestPriceBookmaker": "Matchbook",
+        "bookmakerCount": 20,
+        "marginPercent": 4.62
+      }
+    ],
     "double": []
   }
 }
