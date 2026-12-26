@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T19:45:54Z",
-  "oddsSnapshotAt": "2026-12-26T16:32:51Z",
+  "generatedAt": "2026-12-26T22:55:18Z",
+  "oddsSnapshotAt": "2026-12-26T19:45:54Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,32 +101,13 @@
       }
     }
   },
-  "candidateCount": 9,
-  "rowCount": 10,
+  "candidateCount": 8,
+  "rowCount": 9,
   "skippedReasons": {
     "already_started": 1
   },
   "categories": {
-    "safe": [
-      {
-        "fixtureId": 619933247995992274,
-        "providerEventId": "d2739b162612e9be54be88cae9c96597",
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Indianapolis Colts",
-        "awayTeam": "Cincinnati Bengals",
-        "kickoff": "2026-12-26T21:30:00Z",
-        "selection": "Away",
-        "selectionLabel": "Cincinnati Bengals",
-        "probabilityPercent": 80.54,
-        "fairOdds": 1.2417,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Kalshi",
-        "bookmakerCount": 74,
-        "marginPercent": 4.8
-      }
-    ],
+    "safe": [],
     "top1": [
       {
         "fixtureId": 1004932636632274063,
@@ -141,28 +122,28 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 69.57,
         "fairOdds": 1.4373,
-        "bestPrice": 1.42,
+        "bestPrice": null,
         "bestPriceBookmaker": "Fortuna Czechia",
         "bookmakerCount": 13,
         "marginPercent": 4.91
       },
       {
-        "fixtureId": 619933247995992274,
-        "providerEventId": "d2739b162612e9be54be88cae9c96597",
+        "fixtureId": 618791671973651683,
+        "providerEventId": "28bedfa6b35dc05648922955bc2e1a29",
         "sport": "americanfootball",
         "competition": "NFL",
         "country": null,
-        "homeTeam": "Indianapolis Colts",
-        "awayTeam": "Cincinnati Bengals",
-        "kickoff": "2026-12-26T21:30:00Z",
-        "selection": "Away",
-        "selectionLabel": "Cincinnati Bengals",
-        "probabilityPercent": 80.54,
-        "fairOdds": 1.2417,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Kalshi",
-        "bookmakerCount": 74,
-        "marginPercent": 4.8
+        "homeTeam": "Minnesota Vikings",
+        "awayTeam": "Washington Commanders",
+        "kickoff": "2026-12-27T01:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Minnesota Vikings",
+        "probabilityPercent": 73.93,
+        "fairOdds": 1.3527,
+        "bestPrice": 1.33,
+        "bestPriceBookmaker": "Smarkets",
+        "bookmakerCount": 60,
+        "marginPercent": 5.03
       }
     ],
     "double": []
