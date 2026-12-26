@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T23:29:42Z",
-  "oddsSnapshotAt": "2026-12-25T20:55:48Z",
+  "generatedAt": "2026-12-26T01:50:56Z",
+  "oddsSnapshotAt": "2026-12-25T23:29:41Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,10 +101,11 @@
       }
     }
   },
-  "candidateCount": 5,
-  "rowCount": 9,
+  "candidateCount": 3,
+  "rowCount": 8,
   "skippedReasons": {
-    "too_few_bookmakers": 4
+    "too_few_bookmakers": 3,
+    "already_started": 2
   },
   "categories": {
     "safe": [
@@ -121,7 +122,7 @@
         "selectionLabel": "Cincinnati Bengals",
         "probabilityPercent": 77.39,
         "fairOdds": 1.2921,
-        "bestPrice": 1.274,
+        "bestPrice": null,
         "bestPriceBookmaker": "Fanatics Markets",
         "bookmakerCount": 60,
         "marginPercent": 4.77
@@ -141,7 +142,7 @@
         "selectionLabel": "Cincinnati Bengals",
         "probabilityPercent": 77.39,
         "fairOdds": 1.2921,
-        "bestPrice": 1.274,
+        "bestPrice": null,
         "bestPriceBookmaker": "Fanatics Markets",
         "bookmakerCount": 60,
         "marginPercent": 4.77
