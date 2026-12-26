@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T16:32:51Z",
-  "oddsSnapshotAt": "2026-12-26T13:47:47Z",
+  "generatedAt": "2026-12-26T19:45:54Z",
+  "oddsSnapshotAt": "2026-12-26T16:32:51Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,10 +101,10 @@
       }
     }
   },
-  "candidateCount": 7,
-  "rowCount": 11,
+  "candidateCount": 9,
+  "rowCount": 10,
   "skippedReasons": {
-    "already_started": 4
+    "already_started": 1
   },
   "categories": {
     "safe": [
@@ -121,7 +121,7 @@
         "selectionLabel": "Cincinnati Bengals",
         "probabilityPercent": 80.54,
         "fairOdds": 1.2417,
-        "bestPrice": 1.25,
+        "bestPrice": null,
         "bestPriceBookmaker": "Kalshi",
         "bookmakerCount": 74,
         "marginPercent": 4.8
@@ -129,22 +129,22 @@
     ],
     "top1": [
       {
-        "fixtureId": 301886297912409442,
-        "providerEventId": "97a634d2de57e72977176e9d4f862b0c",
+        "fixtureId": 1004932636632274063,
+        "providerEventId": "c1feb143ae2d01c5af67278af628b859",
         "sport": "soccer",
         "competition": "Premier League",
         "country": "England",
-        "homeTeam": "Hull City",
-        "awayTeam": "Liverpool",
-        "kickoff": "2026-12-26T17:30:00Z",
+        "homeTeam": "Crystal Palace",
+        "awayTeam": "Arsenal",
+        "kickoff": "2026-12-27T19:00:00Z",
         "selection": "Away",
-        "selectionLabel": "Liverpool",
-        "probabilityPercent": 65.38,
-        "fairOdds": 1.5295,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 14,
-        "marginPercent": 4.21
+        "selectionLabel": "Arsenal",
+        "probabilityPercent": 69.57,
+        "fairOdds": 1.4373,
+        "bestPrice": 1.42,
+        "bestPriceBookmaker": "Fortuna Czechia",
+        "bookmakerCount": 13,
+        "marginPercent": 4.91
       },
       {
         "fixtureId": 619933247995992274,
@@ -159,7 +159,7 @@
         "selectionLabel": "Cincinnati Bengals",
         "probabilityPercent": 80.54,
         "fairOdds": 1.2417,
-        "bestPrice": 1.25,
+        "bestPrice": null,
         "bestPriceBookmaker": "Kalshi",
         "bookmakerCount": 74,
         "marginPercent": 4.8
