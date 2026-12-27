@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T22:55:18Z",
-  "oddsSnapshotAt": "2026-12-26T19:45:54Z",
+  "generatedAt": "2026-12-27T01:03:25Z",
+  "oddsSnapshotAt": "2026-12-26T22:55:17Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,10 +101,12 @@
       }
     }
   },
-  "candidateCount": 8,
-  "rowCount": 9,
+  "candidateCount": 4,
+  "rowCount": 10,
   "skippedReasons": {
-    "already_started": 1
+    "margin_missing_or_too_high": 1,
+    "too_few_bookmakers": 2,
+    "already_started": 3
   },
   "categories": {
     "safe": [],
@@ -120,30 +122,12 @@
         "kickoff": "2026-12-27T19:00:00Z",
         "selection": "Away",
         "selectionLabel": "Arsenal",
-        "probabilityPercent": 69.57,
-        "fairOdds": 1.4373,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Fortuna Czechia",
-        "bookmakerCount": 13,
-        "marginPercent": 4.91
-      },
-      {
-        "fixtureId": 618791671973651683,
-        "providerEventId": "28bedfa6b35dc05648922955bc2e1a29",
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Minnesota Vikings",
-        "awayTeam": "Washington Commanders",
-        "kickoff": "2026-12-27T01:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Minnesota Vikings",
-        "probabilityPercent": 73.93,
-        "fairOdds": 1.3527,
-        "bestPrice": 1.33,
-        "bestPriceBookmaker": "Smarkets",
-        "bookmakerCount": 60,
-        "marginPercent": 5.03
+        "probabilityPercent": 69.52,
+        "fairOdds": 1.4384,
+        "bestPrice": 1.44,
+        "bestPriceBookmaker": "Fortuna Slovakia",
+        "bookmakerCount": 12,
+        "marginPercent": 4.36
       }
     ],
     "double": []
