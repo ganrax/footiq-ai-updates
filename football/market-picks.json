@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:03:02Z",
+  "generatedAt": "2026-12-27T17:01:25Z",
   "oddsSnapshotAt": "2026-12-27T14:03:02Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -101,11 +101,10 @@
       }
     }
   },
-  "candidateCount": 3,
-  "rowCount": 8,
+  "candidateCount": 10,
+  "rowCount": 12,
   "skippedReasons": {
-    "already_started": 3,
-    "odds_snapshot_too_old": 2
+    "already_started": 2
   },
   "categories": {
     "safe": [
@@ -122,10 +121,64 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 70.97,
         "fairOdds": 1.409,
-        "bestPrice": 1.41,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 32,
         "marginPercent": 4.01
+      },
+      {
+        "fixtureId": 614832511922145906,
+        "providerEventId": "558c96c90c337d9e19dc7b5937549d4a",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Houston Rockets",
+        "awayTeam": "Oklahoma City Thunder",
+        "kickoff": "2026-12-27T20:30:00Z",
+        "selection": "Home",
+        "selectionLabel": "Houston Rockets",
+        "probabilityPercent": 91.63,
+        "fairOdds": 1.0914,
+        "bestPrice": 1.101,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 90,
+        "marginPercent": 4.5
+      },
+      {
+        "fixtureId": 60308384538435215,
+        "providerEventId": "cd3cee9edce070baac8049b49d15083d",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "New York Knicks",
+        "awayTeam": "Brooklyn Nets",
+        "kickoff": "2026-12-27T23:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "New York Knicks",
+        "probabilityPercent": 82.25,
+        "fairOdds": 1.2158,
+        "bestPrice": 1.236,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 80,
+        "marginPercent": 4.53
+      },
+      {
+        "fixtureId": 581713616025940437,
+        "providerEventId": "3296924f0635c7467d965c48b8ecf595",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Cleveland Cavaliers",
+        "awayTeam": "Washington Wizards",
+        "kickoff": "2026-12-27T23:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Cleveland Cavaliers",
+        "probabilityPercent": 81.29,
+        "fairOdds": 1.2301,
+        "bestPrice": 1.258,
+        "bestPriceBookmaker": "Fanatics Markets",
+        "bookmakerCount": 91,
+        "marginPercent": 4.62
       }
     ],
     "top1": [
@@ -142,12 +195,74 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 70.97,
         "fairOdds": 1.409,
-        "bestPrice": 1.41,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 32,
         "marginPercent": 4.01
+      },
+      {
+        "fixtureId": 614832511922145906,
+        "providerEventId": "558c96c90c337d9e19dc7b5937549d4a",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Houston Rockets",
+        "awayTeam": "Oklahoma City Thunder",
+        "kickoff": "2026-12-27T20:30:00Z",
+        "selection": "Home",
+        "selectionLabel": "Houston Rockets",
+        "probabilityPercent": 91.63,
+        "fairOdds": 1.0914,
+        "bestPrice": 1.101,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 90,
+        "marginPercent": 4.5
       }
     ],
-    "double": []
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 614832511922145906,
+            "providerEventId": "558c96c90c337d9e19dc7b5937549d4a",
+            "sport": "basketball",
+            "competition": "NBA",
+            "country": null,
+            "homeTeam": "Houston Rockets",
+            "awayTeam": "Oklahoma City Thunder",
+            "kickoff": "2026-12-27T20:30:00Z",
+            "selection": "Home",
+            "selectionLabel": "Houston Rockets",
+            "probabilityPercent": 91.63,
+            "fairOdds": 1.0914,
+            "bestPrice": 1.101,
+            "bestPriceBookmaker": "Polymarket US",
+            "bookmakerCount": 90,
+            "marginPercent": 4.5
+          },
+          {
+            "fixtureId": 60308384538435215,
+            "providerEventId": "cd3cee9edce070baac8049b49d15083d",
+            "sport": "basketball",
+            "competition": "NBA",
+            "country": null,
+            "homeTeam": "New York Knicks",
+            "awayTeam": "Brooklyn Nets",
+            "kickoff": "2026-12-27T23:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "New York Knicks",
+            "probabilityPercent": 82.25,
+            "fairOdds": 1.2158,
+            "bestPrice": 1.236,
+            "bestPriceBookmaker": "Polymarket US",
+            "bookmakerCount": 80,
+            "marginPercent": 4.53
+          }
+        ],
+        "combinedProbabilityPercent": 75.37,
+        "combinedBestPrice": 1.36,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
