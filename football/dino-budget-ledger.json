@@ -3,13 +3,13 @@
   "monthlyCredits": 2500,
   "periodStart": "2026-12-01T00:00:00+00:00",
   "periodEnd": "2027-01-01T00:00:00+00:00",
-  "remainingEstimate": 716.0,
-  "lastConfirmedAt": "2026-12-27T17:01:25.868025+00:00",
-  "lastRunAt": "2026-12-27T17:01:21.466864+00:00",
+  "remainingEstimate": 704.0,
+  "lastConfirmedAt": "2026-12-27T20:10:41.140811+00:00",
+  "lastRunAt": "2026-12-27T20:10:37.060535+00:00",
   "runsByDay": {
     "2026-12-25": 5,
     "2026-12-26": 5,
-    "2026-12-27": 3
+    "2026-12-27": 4
   },
   "blockedReason": null,
   "pendingReservations": 0,

@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:01:25Z",
-  "oddsSnapshotAt": "2026-12-27T14:03:02Z",
+  "generatedAt": "2026-12-27T20:10:41Z",
+  "oddsSnapshotAt": "2026-12-27T17:01:25Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,30 +101,31 @@
       }
     }
   },
-  "candidateCount": 10,
-  "rowCount": 12,
+  "candidateCount": 9,
+  "rowCount": 14,
   "skippedReasons": {
-    "already_started": 2
+    "too_few_bookmakers": 2,
+    "already_started": 3
   },
   "categories": {
     "safe": [
       {
-        "fixtureId": 1004932636632274063,
-        "providerEventId": "c1feb143ae2d01c5af67278af628b859",
+        "fixtureId": 525980290213372071,
+        "providerEventId": "1f092cee05cfaf220b7de64b1ee2d4a3",
         "sport": "soccer",
-        "competition": "Premier League",
-        "country": "England",
-        "homeTeam": "Crystal Palace",
-        "awayTeam": "Arsenal",
-        "kickoff": "2026-12-27T19:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "Arsenal",
-        "probabilityPercent": 70.97,
-        "fairOdds": 1.409,
-        "bestPrice": null,
+        "competition": "Primeira Liga",
+        "country": "Portugal",
+        "homeTeam": "Porto",
+        "awayTeam": "CD Nacional",
+        "kickoff": "2026-12-28T20:45:00Z",
+        "selection": "Home",
+        "selectionLabel": "Porto",
+        "probabilityPercent": 87.93,
+        "fairOdds": 1.1373,
+        "bestPrice": 1.13,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 32,
-        "marginPercent": 4.01
+        "bookmakerCount": 15,
+        "marginPercent": 5.46
       },
       {
         "fixtureId": 614832511922145906,
@@ -139,7 +140,7 @@
         "selectionLabel": "Houston Rockets",
         "probabilityPercent": 91.63,
         "fairOdds": 1.0914,
-        "bestPrice": 1.101,
+        "bestPrice": null,
         "bestPriceBookmaker": "Polymarket US",
         "bookmakerCount": 90,
         "marginPercent": 4.5
@@ -157,7 +158,7 @@
         "selectionLabel": "New York Knicks",
         "probabilityPercent": 82.25,
         "fairOdds": 1.2158,
-        "bestPrice": 1.236,
+        "bestPrice": null,
         "bestPriceBookmaker": "Polymarket US",
         "bookmakerCount": 80,
         "marginPercent": 4.53
@@ -175,7 +176,7 @@
         "selectionLabel": "Cleveland Cavaliers",
         "probabilityPercent": 81.29,
         "fairOdds": 1.2301,
-        "bestPrice": 1.258,
+        "bestPrice": null,
         "bestPriceBookmaker": "Fanatics Markets",
         "bookmakerCount": 91,
         "marginPercent": 4.62
@@ -183,22 +184,22 @@
     ],
     "top1": [
       {
-        "fixtureId": 1004932636632274063,
-        "providerEventId": "c1feb143ae2d01c5af67278af628b859",
+        "fixtureId": 525980290213372071,
+        "providerEventId": "1f092cee05cfaf220b7de64b1ee2d4a3",
         "sport": "soccer",
-        "competition": "Premier League",
-        "country": "England",
-        "homeTeam": "Crystal Palace",
-        "awayTeam": "Arsenal",
-        "kickoff": "2026-12-27T19:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "Arsenal",
-        "probabilityPercent": 70.97,
-        "fairOdds": 1.409,
-        "bestPrice": null,
+        "competition": "Primeira Liga",
+        "country": "Portugal",
+        "homeTeam": "Porto",
+        "awayTeam": "CD Nacional",
+        "kickoff": "2026-12-28T20:45:00Z",
+        "selection": "Home",
+        "selectionLabel": "Porto",
+        "probabilityPercent": 87.93,
+        "fairOdds": 1.1373,
+        "bestPrice": 1.13,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 32,
-        "marginPercent": 4.01
+        "bookmakerCount": 15,
+        "marginPercent": 5.46
       },
       {
         "fixtureId": 614832511922145906,
@@ -213,7 +214,7 @@
         "selectionLabel": "Houston Rockets",
         "probabilityPercent": 91.63,
         "fairOdds": 1.0914,
-        "bestPrice": 1.101,
+        "bestPrice": null,
         "bestPriceBookmaker": "Polymarket US",
         "bookmakerCount": 90,
         "marginPercent": 4.5
@@ -235,7 +236,7 @@
             "selectionLabel": "Houston Rockets",
             "probabilityPercent": 91.63,
             "fairOdds": 1.0914,
-            "bestPrice": 1.101,
+            "bestPrice": null,
             "bestPriceBookmaker": "Polymarket US",
             "bookmakerCount": 90,
             "marginPercent": 4.5
@@ -253,14 +254,14 @@
             "selectionLabel": "New York Knicks",
             "probabilityPercent": 82.25,
             "fairOdds": 1.2158,
-            "bestPrice": 1.236,
+            "bestPrice": null,
             "bestPriceBookmaker": "Polymarket US",
             "bookmakerCount": 80,
             "marginPercent": 4.53
           }
         ],
         "combinedProbabilityPercent": 75.37,
-        "combinedBestPrice": 1.36,
+        "combinedBestPrice": null,
         "independenceAssumed": true
       }
     ]
