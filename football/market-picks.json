@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T01:03:25Z",
-  "oddsSnapshotAt": "2026-12-26T22:55:17Z",
+  "generatedAt": "2026-12-27T14:03:02Z",
+  "oddsSnapshotAt": "2026-12-27T14:03:02Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,15 +101,33 @@
       }
     }
   },
-  "candidateCount": 4,
-  "rowCount": 10,
+  "candidateCount": 3,
+  "rowCount": 8,
   "skippedReasons": {
-    "margin_missing_or_too_high": 1,
-    "too_few_bookmakers": 2,
-    "already_started": 3
+    "already_started": 3,
+    "odds_snapshot_too_old": 2
   },
   "categories": {
-    "safe": [],
+    "safe": [
+      {
+        "fixtureId": 1004932636632274063,
+        "providerEventId": "c1feb143ae2d01c5af67278af628b859",
+        "sport": "soccer",
+        "competition": "Premier League",
+        "country": "England",
+        "homeTeam": "Crystal Palace",
+        "awayTeam": "Arsenal",
+        "kickoff": "2026-12-27T19:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Arsenal",
+        "probabilityPercent": 70.97,
+        "fairOdds": 1.409,
+        "bestPrice": 1.41,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 32,
+        "marginPercent": 4.01
+      }
+    ],
     "top1": [
       {
         "fixtureId": 1004932636632274063,
@@ -122,12 +140,12 @@
         "kickoff": "2026-12-27T19:00:00Z",
         "selection": "Away",
         "selectionLabel": "Arsenal",
-        "probabilityPercent": 69.52,
-        "fairOdds": 1.4384,
-        "bestPrice": 1.44,
-        "bestPriceBookmaker": "Fortuna Slovakia",
-        "bookmakerCount": 12,
-        "marginPercent": 4.36
+        "probabilityPercent": 70.97,
+        "fairOdds": 1.409,
+        "bestPrice": 1.41,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 32,
+        "marginPercent": 4.01
       }
     ],
     "double": []
