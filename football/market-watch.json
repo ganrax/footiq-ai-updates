@@ -3,16 +3,32 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-28T01:44:12+00:00",
+  "generatedAt": "2026-12-28T17:18:39+00:00",
   "status": "ready",
-  "candidateCount": 3,
-  "eligibleCandidateCount": 3,
+  "candidateCount": 5,
+  "eligibleCandidateCount": 5,
   "rawFixtureCount": 5,
   "consensusFixtureCount": 5,
-  "freshBookmakerGatePassCount": 3,
-  "excludedStaleBookmakerQuoteCount": 332,
+  "freshBookmakerGatePassCount": 5,
+  "excludedStaleBookmakerQuoteCount": 194,
   "bookmakerMaxAgeSeconds": 3600,
   "candidates": [
+    {
+      "fixtureId": 843224593584231013,
+      "providerFixtureId": "85c8baf5a3680d4f0c453570b519b73f",
+      "competition": "Premier League",
+      "kickoff": "2026-12-29T20:15:00Z",
+      "homeTeam": "Everton",
+      "awayTeam": "Manchester City",
+      "selection": "Away",
+      "marketProbabilityPercent": 60.046,
+      "averageOdds": 1.6203,
+      "marketFairOdds": 1.6654,
+      "bookmakerCount": 9,
+      "averageBookmakerOverroundPercent": 4.267,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
     {
       "fixtureId": 481592011318786887,
       "providerFixtureId": "f75905e49aab9273740a3c1b446878ae",
@@ -21,11 +37,11 @@
       "homeTeam": "Marítimo",
       "awayTeam": "SC Braga",
       "selection": "Away",
-      "marketProbabilityPercent": 56.212,
-      "averageOdds": 1.7156,
-      "marketFairOdds": 1.779,
-      "bookmakerCount": 9,
-      "averageBookmakerOverroundPercent": 5.378,
+      "marketProbabilityPercent": 58.538,
+      "averageOdds": 1.6618,
+      "marketFairOdds": 1.7083,
+      "bookmakerCount": 42,
+      "averageBookmakerOverroundPercent": 4.182,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
@@ -37,11 +53,27 @@
       "homeTeam": "Hull City",
       "awayTeam": "Leeds United",
       "selection": "Away",
-      "marketProbabilityPercent": 52.982,
-      "averageOdds": 1.84,
-      "marketFairOdds": 1.8874,
-      "bookmakerCount": 6,
-      "averageBookmakerOverroundPercent": 3.626,
+      "marketProbabilityPercent": 52.544,
+      "averageOdds": 1.8504,
+      "marketFairOdds": 1.9032,
+      "bookmakerCount": 23,
+      "averageBookmakerOverroundPercent": 3.98,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 149161472627883749,
+      "providerFixtureId": "ef7aa43556ec231c42525cd3e10cbee1",
+      "competition": "Primeira Liga",
+      "kickoff": "2026-12-28T18:45:00Z",
+      "homeTeam": "Gil Vicente",
+      "awayTeam": "Arouca",
+      "selection": "Home",
+      "marketProbabilityPercent": 44.34,
+      "averageOdds": 2.1823,
+      "marketFairOdds": 2.2553,
+      "bookmakerCount": 47,
+      "averageBookmakerOverroundPercent": 4.134,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
@@ -53,11 +85,11 @@
       "homeTeam": "Tottenham Hotspur",
       "awayTeam": "Brighton and Hove Albion",
       "selection": "Away",
-      "marketProbabilityPercent": 38.068,
-      "averageOdds": 2.5277,
-      "marketFairOdds": 2.6269,
-      "bookmakerCount": 13,
-      "averageBookmakerOverroundPercent": 4.361,
+      "marketProbabilityPercent": 39.223,
+      "averageOdds": 2.4667,
+      "marketFairOdds": 2.5495,
+      "bookmakerCount": 6,
+      "averageBookmakerOverroundPercent": 3.876,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
@@ -72,42 +104,57 @@
       "kickoff": "2026-12-28T18:00:00Z",
       "homeTeam": "Marítimo",
       "awayTeam": "SC Braga",
-      "bookmakerCount": 9,
+      "bookmakerCount": 42,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 19.044,
-        "Draw": 24.745,
-        "Away": 56.212
+        "Home": 18.063,
+        "Draw": 23.398,
+        "Away": 58.538
       },
       "fairOdds": {
-        "Home": 5.2511,
-        "Draw": 4.0413,
-        "Away": 1.779
+        "Home": 5.536,
+        "Draw": 4.2738,
+        "Away": 1.7083
       },
       "averageOdds": {
-        "Home": 4.8644,
-        "Draw": 3.7867,
-        "Away": 1.7156
+        "Home": 5.1886,
+        "Draw": 4.052,
+        "Away": 1.6618
       },
-      "lesvonal": null,
+      "lesvonal": {
+        "market": "regular_time_1x2",
+        "books": [
+          "tipico_de",
+          "bwin",
+          "fortuna_cz",
+          "veikkaus_fi"
+        ],
+        "oldestSec": 235.0,
+        "newestSec": 104.0,
+        "floor": [
+          0.17632099463125178,
+          0.23817822702451494,
+          0.5712321396544509
+        ]
+      },
       "bestPrices": {
         "Home": {
-          "odds": 5.4,
+          "odds": 5.7,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 206.0
+          "ageSec": 48.0
         },
         "Draw": {
-          "odds": 3.95,
+          "odds": 4.2,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 206.0
+          "ageSec": 48.0
         },
         "Away": {
-          "odds": 1.75,
+          "odds": 1.69,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 206.0
+          "ageSec": 48.0
         }
       },
-      "averageBookmakerOverroundPercent": 5.378,
+      "averageBookmakerOverroundPercent": 4.182,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
@@ -120,42 +167,42 @@
       "kickoff": "2026-12-28T18:45:00Z",
       "homeTeam": "Gil Vicente",
       "awayTeam": "Arouca",
-      "bookmakerCount": 3,
-      "dataQuality": "limited",
+      "bookmakerCount": 47,
+      "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 45.613,
-        "Draw": 28.655,
-        "Away": 25.732
+        "Home": 44.34,
+        "Draw": 30.058,
+        "Away": 25.602
       },
       "fairOdds": {
-        "Home": 2.1924,
-        "Draw": 3.4898,
-        "Away": 3.8862
+        "Home": 2.2553,
+        "Draw": 3.327,
+        "Away": 3.9059
       },
       "averageOdds": {
-        "Home": 2.1367,
-        "Draw": 3.3667,
-        "Away": 3.7333
+        "Home": 2.1823,
+        "Draw": 3.1851,
+        "Away": 3.7227
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 2.18,
+          "odds": 2.22,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 738.0
+          "ageSec": 445.0
         },
         "Draw": {
-          "odds": 3.45,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 738.0
+          "odds": 3.3,
+          "bookmaker": "Bet3000",
+          "ageSec": 541.0
         },
         "Away": {
-          "odds": 3.75,
+          "odds": 3.95,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 738.0
+          "ageSec": 445.0
         }
       },
-      "averageBookmakerOverroundPercent": 3.368,
+      "averageBookmakerOverroundPercent": 4.134,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
@@ -168,42 +215,42 @@
       "kickoff": "2026-12-29T19:30:00Z",
       "homeTeam": "Tottenham Hotspur",
       "awayTeam": "Brighton and Hove Albion",
-      "bookmakerCount": 13,
+      "bookmakerCount": 6,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 33.963,
-        "Draw": 27.969,
-        "Away": 38.068
+        "Home": 32.829,
+        "Draw": 27.948,
+        "Away": 39.223
       },
       "fairOdds": {
-        "Home": 2.9444,
-        "Draw": 3.5753,
-        "Away": 2.6269
+        "Home": 3.0461,
+        "Draw": 3.5781,
+        "Away": 2.5495
       },
       "averageOdds": {
-        "Home": 2.8254,
-        "Draw": 3.4069,
-        "Away": 2.5277
+        "Home": 2.9317,
+        "Draw": 3.4267,
+        "Away": 2.4667
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
           "odds": 3.0,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 3408.0
+          "bookmaker": "Matchbook",
+          "ageSec": 680.0
         },
         "Draw": {
           "odds": 3.5,
-          "bookmaker": "Bet3000",
-          "ageSec": 572.0
+          "bookmaker": "Matchbook",
+          "ageSec": 680.0
         },
         "Away": {
-          "odds": 2.6,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 3408.0
+          "odds": 2.58,
+          "bookmaker": "Matchbook",
+          "ageSec": 680.0
         }
       },
-      "averageBookmakerOverroundPercent": 4.361,
+      "averageBookmakerOverroundPercent": 3.876,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
@@ -216,42 +263,42 @@
       "kickoff": "2026-12-29T19:30:00Z",
       "homeTeam": "Hull City",
       "awayTeam": "Leeds United",
-      "bookmakerCount": 6,
+      "bookmakerCount": 23,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 20.295,
-        "Draw": 26.723,
-        "Away": 52.982
+        "Home": 21.01,
+        "Draw": 26.446,
+        "Away": 52.544
       },
       "fairOdds": {
-        "Home": 4.9274,
-        "Draw": 3.7421,
-        "Away": 1.8874
+        "Home": 4.7596,
+        "Draw": 3.7813,
+        "Away": 1.9032
       },
       "averageOdds": {
-        "Home": 4.6833,
-        "Draw": 3.5917,
-        "Away": 1.84
+        "Home": 4.5109,
+        "Draw": 3.6109,
+        "Away": 1.8504
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 4.9,
+          "odds": 4.8,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 67.0
+          "ageSec": 658.0
         },
         "Draw": {
           "odds": 3.7,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 67.0
+          "ageSec": 658.0
         },
         "Away": {
-          "odds": 1.88,
+          "odds": 1.91,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 67.0
+          "ageSec": 658.0
         }
       },
-      "averageBookmakerOverroundPercent": 3.626,
+      "averageBookmakerOverroundPercent": 3.98,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
@@ -264,49 +311,49 @@
       "kickoff": "2026-12-29T20:15:00Z",
       "homeTeam": "Everton",
       "awayTeam": "Manchester City",
-      "bookmakerCount": 2,
-      "dataQuality": "limited",
+      "bookmakerCount": 9,
+      "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 18.708,
-        "Draw": 22.237,
-        "Away": 59.055
+        "Home": 18.084,
+        "Draw": 21.871,
+        "Away": 60.046
       },
       "fairOdds": {
-        "Home": 5.3454,
-        "Draw": 4.497,
-        "Away": 1.6933
+        "Home": 5.5299,
+        "Draw": 4.5724,
+        "Away": 1.6654
       },
       "averageOdds": {
-        "Home": 5.15,
-        "Draw": 4.35,
-        "Away": 1.665
+        "Home": 5.1833,
+        "Draw": 4.3189,
+        "Away": 1.6203
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 5.4,
+          "odds": 5.6,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 850.0
+          "ageSec": 1467.0
         },
         "Draw": {
-          "odds": 4.5,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 850.0
+          "odds": 4.4,
+          "bookmaker": "20Bet",
+          "ageSec": 2655.0
         },
         "Away": {
           "odds": 1.67,
-          "bookmaker": "Betcity",
-          "ageSec": 1392.0
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 1467.0
         }
       },
-      "averageBookmakerOverroundPercent": 2.54,
+      "averageBookmakerOverroundPercent": 4.267,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
   ],
   "fixtureCount": 5,
   "devigMethod": "shin",
-  "oddsSnapshotAt": "2026-12-28T01:44:13+00:00",
+  "oddsSnapshotAt": "2026-12-28T17:18:40+00:00",
   "predictionBasis": "bookmaker_market_consensus_only",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
