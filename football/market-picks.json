@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T23:04:39Z",
-  "oddsSnapshotAt": "2026-12-27T20:10:40Z",
+  "generatedAt": "2026-12-28T01:44:13Z",
+  "oddsSnapshotAt": "2026-12-27T23:04:38Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,69 +101,15 @@
       }
     }
   },
-  "candidateCount": 13,
+  "candidateCount": 4,
   "rowCount": 15,
   "skippedReasons": {
-    "too_few_bookmakers": 2
+    "too_few_bookmakers": 2,
+    "already_started": 9
   },
   "categories": {
-    "safe": [
-      {
-        "fixtureId": 525980290213372071,
-        "providerEventId": "1f092cee05cfaf220b7de64b1ee2d4a3",
-        "sport": "soccer",
-        "competition": "Primeira Liga",
-        "country": "Portugal",
-        "homeTeam": "Porto",
-        "awayTeam": "CD Nacional",
-        "kickoff": "2026-12-28T20:45:00Z",
-        "selection": "Home",
-        "selectionLabel": "Porto",
-        "probabilityPercent": 87.93,
-        "fairOdds": 1.1373,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 15,
-        "marginPercent": 5.46
-      },
-      {
-        "fixtureId": 1034719871612925447,
-        "providerEventId": "d4dd15cfeb9903bf1a730b4d015071ec",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Denver Nuggets",
-        "awayTeam": "Indiana Pacers",
-        "kickoff": "2026-12-28T01:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Denver Nuggets",
-        "probabilityPercent": 83.1,
-        "fairOdds": 1.2034,
-        "bestPrice": 1.212,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 89,
-        "marginPercent": 4.61
-      }
-    ],
+    "safe": [],
     "top1": [
-      {
-        "fixtureId": 525980290213372071,
-        "providerEventId": "1f092cee05cfaf220b7de64b1ee2d4a3",
-        "sport": "soccer",
-        "competition": "Primeira Liga",
-        "country": "Portugal",
-        "homeTeam": "Porto",
-        "awayTeam": "CD Nacional",
-        "kickoff": "2026-12-28T20:45:00Z",
-        "selection": "Home",
-        "selectionLabel": "Porto",
-        "probabilityPercent": 87.93,
-        "fairOdds": 1.1373,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 15,
-        "marginPercent": 5.46
-      },
       {
         "fixtureId": 641059785049803590,
         "providerEventId": "ee20df0d70b012d8688f9fcdaa92ef67",
@@ -177,74 +123,12 @@
         "selectionLabel": "Detroit Lions",
         "probabilityPercent": 71.56,
         "fairOdds": 1.3974,
-        "bestPrice": 1.374,
+        "bestPrice": null,
         "bestPriceBookmaker": "Polymarket US",
         "bookmakerCount": 20,
         "marginPercent": 3.78
-      },
-      {
-        "fixtureId": 1034719871612925447,
-        "providerEventId": "d4dd15cfeb9903bf1a730b4d015071ec",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Denver Nuggets",
-        "awayTeam": "Indiana Pacers",
-        "kickoff": "2026-12-28T01:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Denver Nuggets",
-        "probabilityPercent": 83.1,
-        "fairOdds": 1.2034,
-        "bestPrice": 1.212,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 89,
-        "marginPercent": 4.61
       }
     ],
-    "double": [
-      {
-        "legs": [
-          {
-            "fixtureId": 1070862134091288233,
-            "providerEventId": "b20726d011caf7cf5ca53829a7b578ba",
-            "sport": "icehockey",
-            "competition": "NHL",
-            "country": null,
-            "homeTeam": "New Jersey Devils",
-            "awayTeam": "Boston Bruins",
-            "kickoff": "2026-12-28T00:00:00Z",
-            "selection": "Home",
-            "selectionLabel": "New Jersey Devils",
-            "probabilityPercent": 64.21,
-            "fairOdds": 1.5574,
-            "bestPrice": 1.57,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 24,
-            "marginPercent": 3.88
-          },
-          {
-            "fixtureId": 1038079627015063789,
-            "providerEventId": "7af62c5aa74b3b5f54b7fbfaa0a044df",
-            "sport": "icehockey",
-            "competition": "NHL",
-            "country": null,
-            "homeTeam": "New York Islanders",
-            "awayTeam": "Ottawa Senators",
-            "kickoff": "2026-12-28T00:00:00Z",
-            "selection": "Away",
-            "selectionLabel": "Ottawa Senators",
-            "probabilityPercent": 64.08,
-            "fairOdds": 1.5605,
-            "bestPrice": 1.55,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 30,
-            "marginPercent": 3.79
-          }
-        ],
-        "combinedProbabilityPercent": 41.15,
-        "combinedBestPrice": 2.43,
-        "independenceAssumed": true
-      }
-    ]
+    "double": []
   }
 }
