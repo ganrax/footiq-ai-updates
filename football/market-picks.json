@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T17:18:40Z",
+  "generatedAt": "2026-12-28T20:57:57Z",
   "oddsSnapshotAt": "2026-12-28T17:18:40Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -101,15 +101,150 @@
       }
     }
   },
-  "candidateCount": 5,
-  "rowCount": 15,
+  "candidateCount": 12,
+  "rowCount": 14,
   "skippedReasons": {
-    "already_started": 9,
-    "odds_snapshot_too_old": 1
+    "already_started": 2
   },
   "categories": {
-    "safe": [],
-    "top1": [],
-    "double": []
+    "safe": [
+      {
+        "fixtureId": 234779391652824393,
+        "providerEventId": "697773af1c78169254329d59f4a2fea8",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Boston Celtics",
+        "awayTeam": "Cleveland Cavaliers",
+        "kickoff": "2026-12-29T01:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Boston Celtics",
+        "probabilityPercent": 78.62,
+        "fairOdds": 1.272,
+        "bestPrice": 1.292,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 67,
+        "marginPercent": 4.34
+      },
+      {
+        "fixtureId": 183402465391727410,
+        "providerEventId": "6982040fde4831ebf6ee8e65a5f32ca9",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Phoenix Suns",
+        "awayTeam": "Golden State Warriors",
+        "kickoff": "2026-12-29T02:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Phoenix Suns",
+        "probabilityPercent": 76.72,
+        "fairOdds": 1.3034,
+        "bestPrice": 1.316,
+        "bestPriceBookmaker": "Kalshi",
+        "bookmakerCount": 74,
+        "marginPercent": 4.51
+      }
+    ],
+    "top1": [
+      {
+        "fixtureId": 641059785049803590,
+        "providerEventId": "ee20df0d70b012d8688f9fcdaa92ef67",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Detroit Lions",
+        "awayTeam": "New York Giants",
+        "kickoff": "2026-12-29T01:15:00Z",
+        "selection": "Home",
+        "selectionLabel": "Detroit Lions",
+        "probabilityPercent": 74.38,
+        "fairOdds": 1.3445,
+        "bestPrice": 1.357,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 66,
+        "marginPercent": 4.72
+      },
+      {
+        "fixtureId": 234779391652824393,
+        "providerEventId": "697773af1c78169254329d59f4a2fea8",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Boston Celtics",
+        "awayTeam": "Cleveland Cavaliers",
+        "kickoff": "2026-12-29T01:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Boston Celtics",
+        "probabilityPercent": 78.62,
+        "fairOdds": 1.272,
+        "bestPrice": 1.292,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 67,
+        "marginPercent": 4.34
+      },
+      {
+        "fixtureId": 491645825593425840,
+        "providerEventId": "872a38ce5ac5e2dc7307d2cede60ea69",
+        "sport": "icehockey",
+        "competition": "NHL",
+        "country": null,
+        "homeTeam": "Carolina Hurricanes",
+        "awayTeam": "Tampa Bay Lightning",
+        "kickoff": "2026-12-29T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Carolina Hurricanes",
+        "probabilityPercent": 68.05,
+        "fairOdds": 1.4696,
+        "bestPrice": 1.47,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 29,
+        "marginPercent": 3.8
+      }
+    ],
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 234779391652824393,
+            "providerEventId": "697773af1c78169254329d59f4a2fea8",
+            "sport": "basketball",
+            "competition": "NBA",
+            "country": null,
+            "homeTeam": "Boston Celtics",
+            "awayTeam": "Cleveland Cavaliers",
+            "kickoff": "2026-12-29T01:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Boston Celtics",
+            "probabilityPercent": 78.62,
+            "fairOdds": 1.272,
+            "bestPrice": 1.292,
+            "bestPriceBookmaker": "Polymarket US",
+            "bookmakerCount": 67,
+            "marginPercent": 4.34
+          },
+          {
+            "fixtureId": 183402465391727410,
+            "providerEventId": "6982040fde4831ebf6ee8e65a5f32ca9",
+            "sport": "basketball",
+            "competition": "NBA",
+            "country": null,
+            "homeTeam": "Phoenix Suns",
+            "awayTeam": "Golden State Warriors",
+            "kickoff": "2026-12-29T02:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Phoenix Suns",
+            "probabilityPercent": 76.72,
+            "fairOdds": 1.3034,
+            "bestPrice": 1.316,
+            "bestPriceBookmaker": "Kalshi",
+            "bookmakerCount": 74,
+            "marginPercent": 4.51
+          }
+        ],
+        "combinedProbabilityPercent": 60.32,
+        "combinedBestPrice": 1.7,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
