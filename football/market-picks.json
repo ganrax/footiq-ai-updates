@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T15:29:05Z",
+  "generatedAt": "2026-12-29T18:11:02Z",
   "oddsSnapshotAt": "2026-12-29T15:29:04Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -9,13 +9,11 @@
   "profitabilityClaimed": false,
   "sportStatus": {
     "soccer": "selected",
-    "americanfootball": "selected",
     "basketball": "selected",
     "icehockey": "selected"
   },
   "evidence": {
     "soccer": "Own backtest, 12 458 matches, 5 leagues, 2019-2026: 60-70% market favourites won 66%, 70-80% favourites won 75% (well calibrated). Backing favourites consistently still returned about -1% on average because of the bookmaker margin: this is a ranking by likelihood, not a profitable strategy.",
-    "americanfootball": "NFL closing moneylines 2006-2026, 5474 games (docs/CALIBRATION_NFL.md): favourites at 65% or more won 75.6%, at 70% or more 78.8%, at 75% or more 82.0%, within about one percentage point of the market probability. Backing them at the closing line still returned about -1.5% to -1.8% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
     "basketball": "NBA, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 884 games: favourites won within about one percentage point of the market probability in every bin; at 65% or more they won 76.3%, at 70% or more 79.5%, at 75% or more 82.7%. Backing them at the closing line still returned about -4% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
     "icehockey": "NHL, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 666 games: favourites won close to the market probability in every bin (within 1.4 standard errors); at 65% or more they won 70.3% (14% of games), at 70% or more 75.5% (4% of games). Strong hockey favourites are rare, so the thresholds are lower than in basketball. Backing favourites at the closing line returned about -1%: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines."
   },
@@ -52,22 +50,6 @@
         "maxPicks": 1
       }
     },
-    "americanfootball": {
-      "safe": {
-        "minProbabilityPercent": 75.0,
-        "maxPicks": 3
-      },
-      "top1": {
-        "minProbabilityPercent": 70.0,
-        "minBookmakers": 8,
-        "maxPicks": 1
-      },
-      "double": {
-        "minLegProbabilityPercent": 65.0,
-        "minCombinedProbabilityPercent": 55.0,
-        "maxPicks": 1
-      }
-    },
     "basketball": {
       "safe": {
         "minProbabilityPercent": 75.0,
@@ -101,14 +83,50 @@
       }
     }
   },
-  "candidateCount": 4,
-  "rowCount": 13,
-  "skippedReasons": {
-    "already_started": 9
-  },
+  "candidateCount": 11,
+  "rowCount": 11,
+  "skippedReasons": {},
   "categories": {
-    "safe": [],
-    "top1": [],
+    "safe": [
+      {
+        "fixtureId": 820116617885936717,
+        "providerEventId": "46b1e6dd593435eb5c8e16e0311dd5e0",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Indiana Pacers",
+        "awayTeam": "Los Angeles Clippers",
+        "kickoff": "2026-12-30T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Indiana Pacers",
+        "probabilityPercent": 77.4,
+        "fairOdds": 1.2921,
+        "bestPrice": 1.307,
+        "bestPriceBookmaker": "Fanatics Markets",
+        "bookmakerCount": 91,
+        "marginPercent": 4.55
+      }
+    ],
+    "top1": [
+      {
+        "fixtureId": 820116617885936717,
+        "providerEventId": "46b1e6dd593435eb5c8e16e0311dd5e0",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Indiana Pacers",
+        "awayTeam": "Los Angeles Clippers",
+        "kickoff": "2026-12-30T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Indiana Pacers",
+        "probabilityPercent": 77.4,
+        "fairOdds": 1.2921,
+        "bestPrice": 1.307,
+        "bestPriceBookmaker": "Fanatics Markets",
+        "bookmakerCount": 91,
+        "marginPercent": 4.55
+      }
+    ],
     "double": []
   }
 }
