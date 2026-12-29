@@ -1,11 +1,11 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:06:12.138865Z",
-  "fixturesGeneratedAt": "2026-12-29T01:50:55+00:00",
+  "generatedAt": "2026-12-29T15:29:05.330652Z",
+  "fixturesGeneratedAt": "2026-12-29T09:29:45+00:00",
   "fixturesProvider": "DinoMarkets",
-  "oddsSnapshotAt": "2026-12-29T02:06:11+00:00",
-  "oddsGeneratedAt": "2026-12-29T02:06:10+00:00",
+  "oddsSnapshotAt": "2026-12-29T15:29:04+00:00",
+  "oddsGeneratedAt": "2026-12-29T15:29:04+00:00",
   "devigMethod": "shin",
   "fixtureCount": 59,
   "oddsFixtureCount": 4,
@@ -19,40 +19,40 @@
       "awayTeam": "Brighton and Hove Albion",
       "kickoff": "2026-12-29T19:30:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 32.707,
-        "Draw": 27.844,
-        "Away": 39.449
+        "Home": 30.639,
+        "Draw": 27.897,
+        "Away": 41.464
       },
       "fairOdds": {
-        "Home": 3.0575,
-        "Draw": 3.5914,
-        "Away": 2.5349
+        "Home": 3.2638,
+        "Draw": 3.5846,
+        "Away": 2.4117
       },
       "averageOdds": {
-        "Home": 2.92,
-        "Draw": 3.41,
-        "Away": 2.435
+        "Home": 3.1271,
+        "Draw": 3.4241,
+        "Away": 2.33
       },
       "bestPrices": {
         "Home": {
-          "odds": 3.0,
-          "bookmaker": "Betcity",
-          "ageSec": 898.0
+          "odds": 3.25,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2490.1
         },
         "Draw": {
-          "odds": 3.45,
-          "bookmaker": "20Bet",
-          "ageSec": 3395.0
+          "odds": 3.55,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2490.1
         },
         "Away": {
-          "odds": 2.49,
-          "bookmaker": "Pinnacle",
-          "ageSec": 335.0
+          "odds": 2.4,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2490.1
         }
       },
-      "bookmakerCount": 6,
+      "bookmakerCount": 17,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.665,
+      "averageBookmakerOverroundPercent": 4.14,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
@@ -64,40 +64,40 @@
       "awayTeam": "Leeds United",
       "kickoff": "2026-12-29T19:30:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 21.885,
-        "Draw": 27.122,
-        "Away": 50.992
+        "Home": 20.75,
+        "Draw": 27.248,
+        "Away": 52.003
       },
       "fairOdds": {
-        "Home": 4.5692,
-        "Draw": 3.687,
-        "Away": 1.9611
+        "Home": 4.8194,
+        "Draw": 3.67,
+        "Away": 1.923
       },
       "averageOdds": {
-        "Home": 4.3084,
-        "Draw": 3.5026,
-        "Away": 1.8979
+        "Home": 4.5465,
+        "Draw": 3.4981,
+        "Away": 1.8656
       },
       "bestPrices": {
         "Home": {
-          "odds": 4.8,
+          "odds": 4.9,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1880.0
+          "ageSec": 512.1
         },
         "Draw": {
-          "odds": 3.7,
+          "odds": 3.65,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1880.0
+          "ageSec": 512.1
         },
         "Away": {
-          "odds": 1.95,
+          "odds": 1.9,
           "bookmaker": "Bet3000",
-          "ageSec": 1151.0
+          "ageSec": 1101.1
         }
       },
-      "bookmakerCount": 19,
+      "bookmakerCount": 37,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.536,
+      "averageBookmakerOverroundPercent": 4.231,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
@@ -109,85 +109,85 @@
       "awayTeam": "Manchester City",
       "kickoff": "2026-12-29T20:15:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 17.986,
-        "Draw": 21.571,
-        "Away": 60.444
+        "Home": 18.243,
+        "Draw": 21.983,
+        "Away": 59.774
       },
       "fairOdds": {
-        "Home": 5.56,
-        "Draw": 4.6359,
-        "Away": 1.6544
+        "Home": 5.4816,
+        "Draw": 4.5489,
+        "Away": 1.673
       },
       "averageOdds": {
-        "Home": 5.1894,
-        "Draw": 4.3647,
-        "Away": 1.6075
+        "Home": 5.116,
+        "Draw": 4.279,
+        "Away": 1.624
       },
       "bestPrices": {
         "Home": {
-          "odds": 5.7,
+          "odds": 5.6,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2676.0
+          "ageSec": 1002.1
         },
         "Draw": {
-          "odds": 4.5,
-          "bookmaker": "20Bet",
-          "ageSec": 1330.0
+          "odds": 4.45,
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 1360.1
         },
         "Away": {
-          "odds": 1.65,
+          "odds": 1.66,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2676.0
+          "ageSec": 1002.1
         }
       },
-      "bookmakerCount": 17,
+      "bookmakerCount": 20,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.458,
+      "averageBookmakerOverroundPercent": 4.58,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
       }
     },
     {
-      "dataSportsFixtureId": 417823487965237797,
-      "homeTeam": "Fulham",
-      "awayTeam": "Arsenal",
+      "dataSportsFixtureId": 255662654824217063,
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "AFC Bournemouth",
       "kickoff": "2026-12-30T19:30:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 13.637,
-        "Draw": 21.122,
-        "Away": 65.242
+        "Home": 26.413,
+        "Draw": 25.266,
+        "Away": 48.321
       },
       "fairOdds": {
-        "Home": 7.333,
-        "Draw": 4.7345,
-        "Away": 1.5328
+        "Home": 3.786,
+        "Draw": 3.9579,
+        "Away": 2.0695
       },
       "averageOdds": {
-        "Home": 7.0667,
-        "Draw": 4.6,
-        "Away": 1.5133
+        "Home": 3.6171,
+        "Draw": 3.7686,
+        "Away": 2.0071
       },
       "bestPrices": {
         "Home": {
-          "odds": 7.4,
+          "odds": 3.85,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1662.0
+          "ageSec": 2270.1
         },
         "Draw": {
-          "odds": 4.6,
-          "bookmaker": "Betcity",
-          "ageSec": 898.0
+          "odds": 3.85,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2270.1
         },
         "Away": {
-          "odds": 1.52,
+          "odds": 2.04,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1662.0
+          "ageSec": 2270.1
         }
       },
-      "bookmakerCount": 3,
-      "dataQuality": "limited",
-      "averageBookmakerOverroundPercent": 2.038,
+      "bookmakerCount": 7,
+      "dataQuality": "adequate",
+      "averageBookmakerOverroundPercent": 4.084,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0

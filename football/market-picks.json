@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:06:12Z",
-  "oddsSnapshotAt": "2026-12-28T20:57:56Z",
+  "generatedAt": "2026-12-29T15:29:05Z",
+  "oddsSnapshotAt": "2026-12-29T15:29:04Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -104,8 +104,7 @@
   "candidateCount": 4,
   "rowCount": 13,
   "skippedReasons": {
-    "too_few_bookmakers": 1,
-    "already_started": 8
+    "already_started": 9
   },
   "categories": {
     "safe": [],
