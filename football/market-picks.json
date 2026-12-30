@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:56:36Z",
-  "oddsSnapshotAt": "2026-12-29T18:11:01Z",
+  "generatedAt": "2026-12-30T00:53:56Z",
+  "oddsSnapshotAt": "2026-12-29T21:56:36Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -83,30 +83,11 @@
       }
     }
   },
-  "candidateCount": 12,
-  "rowCount": 12,
+  "candidateCount": 10,
+  "rowCount": 10,
   "skippedReasons": {},
   "categories": {
-    "safe": [
-      {
-        "fixtureId": 820116617885936717,
-        "providerEventId": "46b1e6dd593435eb5c8e16e0311dd5e0",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Indiana Pacers",
-        "awayTeam": "Los Angeles Clippers",
-        "kickoff": "2026-12-30T00:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Indiana Pacers",
-        "probabilityPercent": 77.4,
-        "fairOdds": 1.2921,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 91,
-        "marginPercent": 4.55
-      }
-    ],
+    "safe": [],
     "top1": [
       {
         "fixtureId": 417823487965237797,
@@ -121,28 +102,28 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 65.01,
         "fairOdds": 1.5382,
-        "bestPrice": 1.535,
+        "bestPrice": null,
         "bestPriceBookmaker": "Pinnacle",
         "bookmakerCount": 12,
         "marginPercent": 4.82
       },
       {
-        "fixtureId": 820116617885936717,
-        "providerEventId": "46b1e6dd593435eb5c8e16e0311dd5e0",
-        "sport": "basketball",
-        "competition": "NBA",
+        "fixtureId": 335349571280497758,
+        "providerEventId": "e23db8b8e4672098723141a181801a9e",
+        "sport": "icehockey",
+        "competition": "NHL",
         "country": null,
-        "homeTeam": "Indiana Pacers",
-        "awayTeam": "Los Angeles Clippers",
-        "kickoff": "2026-12-30T00:00:00Z",
+        "homeTeam": "Colorado Avalanche",
+        "awayTeam": "St. Louis Blues",
+        "kickoff": "2026-12-30T02:00:00Z",
         "selection": "Home",
-        "selectionLabel": "Indiana Pacers",
-        "probabilityPercent": 77.4,
-        "fairOdds": 1.2921,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 91,
-        "marginPercent": 4.55
+        "selectionLabel": "Colorado Avalanche",
+        "probabilityPercent": 66.21,
+        "fairOdds": 1.5104,
+        "bestPrice": 1.493,
+        "bestPriceBookmaker": "Kalshi",
+        "bookmakerCount": 19,
+        "marginPercent": 3.57
       }
     ],
     "double": []

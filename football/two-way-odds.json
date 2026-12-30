@@ -1,255 +1,199 @@
 {
   "feedType": "footiq-ai-two-way-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:11:01Z",
+  "generatedAt": "2026-12-30T00:53:55Z",
   "label": "market_consensus_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
   "rows": [
     {
-      "providerEventId": "39e35687e5ff5cfe6c5b7aa57361e370",
-      "lesvonal": null,
-      "sport": "icehockey",
-      "league": "nhl",
-      "homeTeam": "Ottawa Senators",
-      "awayTeam": "Dallas Stars",
-      "kickoff": "2026-12-30T00:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 58.489,
-        "Away": 41.511
-      },
-      "fairOdds": {
-        "Home": 1.7097,
-        "Away": 2.409
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.68,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 786.0
-        },
-        "Away": {
-          "odds": 2.44,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 786.0
-        }
-      },
-      "bookmakerCount": 29,
-      "averageBookmakerOverroundPercent": 3.722,
-      "dataQuality": "adequate",
-      "snapshotAt": "2026-12-29T18:11:02Z",
-      "fixtureId": 304082187974615001,
-      "competition": "NHL"
-    },
-    {
-      "providerEventId": "9873ed561901a7671c16a3ac86716f0d",
-      "lesvonal": null,
-      "sport": "icehockey",
-      "league": "nhl",
-      "homeTeam": "Tampa Bay Lightning",
-      "awayTeam": "Nashville Predators",
-      "kickoff": "2026-12-30T00:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 53.436,
-        "Away": 46.564
-      },
-      "fairOdds": {
-        "Home": 1.8714,
-        "Away": 2.1476
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.923,
-          "bookmaker": "Kalshi",
-          "ageSec": 2922.0
-        },
-        "Away": {
-          "odds": 2.105,
-          "bookmaker": "Fanatics Markets",
-          "ageSec": 2978.0
-        }
-      },
-      "bookmakerCount": 33,
-      "averageBookmakerOverroundPercent": 3.806,
-      "dataQuality": "adequate",
-      "snapshotAt": "2026-12-29T18:11:02Z",
-      "fixtureId": 425613009489148855,
-      "competition": "NHL"
-    },
-    {
-      "providerEventId": "e121c406eb559cc277c5d7bca7309def",
-      "lesvonal": null,
-      "sport": "basketball",
-      "league": "nba",
-      "homeTeam": "Charlotte Hornets",
-      "awayTeam": "Orlando Magic",
-      "kickoff": "2026-12-30T00:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 51.076,
-        "Away": 48.924
-      },
-      "fairOdds": {
-        "Home": 1.9579,
-        "Away": 2.044
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.957,
-          "bookmaker": "Polymarket US",
-          "ageSec": 1139.0
-        },
-        "Away": {
-          "odds": 2.041,
-          "bookmaker": "Kalshi",
-          "ageSec": 592.0
-        }
-      },
-      "bookmakerCount": 84,
-      "averageBookmakerOverroundPercent": 4.505,
-      "dataQuality": "adequate",
-      "snapshotAt": "2026-12-29T18:11:01Z",
-      "fixtureId": 528129378981579442,
-      "competition": "NBA"
-    },
-    {
-      "providerEventId": "350282925bcdcb3623888a7c677cddb6",
-      "lesvonal": null,
-      "sport": "icehockey",
-      "league": "nhl",
-      "homeTeam": "New York Rangers",
-      "awayTeam": "Detroit Red Wings",
-      "kickoff": "2026-12-30T00:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 58.983,
-        "Away": 41.017
-      },
-      "fairOdds": {
-        "Home": 1.6954,
-        "Away": 2.438
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.69,
-          "bookmaker": "Matchbook",
-          "ageSec": 2008.0
-        },
-        "Away": {
-          "odds": 2.439,
-          "bookmaker": "Polymarket",
-          "ageSec": 1416.0
-        }
-      },
-      "bookmakerCount": 20,
-      "averageBookmakerOverroundPercent": 3.774,
-      "dataQuality": "adequate",
-      "snapshotAt": "2026-12-29T18:11:02Z",
-      "fixtureId": 730370008438495622,
-      "competition": "NHL"
-    },
-    {
-      "providerEventId": "46b1e6dd593435eb5c8e16e0311dd5e0",
-      "lesvonal": null,
-      "sport": "basketball",
-      "league": "nba",
-      "homeTeam": "Indiana Pacers",
-      "awayTeam": "Los Angeles Clippers",
-      "kickoff": "2026-12-30T00:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 77.396,
-        "Away": 22.604
-      },
-      "fairOdds": {
-        "Home": 1.2921,
-        "Away": 4.424
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.307,
-          "bookmaker": "Fanatics Markets",
-          "ageSec": 2077.0
-        },
-        "Away": {
-          "odds": 4.329,
-          "bookmaker": "Polymarket US",
-          "ageSec": 171.0
-        }
-      },
-      "bookmakerCount": 91,
-      "averageBookmakerOverroundPercent": 4.555,
-      "dataQuality": "adequate",
-      "snapshotAt": "2026-12-29T18:11:01Z",
-      "fixtureId": 820116617885936717,
-      "competition": "NBA"
-    },
-    {
-      "providerEventId": "e347e1a3cf3557df941e1f343116c009",
-      "lesvonal": null,
-      "sport": "basketball",
-      "league": "nba",
-      "homeTeam": "Atlanta Hawks",
-      "awayTeam": "Chicago Bulls",
-      "kickoff": "2026-12-30T00:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 66.616,
-        "Away": 33.384
-      },
-      "fairOdds": {
-        "Home": 1.5011,
-        "Away": 2.9955
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.51,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 734.0
-        },
-        "Away": {
-          "odds": 2.92,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 734.0
-        }
-      },
-      "bookmakerCount": 87,
-      "averageBookmakerOverroundPercent": 4.524,
-      "dataQuality": "adequate",
-      "snapshotAt": "2026-12-29T18:11:01Z",
-      "fixtureId": 1151189450897400596,
-      "competition": "NBA"
-    },
-    {
       "providerEventId": "467d3593f8f04ef6d28e416a9d90e217",
-      "lesvonal": null,
+      "lesvonal": {
+        "market": "nba_game_winner",
+        "books": [
+          "fortuna_cz",
+          "sport888",
+          "paf",
+          "unibet_eu"
+        ],
+        "oldestSec": 853.0,
+        "newestSec": 671.0,
+        "floor": [
+          0.3356643356643357,
+          0.6578947368421053
+        ]
+      },
       "sport": "basketball",
       "league": "nba",
       "homeTeam": "Memphis Grizzlies",
       "awayTeam": "San Antonio Spurs",
       "kickoff": "2026-12-30T01:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 40.427,
-        "Away": 59.573
+        "Home": 32.581,
+        "Away": 67.419
       },
       "fairOdds": {
-        "Home": 2.4736,
-        "Away": 1.6786
+        "Home": 3.0693,
+        "Away": 1.4833
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 3.1,
+          "bookmaker": "PointsBet (AU)",
+          "ageSec": 2877.0
+        },
+        "Away": {
+          "odds": 1.481,
+          "bookmaker": "Fanatics Markets",
+          "ageSec": 1226.0
+        }
+      },
+      "bookmakerCount": 82,
+      "averageBookmakerOverroundPercent": 4.635,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-30T00:53:55Z",
+      "fixtureId": 357059823572703617,
+      "competition": "NBA"
+    },
+    {
+      "providerEventId": "140027e8cf74577b488fdc8bfc292e46",
+      "lesvonal": null,
+      "sport": "icehockey",
+      "league": "nhl",
+      "homeTeam": "Chicago Blackhawks",
+      "awayTeam": "Vegas Golden Knights",
+      "kickoff": "2026-12-30T01:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 39.527,
+        "Away": 60.473
+      },
+      "fairOdds": {
+        "Home": 2.5299,
+        "Away": 1.6536
       },
       "bestPrices": {
         "Home": {
           "odds": 2.5,
-          "bookmaker": "Kalshi",
-          "ageSec": 272.0
+          "bookmaker": "Polymarket US",
+          "ageSec": 208.0
         },
         "Away": {
-          "odds": 1.664,
-          "bookmaker": "Polymarket US",
-          "ageSec": 3525.0
+          "odds": 1.68,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 92.0
         }
       },
-      "bookmakerCount": 91,
-      "averageBookmakerOverroundPercent": 4.509,
+      "bookmakerCount": 25,
+      "averageBookmakerOverroundPercent": 3.851,
       "dataQuality": "adequate",
-      "snapshotAt": "2026-12-29T18:11:01Z",
-      "fixtureId": 357059823572703617,
-      "competition": "NBA"
+      "snapshotAt": "2026-12-30T00:53:55Z",
+      "fixtureId": 370888882191173612,
+      "competition": "NHL"
+    },
+    {
+      "providerEventId": "3e488ab821f26f65f686547977575855",
+      "lesvonal": null,
+      "sport": "icehockey",
+      "league": "nhl",
+      "homeTeam": "Calgary Flames",
+      "awayTeam": "San Jose Sharks",
+      "kickoff": "2026-12-30T01:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 54.111,
+        "Away": 45.889
+      },
+      "fairOdds": {
+        "Home": 1.8481,
+        "Away": 2.1791
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.818,
+          "bookmaker": "Kalshi",
+          "ageSec": 534.0
+        },
+        "Away": {
+          "odds": 2.24,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 439.0
+        }
+      },
+      "bookmakerCount": 22,
+      "averageBookmakerOverroundPercent": 3.946,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-30T00:53:55Z",
+      "fixtureId": 464872842090502728,
+      "competition": "NHL"
+    },
+    {
+      "providerEventId": "e23db8b8e4672098723141a181801a9e",
+      "lesvonal": null,
+      "sport": "icehockey",
+      "league": "nhl",
+      "homeTeam": "Colorado Avalanche",
+      "awayTeam": "St. Louis Blues",
+      "kickoff": "2026-12-30T02:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 66.21,
+        "Away": 33.79
+      },
+      "fairOdds": {
+        "Home": 1.5104,
+        "Away": 2.9594
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.493,
+          "bookmaker": "Kalshi",
+          "ageSec": 2091.0
+        },
+        "Away": {
+          "odds": 2.96,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 488.0
+        }
+      },
+      "bookmakerCount": 19,
+      "averageBookmakerOverroundPercent": 3.57,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-30T00:53:55Z",
+      "fixtureId": 335349571280497758,
+      "competition": "NHL"
+    },
+    {
+      "providerEventId": "9d607d286b72d206bca459579b2377d5",
+      "lesvonal": null,
+      "sport": "icehockey",
+      "league": "nhl",
+      "homeTeam": "Utah Mammoth",
+      "awayTeam": "New Jersey Devils",
+      "kickoff": "2026-12-30T02:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 52.749,
+        "Away": 47.251
+      },
+      "fairOdds": {
+        "Home": 1.8958,
+        "Away": 2.1163
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.833,
+          "bookmaker": "Caesars Sportsbook",
+          "ageSec": 688.0
+        },
+        "Away": {
+          "odds": 2.174,
+          "bookmaker": "Polymarket US",
+          "ageSec": 398.0
+        }
+      },
+      "bookmakerCount": 33,
+      "averageBookmakerOverroundPercent": 3.897,
+      "dataQuality": "adequate",
+      "snapshotAt": "2026-12-30T00:53:55Z",
+      "fixtureId": 1073423865020162897,
+      "competition": "NHL"
     }
   ]
 }
