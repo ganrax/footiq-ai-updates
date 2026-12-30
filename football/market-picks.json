@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:44:37Z",
+  "generatedAt": "2026-12-30T17:52:23Z",
   "oddsSnapshotAt": "2026-12-30T14:44:37Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -9,11 +9,13 @@
   "profitabilityClaimed": false,
   "sportStatus": {
     "soccer": "selected",
+    "americanfootball": "selected",
     "basketball": "selected",
     "icehockey": "selected"
   },
   "evidence": {
     "soccer": "Own backtest, 12 458 matches, 5 leagues, 2019-2026: 60-70% market favourites won 66%, 70-80% favourites won 75% (well calibrated). Backing favourites consistently still returned about -1% on average because of the bookmaker margin: this is a ranking by likelihood, not a profitable strategy.",
+    "americanfootball": "NFL closing moneylines 2006-2026, 5474 games (docs/CALIBRATION_NFL.md): favourites at 65% or more won 75.6%, at 70% or more 78.8%, at 75% or more 82.0%, within about one percentage point of the market probability. Backing them at the closing line still returned about -1.5% to -1.8% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
     "basketball": "NBA, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 884 games: favourites won within about one percentage point of the market probability in every bin; at 65% or more they won 76.3%, at 70% or more 79.5%, at 75% or more 82.7%. Backing them at the closing line still returned about -4% because of the bookmaker margin: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines; earlier prices are less informed.",
     "icehockey": "NHL, SportsbookReview closing moneylines 2011-2021 (docs/CALIBRATION_TWO_WAY.md), 13 666 games: favourites won close to the market probability in every bin (within 1.4 standard errors); at 65% or more they won 70.3% (14% of games), at 70% or more 75.5% (4% of games). Strong hockey favourites are rare, so the thresholds are lower than in basketball. Backing favourites at the closing line returned about -1%: a ranking by likelihood, not a profitable strategy. Evidence is for closing lines."
   },
@@ -50,6 +52,22 @@
         "maxPicks": 1
       }
     },
+    "americanfootball": {
+      "safe": {
+        "minProbabilityPercent": 75.0,
+        "maxPicks": 3
+      },
+      "top1": {
+        "minProbabilityPercent": 70.0,
+        "minBookmakers": 8,
+        "maxPicks": 1
+      },
+      "double": {
+        "minLegProbabilityPercent": 65.0,
+        "minCombinedProbabilityPercent": 55.0,
+        "maxPicks": 1
+      }
+    },
     "basketball": {
       "safe": {
         "minProbabilityPercent": 75.0,
@@ -83,14 +101,148 @@
       }
     }
   },
-  "candidateCount": 5,
-  "rowCount": 10,
-  "skippedReasons": {
-    "already_started": 5
-  },
+  "candidateCount": 13,
+  "rowCount": 13,
+  "skippedReasons": {},
   "categories": {
-    "safe": [],
-    "top1": [],
-    "double": []
+    "safe": [
+      {
+        "fixtureId": 657655705858604911,
+        "providerEventId": "f6961dffa2ffd8e14ca8ce7ea9f52dfb",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Cincinnati Bengals",
+        "awayTeam": "Baltimore Ravens",
+        "kickoff": "2027-01-01T01:15:00Z",
+        "selection": "Home",
+        "selectionLabel": "Cincinnati Bengals",
+        "probabilityPercent": 83.82,
+        "fairOdds": 1.1931,
+        "bestPrice": 1.192,
+        "bestPriceBookmaker": "DraftKings",
+        "bookmakerCount": 60,
+        "marginPercent": 5.07
+      },
+      {
+        "fixtureId": 724895704663458716,
+        "providerEventId": "a16d240aa1475a5d103a50a913039861",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Chicago Bulls",
+        "awayTeam": "Boston Celtics",
+        "kickoff": "2026-12-31T01:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Boston Celtics",
+        "probabilityPercent": 83.64,
+        "fairOdds": 1.1956,
+        "bestPrice": 1.198,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 72,
+        "marginPercent": 4.48
+      },
+      {
+        "fixtureId": 286769686134676258,
+        "providerEventId": "3d16c05babec65985f737268c0be290f",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Detroit Pistons",
+        "awayTeam": "New Orleans Pelicans",
+        "kickoff": "2026-12-31T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Detroit Pistons",
+        "probabilityPercent": 78.43,
+        "fairOdds": 1.2751,
+        "bestPrice": 1.29,
+        "bestPriceBookmaker": "Fanatics Markets",
+        "bookmakerCount": 86,
+        "marginPercent": 4.39
+      }
+    ],
+    "top1": [
+      {
+        "fixtureId": 657655705858604911,
+        "providerEventId": "f6961dffa2ffd8e14ca8ce7ea9f52dfb",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Cincinnati Bengals",
+        "awayTeam": "Baltimore Ravens",
+        "kickoff": "2027-01-01T01:15:00Z",
+        "selection": "Home",
+        "selectionLabel": "Cincinnati Bengals",
+        "probabilityPercent": 83.82,
+        "fairOdds": 1.1931,
+        "bestPrice": 1.192,
+        "bestPriceBookmaker": "DraftKings",
+        "bookmakerCount": 60,
+        "marginPercent": 5.07
+      },
+      {
+        "fixtureId": 724895704663458716,
+        "providerEventId": "a16d240aa1475a5d103a50a913039861",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Chicago Bulls",
+        "awayTeam": "Boston Celtics",
+        "kickoff": "2026-12-31T01:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Boston Celtics",
+        "probabilityPercent": 83.64,
+        "fairOdds": 1.1956,
+        "bestPrice": 1.198,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 72,
+        "marginPercent": 4.48
+      }
+    ],
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 724895704663458716,
+            "providerEventId": "a16d240aa1475a5d103a50a913039861",
+            "sport": "basketball",
+            "competition": "NBA",
+            "country": null,
+            "homeTeam": "Chicago Bulls",
+            "awayTeam": "Boston Celtics",
+            "kickoff": "2026-12-31T01:00:00Z",
+            "selection": "Away",
+            "selectionLabel": "Boston Celtics",
+            "probabilityPercent": 83.64,
+            "fairOdds": 1.1956,
+            "bestPrice": 1.198,
+            "bestPriceBookmaker": "Polymarket US",
+            "bookmakerCount": 72,
+            "marginPercent": 4.48
+          },
+          {
+            "fixtureId": 286769686134676258,
+            "providerEventId": "3d16c05babec65985f737268c0be290f",
+            "sport": "basketball",
+            "competition": "NBA",
+            "country": null,
+            "homeTeam": "Detroit Pistons",
+            "awayTeam": "New Orleans Pelicans",
+            "kickoff": "2026-12-31T00:00:00Z",
+            "selection": "Home",
+            "selectionLabel": "Detroit Pistons",
+            "probabilityPercent": 78.43,
+            "fairOdds": 1.2751,
+            "bestPrice": 1.29,
+            "bestPriceBookmaker": "Fanatics Markets",
+            "bookmakerCount": 86,
+            "marginPercent": 4.39
+          }
+        ],
+        "combinedProbabilityPercent": 65.6,
+        "combinedBestPrice": 1.55,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
