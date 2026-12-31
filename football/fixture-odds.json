@@ -1,15 +1,15 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:42:13.977712Z",
+  "generatedAt": "2026-12-31T01:59:16.918598Z",
   "fixturesGeneratedAt": "2026-12-30T21:19:39+00:00",
   "fixturesProvider": "DinoMarkets",
-  "oddsSnapshotAt": "2026-12-30T21:42:13+00:00",
-  "oddsGeneratedAt": "2026-12-30T21:42:13+00:00",
+  "oddsSnapshotAt": "2026-12-31T01:59:16+00:00",
+  "oddsGeneratedAt": "2026-12-31T01:59:16+00:00",
   "devigMethod": "shin",
   "fixtureCount": 78,
-  "oddsFixtureCount": 2,
-  "boundCount": 2,
+  "oddsFixtureCount": 1,
+  "boundCount": 1,
   "unmatchedOddsCount": 0,
   "rejectedCount": 0,
   "fixtures": [
@@ -19,85 +19,40 @@
       "awayTeam": "Bolton Wanderers",
       "kickoff": "2027-01-01T15:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 48.882,
-        "Draw": 27.245,
-        "Away": 23.872
+        "Home": 49.098,
+        "Draw": 27.43,
+        "Away": 23.472
       },
       "fairOdds": {
-        "Home": 2.0457,
-        "Draw": 3.6703,
-        "Away": 4.189
+        "Home": 2.0367,
+        "Draw": 3.6457,
+        "Away": 4.2603
       },
       "averageOdds": {
         "Home": 2.02,
         "Draw": 3.6,
-        "Away": 4.1
+        "Away": 4.2
       },
       "bestPrices": {
         "Home": {
           "odds": 2.02,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 80.6
+          "ageSec": 2666.2
         },
         "Draw": {
           "odds": 3.6,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 80.6
+          "ageSec": 2666.2
         },
         "Away": {
-          "odds": 4.1,
+          "odds": 4.2,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 80.6
+          "ageSec": 2666.2
         }
       },
       "bookmakerCount": 2,
       "dataQuality": "limited",
-      "averageBookmakerOverroundPercent": 1.673,
-      "binding": {
-        "reason": "same_provider_fixture_id",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
-      "dataSportsFixtureId": 531389167505064324,
-      "homeTeam": "Leeds United",
-      "awayTeam": "Everton",
-      "kickoff": "2027-01-01T20:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 53.792,
-        "Draw": 25.866,
-        "Away": 20.342
-      },
-      "fairOdds": {
-        "Home": 1.859,
-        "Draw": 3.8661,
-        "Away": 4.9161
-      },
-      "averageOdds": {
-        "Home": 1.795,
-        "Draw": 3.6437,
-        "Away": 4.5844
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.85,
-          "bookmaker": "Bet3000",
-          "ageSec": 1741.6
-        },
-        "Draw": {
-          "odds": 3.75,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1069.6
-        },
-        "Away": {
-          "odds": 5.1,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1069.6
-        }
-      },
-      "bookmakerCount": 16,
-      "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 5.036,
+      "averageBookmakerOverroundPercent": 1.092,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0

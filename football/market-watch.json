@@ -3,33 +3,16 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-30T21:42:13+00:00",
-  "status": "ready",
-  "candidateCount": 1,
-  "eligibleCandidateCount": 1,
+  "generatedAt": "2026-12-31T01:59:16+00:00",
+  "status": "empty",
+  "candidateCount": 0,
+  "eligibleCandidateCount": 0,
   "rawFixtureCount": 5,
-  "consensusFixtureCount": 4,
-  "freshBookmakerGatePassCount": 1,
-  "excludedStaleBookmakerQuoteCount": 335,
+  "consensusFixtureCount": 3,
+  "freshBookmakerGatePassCount": 0,
+  "excludedStaleBookmakerQuoteCount": 354,
   "bookmakerMaxAgeSeconds": 3600,
-  "candidates": [
-    {
-      "fixtureId": 531389167505064324,
-      "providerFixtureId": "f56e976d558bc505822ad8dc2619efbe",
-      "competition": "Premier League",
-      "kickoff": "2027-01-01T20:00:00Z",
-      "homeTeam": "Leeds United",
-      "awayTeam": "Everton",
-      "selection": "Home",
-      "marketProbabilityPercent": 53.792,
-      "averageOdds": 1.795,
-      "marketFairOdds": 1.859,
-      "bookmakerCount": 16,
-      "averageBookmakerOverroundPercent": 5.036,
-      "sourceResponseAgeSeconds": 0.579,
-      "label": "market_consensus_not_prediction"
-    }
-  ],
+  "candidates": [],
   "fixtures": [
     {
       "fixtureId": 216635516428657430,
@@ -43,94 +26,46 @@
       "bookmakerCount": 2,
       "dataQuality": "limited",
       "marketProbabilitiesPercent": {
-        "Home": 48.882,
-        "Draw": 27.245,
-        "Away": 23.872
+        "Home": 49.098,
+        "Draw": 27.43,
+        "Away": 23.472
       },
       "fairOdds": {
-        "Home": 2.0457,
-        "Draw": 3.6703,
-        "Away": 4.189
+        "Home": 2.0367,
+        "Draw": 3.6457,
+        "Away": 4.2603
       },
       "averageOdds": {
         "Home": 2.02,
         "Draw": 3.6,
-        "Away": 4.1
+        "Away": 4.2
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
           "odds": 2.02,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 80.6
+          "ageSec": 2666.2
         },
         "Draw": {
           "odds": 3.6,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 80.6
+          "ageSec": 2666.2
         },
         "Away": {
-          "odds": 4.1,
+          "odds": 4.2,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 80.6
+          "ageSec": 2666.2
         }
       },
-      "averageBookmakerOverroundPercent": 1.673,
-      "sourceResponseAgeSeconds": 0.579,
-      "label": "market_consensus_not_prediction"
-    },
-    {
-      "fixtureId": 531389167505064324,
-      "providerFixtureId": "f56e976d558bc505822ad8dc2619efbe",
-      "competition": "Premier League",
-      "leagueTier": 1,
-      "gender": "male",
-      "kickoff": "2027-01-01T20:00:00Z",
-      "homeTeam": "Leeds United",
-      "awayTeam": "Everton",
-      "bookmakerCount": 16,
-      "dataQuality": "adequate",
-      "marketProbabilitiesPercent": {
-        "Home": 53.792,
-        "Draw": 25.866,
-        "Away": 20.342
-      },
-      "fairOdds": {
-        "Home": 1.859,
-        "Draw": 3.8661,
-        "Away": 4.9161
-      },
-      "averageOdds": {
-        "Home": 1.795,
-        "Draw": 3.6437,
-        "Away": 4.5844
-      },
-      "lesvonal": null,
-      "bestPrices": {
-        "Home": {
-          "odds": 1.85,
-          "bookmaker": "Bet3000",
-          "ageSec": 1741.6
-        },
-        "Draw": {
-          "odds": 3.75,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1069.6
-        },
-        "Away": {
-          "odds": 5.1,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1069.6
-        }
-      },
-      "averageBookmakerOverroundPercent": 5.036,
-      "sourceResponseAgeSeconds": 0.579,
+      "averageBookmakerOverroundPercent": 1.092,
+      "sourceResponseAgeSeconds": 0.182,
       "label": "market_consensus_not_prediction"
     }
   ],
-  "fixtureCount": 2,
+  "fixtureCount": 1,
   "devigMethod": "shin",
-  "oddsSnapshotAt": "2026-12-30T21:42:13+00:00",
+  "oddsSnapshotAt": "2026-12-31T01:59:16+00:00",
   "predictionBasis": "bookmaker_market_consensus_only",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
