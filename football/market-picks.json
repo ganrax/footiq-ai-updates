@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T01:59:16Z",
-  "oddsSnapshotAt": "2026-12-31T00:33:30Z",
+  "generatedAt": "2026-12-31T14:56:58Z",
+  "oddsSnapshotAt": "2026-12-31T14:56:57Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,89 +101,16 @@
       }
     }
   },
-  "candidateCount": 6,
-  "rowCount": 8,
+  "candidateCount": 2,
+  "rowCount": 10,
   "skippedReasons": {
     "too_few_bookmakers": 1,
-    "already_started": 1
+    "already_started": 4,
+    "odds_snapshot_too_old": 3
   },
   "categories": {
-    "safe": [
-      {
-        "fixtureId": 657655705858604911,
-        "providerEventId": "f6961dffa2ffd8e14ca8ce7ea9f52dfb",
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Cincinnati Bengals",
-        "awayTeam": "Baltimore Ravens",
-        "kickoff": "2027-01-01T01:15:00Z",
-        "selection": "Home",
-        "selectionLabel": "Cincinnati Bengals",
-        "probabilityPercent": 84.99,
-        "fairOdds": 1.1767,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 62,
-        "marginPercent": 4.95
-      },
-      {
-        "fixtureId": 1135941010596824335,
-        "providerEventId": "2e5cf09729fe5dc53840828bb6a2dc52",
-        "sport": "icehockey",
-        "competition": "NHL",
-        "country": null,
-        "homeTeam": "Detroit Red Wings",
-        "awayTeam": "Carolina Hurricanes",
-        "kickoff": "2026-12-31T19:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "Carolina Hurricanes",
-        "probabilityPercent": 70.81,
-        "fairOdds": 1.4123,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 21,
-        "marginPercent": 4.3
-      }
-    ],
-    "top1": [
-      {
-        "fixtureId": 657655705858604911,
-        "providerEventId": "f6961dffa2ffd8e14ca8ce7ea9f52dfb",
-        "sport": "americanfootball",
-        "competition": "NFL",
-        "country": null,
-        "homeTeam": "Cincinnati Bengals",
-        "awayTeam": "Baltimore Ravens",
-        "kickoff": "2027-01-01T01:15:00Z",
-        "selection": "Home",
-        "selectionLabel": "Cincinnati Bengals",
-        "probabilityPercent": 84.99,
-        "fairOdds": 1.1767,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 62,
-        "marginPercent": 4.95
-      },
-      {
-        "fixtureId": 1135941010596824335,
-        "providerEventId": "2e5cf09729fe5dc53840828bb6a2dc52",
-        "sport": "icehockey",
-        "competition": "NHL",
-        "country": null,
-        "homeTeam": "Detroit Red Wings",
-        "awayTeam": "Carolina Hurricanes",
-        "kickoff": "2026-12-31T19:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "Carolina Hurricanes",
-        "probabilityPercent": 70.81,
-        "fairOdds": 1.4123,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 21,
-        "marginPercent": 4.3
-      }
-    ],
+    "safe": [],
+    "top1": [],
     "double": []
   }
 }
