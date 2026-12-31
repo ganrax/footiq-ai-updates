@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:42:14Z",
-  "oddsSnapshotAt": "2026-12-30T17:52:22Z",
+  "generatedAt": "2026-12-31T00:33:32Z",
+  "oddsSnapshotAt": "2026-12-30T21:42:13Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -102,10 +102,9 @@
     }
   },
   "candidateCount": 8,
-  "rowCount": 10,
+  "rowCount": 9,
   "skippedReasons": {
-    "too_few_bookmakers": 1,
-    "already_started": 1
+    "too_few_bookmakers": 1
   },
   "categories": {
     "safe": [
@@ -120,12 +119,12 @@
         "kickoff": "2027-01-01T01:15:00Z",
         "selection": "Home",
         "selectionLabel": "Cincinnati Bengals",
-        "probabilityPercent": 83.82,
-        "fairOdds": 1.1931,
-        "bestPrice": null,
-        "bestPriceBookmaker": "DraftKings",
-        "bookmakerCount": 60,
-        "marginPercent": 5.07
+        "probabilityPercent": 84.99,
+        "fairOdds": 1.1767,
+        "bestPrice": 1.195,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 62,
+        "marginPercent": 4.95
       },
       {
         "fixtureId": 724895704663458716,
@@ -138,30 +137,30 @@
         "kickoff": "2026-12-31T01:00:00Z",
         "selection": "Away",
         "selectionLabel": "Boston Celtics",
-        "probabilityPercent": 83.64,
-        "fairOdds": 1.1956,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 72,
-        "marginPercent": 4.48
+        "probabilityPercent": 83.55,
+        "fairOdds": 1.197,
+        "bestPrice": 1.19,
+        "bestPriceBookmaker": "ATG",
+        "bookmakerCount": 81,
+        "marginPercent": 4.52
       },
       {
-        "fixtureId": 286769686134676258,
-        "providerEventId": "3d16c05babec65985f737268c0be290f",
-        "sport": "basketball",
-        "competition": "NBA",
+        "fixtureId": 1135941010596824335,
+        "providerEventId": "2e5cf09729fe5dc53840828bb6a2dc52",
+        "sport": "icehockey",
+        "competition": "NHL",
         "country": null,
-        "homeTeam": "Detroit Pistons",
-        "awayTeam": "New Orleans Pelicans",
-        "kickoff": "2026-12-31T00:00:00Z",
-        "selection": "Home",
-        "selectionLabel": "Detroit Pistons",
-        "probabilityPercent": 78.43,
-        "fairOdds": 1.2751,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Fanatics Markets",
-        "bookmakerCount": 86,
-        "marginPercent": 4.39
+        "homeTeam": "Detroit Red Wings",
+        "awayTeam": "Carolina Hurricanes",
+        "kickoff": "2026-12-31T19:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Carolina Hurricanes",
+        "probabilityPercent": 70.81,
+        "fairOdds": 1.4123,
+        "bestPrice": 1.38,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 21,
+        "marginPercent": 4.3
       }
     ],
     "top1": [
@@ -176,12 +175,12 @@
         "kickoff": "2027-01-01T01:15:00Z",
         "selection": "Home",
         "selectionLabel": "Cincinnati Bengals",
-        "probabilityPercent": 83.82,
-        "fairOdds": 1.1931,
-        "bestPrice": null,
-        "bestPriceBookmaker": "DraftKings",
-        "bookmakerCount": 60,
-        "marginPercent": 5.07
+        "probabilityPercent": 84.99,
+        "fairOdds": 1.1767,
+        "bestPrice": 1.195,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 62,
+        "marginPercent": 4.95
       },
       {
         "fixtureId": 724895704663458716,
@@ -194,12 +193,30 @@
         "kickoff": "2026-12-31T01:00:00Z",
         "selection": "Away",
         "selectionLabel": "Boston Celtics",
-        "probabilityPercent": 83.64,
-        "fairOdds": 1.1956,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 72,
-        "marginPercent": 4.48
+        "probabilityPercent": 83.55,
+        "fairOdds": 1.197,
+        "bestPrice": 1.19,
+        "bestPriceBookmaker": "ATG",
+        "bookmakerCount": 81,
+        "marginPercent": 4.52
+      },
+      {
+        "fixtureId": 1135941010596824335,
+        "providerEventId": "2e5cf09729fe5dc53840828bb6a2dc52",
+        "sport": "icehockey",
+        "competition": "NHL",
+        "country": null,
+        "homeTeam": "Detroit Red Wings",
+        "awayTeam": "Carolina Hurricanes",
+        "kickoff": "2026-12-31T19:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Carolina Hurricanes",
+        "probabilityPercent": 70.81,
+        "fairOdds": 1.4123,
+        "bestPrice": 1.38,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 21,
+        "marginPercent": 4.3
       }
     ],
     "double": [
@@ -216,34 +233,34 @@
             "kickoff": "2026-12-31T01:00:00Z",
             "selection": "Away",
             "selectionLabel": "Boston Celtics",
-            "probabilityPercent": 83.64,
-            "fairOdds": 1.1956,
-            "bestPrice": null,
-            "bestPriceBookmaker": "Polymarket US",
-            "bookmakerCount": 72,
-            "marginPercent": 4.48
+            "probabilityPercent": 83.55,
+            "fairOdds": 1.197,
+            "bestPrice": 1.19,
+            "bestPriceBookmaker": "ATG",
+            "bookmakerCount": 81,
+            "marginPercent": 4.52
           },
           {
-            "fixtureId": 286769686134676258,
-            "providerEventId": "3d16c05babec65985f737268c0be290f",
+            "fixtureId": 1104894554156404836,
+            "providerEventId": "1b3d8311e988dc752751aeadbfd21f09",
             "sport": "basketball",
             "competition": "NBA",
             "country": null,
-            "homeTeam": "Detroit Pistons",
-            "awayTeam": "New Orleans Pelicans",
-            "kickoff": "2026-12-31T00:00:00Z",
-            "selection": "Home",
-            "selectionLabel": "Detroit Pistons",
-            "probabilityPercent": 78.43,
-            "fairOdds": 1.2751,
-            "bestPrice": null,
-            "bestPriceBookmaker": "Fanatics Markets",
+            "homeTeam": "Utah Jazz",
+            "awayTeam": "New York Knicks",
+            "kickoff": "2026-12-31T02:00:00Z",
+            "selection": "Away",
+            "selectionLabel": "New York Knicks",
+            "probabilityPercent": 67.12,
+            "fairOdds": 1.4899,
+            "bestPrice": 1.5,
+            "bestPriceBookmaker": "MaxBet",
             "bookmakerCount": 86,
-            "marginPercent": 4.39
+            "marginPercent": 4.54
           }
         ],
-        "combinedProbabilityPercent": 65.6,
-        "combinedBestPrice": null,
+        "combinedProbabilityPercent": 56.08,
+        "combinedBestPrice": 1.78,
         "independenceAssumed": true
       }
     ]
