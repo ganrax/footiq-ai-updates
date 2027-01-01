@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T15:26:04Z",
+  "generatedAt": "2027-01-01T18:22:51Z",
   "oddsSnapshotAt": "2027-01-01T15:26:04Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -101,11 +101,9 @@
       }
     }
   },
-  "candidateCount": 5,
-  "rowCount": 12,
-  "skippedReasons": {
-    "already_started": 7
-  },
+  "candidateCount": 16,
+  "rowCount": 16,
+  "skippedReasons": {},
   "categories": {
     "safe": [
       {
@@ -121,10 +119,100 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 84.58,
         "fairOdds": 1.1823,
-        "bestPrice": 1.17,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 20,
         "marginPercent": 3.54
+      },
+      {
+        "fixtureId": 870389016936934300,
+        "providerEventId": "2833f1c90a141b314fabd9c6ffab3003",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Miami Dolphins",
+        "awayTeam": "Buffalo Bills",
+        "kickoff": "2027-01-03T18:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Buffalo Bills",
+        "probabilityPercent": 89.91,
+        "fairOdds": 1.1123,
+        "bestPrice": 1.1,
+        "bestPriceBookmaker": "ATG",
+        "bookmakerCount": 45,
+        "marginPercent": 4.7
+      },
+      {
+        "fixtureId": 980042797066530119,
+        "providerEventId": "7670a93fa3081c5bf3ee199db5a01fe9",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Los Angeles Chargers",
+        "awayTeam": "Kansas City Chiefs",
+        "kickoff": "2027-01-03T01:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Kansas City Chiefs",
+        "probabilityPercent": 76.74,
+        "fairOdds": 1.3031,
+        "bestPrice": 1.28,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 46,
+        "marginPercent": 4.68
+      },
+      {
+        "fixtureId": 755453729948002589,
+        "providerEventId": "5fe172d6178c353d10dc0e06a5b168bc",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Milwaukee Bucks",
+        "awayTeam": "Philadelphia 76ers",
+        "kickoff": "2027-01-02T01:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Philadelphia 76ers",
+        "probabilityPercent": 85.73,
+        "fairOdds": 1.1664,
+        "bestPrice": 1.166,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 88,
+        "marginPercent": 4.45
+      },
+      {
+        "fixtureId": 539959703353960537,
+        "providerEventId": "b2d9b14fe5c7e8a47d115ef95ca64183",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Washington Wizards",
+        "awayTeam": "San Antonio Spurs",
+        "kickoff": "2027-01-01T22:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "San Antonio Spurs",
+        "probabilityPercent": 83.61,
+        "fairOdds": 1.196,
+        "bestPrice": 1.21,
+        "bestPriceBookmaker": "Bet Right",
+        "bookmakerCount": 88,
+        "marginPercent": 4.68
+      },
+      {
+        "fixtureId": 621944512264234010,
+        "providerEventId": "12abc37c86aee5a3ce8c2583b69253c8",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Toronto Raptors",
+        "awayTeam": "Los Angeles Clippers",
+        "kickoff": "2027-01-02T00:30:00Z",
+        "selection": "Home",
+        "selectionLabel": "Toronto Raptors",
+        "probabilityPercent": 77.86,
+        "fairOdds": 1.2844,
+        "bestPrice": 1.28,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 88,
+        "marginPercent": 4.63
       }
     ],
     "top1": [
@@ -141,12 +229,135 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 84.58,
         "fairOdds": 1.1823,
-        "bestPrice": 1.17,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 20,
         "marginPercent": 3.54
+      },
+      {
+        "fixtureId": 870389016936934300,
+        "providerEventId": "2833f1c90a141b314fabd9c6ffab3003",
+        "sport": "americanfootball",
+        "competition": "NFL",
+        "country": null,
+        "homeTeam": "Miami Dolphins",
+        "awayTeam": "Buffalo Bills",
+        "kickoff": "2027-01-03T18:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Buffalo Bills",
+        "probabilityPercent": 89.91,
+        "fairOdds": 1.1123,
+        "bestPrice": 1.1,
+        "bestPriceBookmaker": "ATG",
+        "bookmakerCount": 45,
+        "marginPercent": 4.7
+      },
+      {
+        "fixtureId": 755453729948002589,
+        "providerEventId": "5fe172d6178c353d10dc0e06a5b168bc",
+        "sport": "basketball",
+        "competition": "NBA",
+        "country": null,
+        "homeTeam": "Milwaukee Bucks",
+        "awayTeam": "Philadelphia 76ers",
+        "kickoff": "2027-01-02T01:00:00Z",
+        "selection": "Away",
+        "selectionLabel": "Philadelphia 76ers",
+        "probabilityPercent": 85.73,
+        "fairOdds": 1.1664,
+        "bestPrice": 1.166,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 88,
+        "marginPercent": 4.45
       }
     ],
-    "double": []
+    "double": [
+      {
+        "legs": [
+          {
+            "fixtureId": 870389016936934300,
+            "providerEventId": "2833f1c90a141b314fabd9c6ffab3003",
+            "sport": "americanfootball",
+            "competition": "NFL",
+            "country": null,
+            "homeTeam": "Miami Dolphins",
+            "awayTeam": "Buffalo Bills",
+            "kickoff": "2027-01-03T18:00:00Z",
+            "selection": "Away",
+            "selectionLabel": "Buffalo Bills",
+            "probabilityPercent": 89.91,
+            "fairOdds": 1.1123,
+            "bestPrice": 1.1,
+            "bestPriceBookmaker": "ATG",
+            "bookmakerCount": 45,
+            "marginPercent": 4.7
+          },
+          {
+            "fixtureId": 980042797066530119,
+            "providerEventId": "7670a93fa3081c5bf3ee199db5a01fe9",
+            "sport": "americanfootball",
+            "competition": "NFL",
+            "country": null,
+            "homeTeam": "Los Angeles Chargers",
+            "awayTeam": "Kansas City Chiefs",
+            "kickoff": "2027-01-03T01:00:00Z",
+            "selection": "Away",
+            "selectionLabel": "Kansas City Chiefs",
+            "probabilityPercent": 76.74,
+            "fairOdds": 1.3031,
+            "bestPrice": 1.28,
+            "bestPriceBookmaker": "Betfair Exchange",
+            "bookmakerCount": 46,
+            "marginPercent": 4.68
+          }
+        ],
+        "combinedProbabilityPercent": 69.0,
+        "combinedBestPrice": 1.41,
+        "independenceAssumed": true
+      },
+      {
+        "legs": [
+          {
+            "fixtureId": 755453729948002589,
+            "providerEventId": "5fe172d6178c353d10dc0e06a5b168bc",
+            "sport": "basketball",
+            "competition": "NBA",
+            "country": null,
+            "homeTeam": "Milwaukee Bucks",
+            "awayTeam": "Philadelphia 76ers",
+            "kickoff": "2027-01-02T01:00:00Z",
+            "selection": "Away",
+            "selectionLabel": "Philadelphia 76ers",
+            "probabilityPercent": 85.73,
+            "fairOdds": 1.1664,
+            "bestPrice": 1.166,
+            "bestPriceBookmaker": "Polymarket US",
+            "bookmakerCount": 88,
+            "marginPercent": 4.45
+          },
+          {
+            "fixtureId": 539959703353960537,
+            "providerEventId": "b2d9b14fe5c7e8a47d115ef95ca64183",
+            "sport": "basketball",
+            "competition": "NBA",
+            "country": null,
+            "homeTeam": "Washington Wizards",
+            "awayTeam": "San Antonio Spurs",
+            "kickoff": "2027-01-01T22:00:00Z",
+            "selection": "Away",
+            "selectionLabel": "San Antonio Spurs",
+            "probabilityPercent": 83.61,
+            "fairOdds": 1.196,
+            "bestPrice": 1.21,
+            "bestPriceBookmaker": "Bet Right",
+            "bookmakerCount": 88,
+            "marginPercent": 4.68
+          }
+        ],
+        "combinedProbabilityPercent": 71.68,
+        "combinedBestPrice": 1.41,
+        "independenceAssumed": true
+      }
+    ]
   }
 }
