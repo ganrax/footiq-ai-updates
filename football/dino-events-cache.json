@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "leagues": {
   "epl": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "1619d67be38a72389ed8c8e63a1cf0b3",
@@ -658,8 +658,8 @@
    ]
   },
   "efl_champ": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "25f5bd8ac79f1c0058dc0789e13f2e1a",
@@ -1431,8 +1431,8 @@
    ]
   },
   "england_league1": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "48d13a5580db65dc6db1229a573899ea",
@@ -2256,8 +2256,8 @@
    ]
   },
   "england_league2": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "bd8647751afcf7f7b717770ed9d25ec6",
@@ -3055,8 +3055,8 @@
    ]
   },
   "spl": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "2f0d4b0c3a364ba95bb05ad6d05698be",
@@ -3425,8 +3425,8 @@
    ]
   },
   "scotland_championship": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "25a18984668a3071c30ce92867febd28",
@@ -3704,8 +3704,8 @@
    ]
   },
   "spain_la_liga": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "f08f37f8e6667d678716d1d0e63a1b6f",
@@ -4057,12 +4057,25 @@
      "homeTeam": "Malaga",
      "awayTeam": "Elche",
      "country": "Spain"
+    },
+    {
+     "providerFixtureId": "ad136f8dfc518acacb463c0a43b386b5",
+     "fixtureId": 283791313030279702,
+     "competition": "La Liga",
+     "league": "spain_la_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2027-01-03T20:00:00Z",
+     "homeTeam": "Celta Vigo",
+     "awayTeam": "Deportivo La Coruna",
+     "country": "Spain"
     }
    ]
   },
   "spain_segunda_division": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "cfa6d18f51bbdc1ce4b562f8de6ce4c1",
@@ -4388,12 +4401,25 @@
      "homeTeam": "Las Palmas",
      "awayTeam": "Tenerife",
      "country": "Spain"
+    },
+    {
+     "providerFixtureId": "7b134596b4d7b32dd7f4f44a709ae9a4",
+     "fixtureId": 331607959941675336,
+     "competition": "La Liga 2",
+     "league": "spain_segunda_division",
+     "leagueTier": 2,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2027-01-03T20:00:00Z",
+     "homeTeam": "Mallorca",
+     "awayTeam": "Sporting Gijon",
+     "country": "Spain"
     }
    ]
   },
   "germany_bundesliga": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "08d067d0fec397763ec0b4c5bf9e682a",
@@ -4554,8 +4580,8 @@
    ]
   },
   "germany_bundesliga2": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "1cf68c6f1754b6da8f1e34fa932c2360",
@@ -4716,8 +4742,8 @@
    ]
   },
   "italy_serie_a": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "2b56351c7b8aaed70bc00aca1e3b5c8e",
@@ -5043,12 +5069,25 @@
      "homeTeam": "Parma",
      "awayTeam": "Napoli",
      "country": "Italy"
+    },
+    {
+     "providerFixtureId": "db6e5e5c3537975f6906624f838ce41b",
+     "fixtureId": 1018981400112362565,
+     "competition": "Serie A",
+     "league": "italy_serie_a",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2027-01-03T19:45:00Z",
+     "homeTeam": "Bologna",
+     "awayTeam": "Juventus",
+     "country": "Italy"
     }
    ]
   },
   "italy_serie_b": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "1388a848074d169d88a46ae87df133e6",
@@ -5378,8 +5417,8 @@
    ]
   },
   "france_ligue_one": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "9384954a2c7a5ea2537029baaa360dd1",
@@ -5523,12 +5562,25 @@
      "homeTeam": "Lille",
      "awayTeam": "Strasbourg",
      "country": "France"
+    },
+    {
+     "providerFixtureId": "178f218fbd65873897dfa7c6c3bfb876",
+     "fixtureId": 1024058487783883932,
+     "competition": "Ligue 1",
+     "league": "france_ligue_one",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2027-01-03T19:45:00Z",
+     "homeTeam": "Lens",
+     "awayTeam": "Paris Saint-Germain",
+     "country": "France"
     }
    ]
   },
   "france_ligue_two": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "0a22e921a68720206ce37c86c291a23a",
@@ -5624,8 +5676,8 @@
    ]
   },
   "netherlands_eredivisie": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "c9d2781d00977e80d32c00fd88181ba2",
@@ -5812,8 +5864,8 @@
    ]
   },
   "netherlands_eerste_divisie": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "0c6ad286355ad21fab3b673e9060150e",
@@ -5974,8 +6026,8 @@
    ]
   },
   "portugal_primeira_liga": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "77c1ec6c2e7ab842ad8653884f12e56d",
@@ -6275,12 +6327,25 @@
      "homeTeam": "Moreirense",
      "awayTeam": "Académico de Viseu",
      "country": "Portugal"
+    },
+    {
+     "providerFixtureId": "42d7190610acac2f057cbbfcb7890a2b",
+     "fixtureId": 804855826162763485,
+     "competition": "Primeira Liga",
+     "league": "portugal_primeira_liga",
+     "leagueTier": 1,
+     "gender": "male",
+     "competitionType": "domestic",
+     "kickoff": "2027-01-03T20:30:00Z",
+     "homeTeam": "Vitória Guimarães",
+     "awayTeam": "Rio Ave",
+     "country": "Portugal"
     }
    ]
   },
   "portugal_liga_2": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "2656a4d8c9c50a273cffb1299edcfc24",
@@ -6597,8 +6662,8 @@
    ]
   },
   "belgium_first_div": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "e0388bb409941fe19714df6f666a2412",
@@ -6889,8 +6954,8 @@
    ]
   },
   "belgium_challenger_pro_league": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "8595e640f1cce7f0b885dffa41eeb26f",
@@ -7025,8 +7090,8 @@
    ]
   },
   "turkey_super_league": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "af1c98868aa27b5ae10bf9c552768306",
@@ -7174,8 +7239,8 @@
    ]
   },
   "turkey_1_lig": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "260f76f1c1d53a2b688fc87b8c29d670",
@@ -7362,8 +7427,8 @@
    ]
   },
   "greece_super_league": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "7c532309f308941a3f5a0c6b19ca95e1",
@@ -7498,18 +7563,18 @@
    ]
   },
   "austria_bundesliga": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": []
   },
   "austria_2_liga": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": []
   },
   "switzerland_superleague": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "379e61a91431bd41284a2a4306732fda",
@@ -7592,8 +7657,8 @@
    ]
   },
   "switzerland_challenge_league": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "08c823edefa123173a909c744bf03f7b",
@@ -7663,8 +7728,8 @@
    ]
   },
   "norway_eliteserien": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "d9cb5b19bc18a1b7e52cbbe204cc6ba5",
@@ -7682,8 +7747,8 @@
    ]
   },
   "poland_ekstraklasa": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "011486379f161645f79e281718fe2a9e",
@@ -7727,8 +7792,8 @@
    ]
   },
   "poland_i_liga": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "0a2cf9aef220b342b110cf7f64668809",
@@ -7746,8 +7811,8 @@
    ]
   },
   "czech_first_league": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "733b5df44b46425cda1b6e68270e05e5",
@@ -7765,8 +7830,8 @@
    ]
   },
   "hungary_nb_i": {
-   "checkedAt": "2026-12-31T18:42:12+00:00",
-   "coveredUntil": "2027-01-03T18:42:12+00:00",
+   "checkedAt": "2027-01-01T00:30:14+00:00",
+   "coveredUntil": "2027-01-04T00:30:14+00:00",
    "events": [
     {
      "providerFixtureId": "68c923fcf37a94377380ea92adc6fca6",
