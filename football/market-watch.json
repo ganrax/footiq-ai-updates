@@ -3,14 +3,14 @@
   "schemaVersion": 1,
   "provider": "FootIQ-AI",
   "oddsProvider": "DinoMarkets",
-  "generatedAt": "2026-12-31T21:35:17+00:00",
+  "generatedAt": "2027-01-01T15:26:03+00:00",
   "status": "ready",
-  "candidateCount": 1,
-  "eligibleCandidateCount": 1,
+  "candidateCount": 5,
+  "eligibleCandidateCount": 5,
   "rawFixtureCount": 5,
-  "consensusFixtureCount": 4,
-  "freshBookmakerGatePassCount": 1,
-  "excludedStaleBookmakerQuoteCount": 350,
+  "consensusFixtureCount": 5,
+  "freshBookmakerGatePassCount": 5,
+  "excludedStaleBookmakerQuoteCount": 229,
   "bookmakerMaxAgeSeconds": 3600,
   "candidates": [
     {
@@ -21,11 +21,75 @@
       "homeTeam": "Arsenal",
       "awayTeam": "Ipswich Town",
       "selection": "Home",
-      "marketProbabilityPercent": 83.335,
-      "averageOdds": 1.1637,
-      "marketFairOdds": 1.2,
-      "bookmakerCount": 8,
-      "averageBookmakerOverroundPercent": 5.695,
+      "marketProbabilityPercent": 84.584,
+      "averageOdds": 1.16,
+      "marketFairOdds": 1.1823,
+      "bookmakerCount": 20,
+      "averageBookmakerOverroundPercent": 3.544,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 351873111471135042,
+      "providerFixtureId": "f7712474f148de50a178a0f45553d912",
+      "competition": "Premier League",
+      "kickoff": "2027-01-02T12:30:00Z",
+      "homeTeam": "Brighton and Hove Albion",
+      "awayTeam": "Manchester United",
+      "selection": "Home",
+      "marketProbabilityPercent": 54.315,
+      "averageOdds": 1.7904,
+      "marketFairOdds": 1.8411,
+      "bookmakerCount": 25,
+      "averageBookmakerOverroundPercent": 4.032,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 531389167505064324,
+      "providerFixtureId": "f56e976d558bc505822ad8dc2619efbe",
+      "competition": "Premier League",
+      "kickoff": "2027-01-01T20:00:00Z",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Everton",
+      "selection": "Home",
+      "marketProbabilityPercent": 52.992,
+      "averageOdds": 1.832,
+      "marketFairOdds": 1.8871,
+      "bookmakerCount": 29,
+      "averageBookmakerOverroundPercent": 4.218,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 686160008287307943,
+      "providerFixtureId": "9b6c81c4716c7134293f11677ada7f06",
+      "competition": "Premier League",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Fulham",
+      "selection": "Home",
+      "marketProbabilityPercent": 52.027,
+      "averageOdds": 1.8603,
+      "marketFairOdds": 1.9221,
+      "bookmakerCount": 30,
+      "averageBookmakerOverroundPercent": 4.601,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 179608692360637537,
+      "providerFixtureId": "aa9a79f4241b6c7df27c43b70468a2bf",
+      "competition": "Premier League",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Hull City",
+      "selection": "Home",
+      "marketProbabilityPercent": 47.334,
+      "averageOdds": 2.0387,
+      "marketFairOdds": 2.1126,
+      "bookmakerCount": 16,
+      "averageBookmakerOverroundPercent": 4.697,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
@@ -40,42 +104,168 @@
       "kickoff": "2027-01-01T20:00:00Z",
       "homeTeam": "Leeds United",
       "awayTeam": "Everton",
-      "bookmakerCount": 2,
-      "dataQuality": "limited",
+      "bookmakerCount": 29,
+      "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 53.48,
-        "Draw": 26.385,
-        "Away": 20.135
+        "Home": 52.992,
+        "Draw": 26.838,
+        "Away": 20.17
       },
       "fairOdds": {
-        "Home": 1.8699,
-        "Draw": 3.79,
-        "Away": 4.9665
+        "Home": 1.8871,
+        "Draw": 3.726,
+        "Away": 4.9578
       },
       "averageOdds": {
-        "Home": 1.81,
-        "Draw": 3.59,
-        "Away": 4.645
+        "Home": 1.832,
+        "Draw": 3.5503,
+        "Away": 4.6745
+      },
+      "lesvonal": {
+        "market": "regular_time_1x2",
+        "books": [
+          "sport888",
+          "fortuna_cz",
+          "tonybet",
+          "winamax_fr"
+        ],
+        "oldestSec": 154.0,
+        "newestSec": 61.0,
+        "floor": [
+          0.5115297174407275,
+          0.26621160409556316,
+          0.2012657414546389
+        ]
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.9,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 222.0
+        },
+        "Draw": {
+          "odds": 3.65,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 222.0
+        },
+        "Away": {
+          "odds": 4.9,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 222.0
+        }
+      },
+      "averageBookmakerOverroundPercent": 4.218,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 351873111471135042,
+      "providerFixtureId": "f7712474f148de50a178a0f45553d912",
+      "competition": "Premier League",
+      "leagueTier": 1,
+      "gender": "male",
+      "kickoff": "2027-01-02T12:30:00Z",
+      "homeTeam": "Brighton and Hove Albion",
+      "awayTeam": "Manchester United",
+      "bookmakerCount": 25,
+      "dataQuality": "adequate",
+      "marketProbabilitiesPercent": {
+        "Home": 54.315,
+        "Draw": 22.623,
+        "Away": 23.062
+      },
+      "fairOdds": {
+        "Home": 1.8411,
+        "Draw": 4.4203,
+        "Away": 4.3362
+      },
+      "averageOdds": {
+        "Home": 1.7904,
+        "Draw": 4.194,
+        "Away": 4.118
+      },
+      "lesvonal": {
+        "market": "regular_time_1x2",
+        "books": [
+          "tonybet",
+          "paf",
+          "unibet_eu",
+          "sport888"
+        ],
+        "oldestSec": 1638.0,
+        "newestSec": 1446.0,
+        "floor": [
+          0.5219861904919224,
+          0.2267186125424155,
+          0.2322483347995476
+        ]
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.87,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2018.0
+        },
+        "Draw": {
+          "odds": 4.35,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1580.0
+        },
+        "Away": {
+          "odds": 4.25,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1580.0
+        }
+      },
+      "averageBookmakerOverroundPercent": 4.032,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 179608692360637537,
+      "providerFixtureId": "aa9a79f4241b6c7df27c43b70468a2bf",
+      "competition": "Premier League",
+      "leagueTier": 1,
+      "gender": "male",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Hull City",
+      "bookmakerCount": 16,
+      "dataQuality": "adequate",
+      "marketProbabilitiesPercent": {
+        "Home": 47.334,
+        "Draw": 29.101,
+        "Away": 23.565
+      },
+      "fairOdds": {
+        "Home": 2.1126,
+        "Draw": 3.4363,
+        "Away": 4.2437
+      },
+      "averageOdds": {
+        "Home": 2.0387,
+        "Draw": 3.2669,
+        "Away": 4.0
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 1.84,
-          "bookmaker": "Pinnacle",
-          "ageSec": 446.0
+          "odds": 2.1,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 140.0
         },
         "Draw": {
-          "odds": 3.62,
-          "bookmaker": "Pinnacle",
-          "ageSec": 446.0
+          "odds": 3.35,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 140.0
         },
         "Away": {
-          "odds": 4.69,
-          "bookmaker": "Pinnacle",
-          "ageSec": 446.0
+          "odds": 4.2,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 140.0
         }
       },
-      "averageBookmakerOverroundPercent": 4.651,
+      "averageBookmakerOverroundPercent": 4.697,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     },
@@ -88,49 +278,112 @@
       "kickoff": "2027-01-02T15:00:00Z",
       "homeTeam": "Arsenal",
       "awayTeam": "Ipswich Town",
-      "bookmakerCount": 8,
+      "bookmakerCount": 20,
       "dataQuality": "adequate",
       "marketProbabilitiesPercent": {
-        "Home": 83.335,
-        "Draw": 11.055,
-        "Away": 5.61
+        "Home": 84.584,
+        "Draw": 10.8,
+        "Away": 4.616
       },
       "fairOdds": {
-        "Home": 1.2,
-        "Draw": 9.0458,
-        "Away": 17.8238
+        "Home": 1.1823,
+        "Draw": 9.259,
+        "Away": 21.6634
       },
       "averageOdds": {
-        "Home": 1.1637,
-        "Draw": 7.9125,
-        "Away": 14.225
+        "Home": 1.16,
+        "Draw": 8.495,
+        "Away": 18.325
       },
       "lesvonal": null,
       "bestPrices": {
         "Home": {
-          "odds": 1.18,
-          "bookmaker": "Veikkaus",
-          "ageSec": 2340.0
+          "odds": 1.17,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2755.0
         },
         "Draw": {
-          "odds": 8.9,
+          "odds": 9.6,
           "bookmaker": "Fortuna Slovakia",
-          "ageSec": 2546.0
+          "ageSec": 1371.0
         },
         "Away": {
-          "odds": 17.5,
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 2546.0
+          "odds": 22.0,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 2755.0
         }
       },
-      "averageBookmakerOverroundPercent": 5.695,
+      "averageBookmakerOverroundPercent": 3.544,
+      "sourceResponseAgeSeconds": 0.0,
+      "label": "market_consensus_not_prediction"
+    },
+    {
+      "fixtureId": 686160008287307943,
+      "providerFixtureId": "9b6c81c4716c7134293f11677ada7f06",
+      "competition": "Premier League",
+      "leagueTier": 1,
+      "gender": "male",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Fulham",
+      "bookmakerCount": 30,
+      "dataQuality": "adequate",
+      "marketProbabilitiesPercent": {
+        "Home": 52.027,
+        "Draw": 26.405,
+        "Away": 21.568
+      },
+      "fairOdds": {
+        "Home": 1.9221,
+        "Draw": 3.7871,
+        "Away": 4.6365
+      },
+      "averageOdds": {
+        "Home": 1.8603,
+        "Draw": 3.5917,
+        "Away": 4.36
+      },
+      "lesvonal": {
+        "market": "regular_time_1x2",
+        "books": [
+          "tonybet",
+          "unibet_eu",
+          "sport888",
+          "paf"
+        ],
+        "oldestSec": 1330.0,
+        "newestSec": 1261.0,
+        "floor": [
+          0.4971246449109679,
+          0.262664907651715,
+          0.21490765171503956
+        ]
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.92,
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 1371.0
+        },
+        "Draw": {
+          "odds": 3.75,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1232.0
+        },
+        "Away": {
+          "odds": 4.6,
+          "bookmaker": "Jack's NL",
+          "ageSec": 1232.0
+        }
+      },
+      "averageBookmakerOverroundPercent": 4.601,
       "sourceResponseAgeSeconds": 0.0,
       "label": "market_consensus_not_prediction"
     }
   ],
-  "fixtureCount": 2,
+  "fixtureCount": 5,
   "devigMethod": "shin",
-  "oddsSnapshotAt": "2026-12-31T21:35:18+00:00",
+  "oddsSnapshotAt": "2027-01-01T15:26:04+00:00",
   "predictionBasis": "bookmaker_market_consensus_only",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
