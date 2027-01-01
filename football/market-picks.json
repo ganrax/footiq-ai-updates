@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T18:22:51Z",
-  "oddsSnapshotAt": "2027-01-01T15:26:04Z",
+  "generatedAt": "2027-01-01T21:51:31Z",
+  "oddsSnapshotAt": "2027-01-01T18:22:49Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,9 +101,11 @@
       }
     }
   },
-  "candidateCount": 16,
+  "candidateCount": 13,
   "rowCount": 16,
-  "skippedReasons": {},
+  "skippedReasons": {
+    "already_started": 3
+  },
   "categories": {
     "safe": [
       {
@@ -117,12 +119,12 @@
         "kickoff": "2027-01-02T15:00:00Z",
         "selection": "Home",
         "selectionLabel": "Arsenal",
-        "probabilityPercent": 84.58,
-        "fairOdds": 1.1823,
-        "bestPrice": null,
+        "probabilityPercent": 84.76,
+        "fairOdds": 1.1798,
+        "bestPrice": 1.17,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 20,
-        "marginPercent": 3.54
+        "bookmakerCount": 9,
+        "marginPercent": 4.46
       },
       {
         "fixtureId": 870389016936934300,
@@ -137,7 +139,7 @@
         "selectionLabel": "Buffalo Bills",
         "probabilityPercent": 89.91,
         "fairOdds": 1.1123,
-        "bestPrice": 1.1,
+        "bestPrice": null,
         "bestPriceBookmaker": "ATG",
         "bookmakerCount": 45,
         "marginPercent": 4.7
@@ -155,7 +157,7 @@
         "selectionLabel": "Kansas City Chiefs",
         "probabilityPercent": 76.74,
         "fairOdds": 1.3031,
-        "bestPrice": 1.28,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 46,
         "marginPercent": 4.68
@@ -173,7 +175,7 @@
         "selectionLabel": "Philadelphia 76ers",
         "probabilityPercent": 85.73,
         "fairOdds": 1.1664,
-        "bestPrice": 1.166,
+        "bestPrice": null,
         "bestPriceBookmaker": "Polymarket US",
         "bookmakerCount": 88,
         "marginPercent": 4.45
@@ -191,7 +193,7 @@
         "selectionLabel": "San Antonio Spurs",
         "probabilityPercent": 83.61,
         "fairOdds": 1.196,
-        "bestPrice": 1.21,
+        "bestPrice": null,
         "bestPriceBookmaker": "Bet Right",
         "bookmakerCount": 88,
         "marginPercent": 4.68
@@ -209,7 +211,7 @@
         "selectionLabel": "Toronto Raptors",
         "probabilityPercent": 77.86,
         "fairOdds": 1.2844,
-        "bestPrice": 1.28,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 88,
         "marginPercent": 4.63
@@ -227,12 +229,12 @@
         "kickoff": "2027-01-02T15:00:00Z",
         "selection": "Home",
         "selectionLabel": "Arsenal",
-        "probabilityPercent": 84.58,
-        "fairOdds": 1.1823,
-        "bestPrice": null,
+        "probabilityPercent": 84.76,
+        "fairOdds": 1.1798,
+        "bestPrice": 1.17,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 20,
-        "marginPercent": 3.54
+        "bookmakerCount": 9,
+        "marginPercent": 4.46
       },
       {
         "fixtureId": 870389016936934300,
@@ -247,7 +249,7 @@
         "selectionLabel": "Buffalo Bills",
         "probabilityPercent": 89.91,
         "fairOdds": 1.1123,
-        "bestPrice": 1.1,
+        "bestPrice": null,
         "bestPriceBookmaker": "ATG",
         "bookmakerCount": 45,
         "marginPercent": 4.7
@@ -265,7 +267,7 @@
         "selectionLabel": "Philadelphia 76ers",
         "probabilityPercent": 85.73,
         "fairOdds": 1.1664,
-        "bestPrice": 1.166,
+        "bestPrice": null,
         "bestPriceBookmaker": "Polymarket US",
         "bookmakerCount": 88,
         "marginPercent": 4.45
@@ -287,7 +289,7 @@
             "selectionLabel": "Buffalo Bills",
             "probabilityPercent": 89.91,
             "fairOdds": 1.1123,
-            "bestPrice": 1.1,
+            "bestPrice": null,
             "bestPriceBookmaker": "ATG",
             "bookmakerCount": 45,
             "marginPercent": 4.7
@@ -305,14 +307,14 @@
             "selectionLabel": "Kansas City Chiefs",
             "probabilityPercent": 76.74,
             "fairOdds": 1.3031,
-            "bestPrice": 1.28,
+            "bestPrice": null,
             "bestPriceBookmaker": "Betfair Exchange",
             "bookmakerCount": 46,
             "marginPercent": 4.68
           }
         ],
         "combinedProbabilityPercent": 69.0,
-        "combinedBestPrice": 1.41,
+        "combinedBestPrice": null,
         "independenceAssumed": true
       },
       {
@@ -330,7 +332,7 @@
             "selectionLabel": "Philadelphia 76ers",
             "probabilityPercent": 85.73,
             "fairOdds": 1.1664,
-            "bestPrice": 1.166,
+            "bestPrice": null,
             "bestPriceBookmaker": "Polymarket US",
             "bookmakerCount": 88,
             "marginPercent": 4.45
@@ -348,14 +350,14 @@
             "selectionLabel": "San Antonio Spurs",
             "probabilityPercent": 83.61,
             "fairOdds": 1.196,
-            "bestPrice": 1.21,
+            "bestPrice": null,
             "bestPriceBookmaker": "Bet Right",
             "bookmakerCount": 88,
             "marginPercent": 4.68
           }
         ],
         "combinedProbabilityPercent": 71.68,
-        "combinedBestPrice": 1.41,
+        "combinedBestPrice": null,
         "independenceAssumed": true
       }
     ]
