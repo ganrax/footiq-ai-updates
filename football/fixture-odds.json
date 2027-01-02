@@ -1,103 +1,58 @@
 {
   "feedType": "footiq-ai-fixture-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:51:31.855912Z",
-  "fixturesGeneratedAt": "2027-01-01T16:41:49+00:00",
+  "generatedAt": "2027-01-02T14:07:06.566702Z",
+  "fixturesGeneratedAt": "2027-01-02T11:26:25+00:00",
   "fixturesProvider": "DinoMarkets",
-  "oddsSnapshotAt": "2027-01-01T21:51:31+00:00",
-  "oddsGeneratedAt": "2027-01-01T21:51:31+00:00",
+  "oddsSnapshotAt": "2027-01-02T14:07:06+00:00",
+  "oddsGeneratedAt": "2027-01-02T14:07:06+00:00",
   "devigMethod": "shin",
-  "fixtureCount": 74,
+  "fixtureCount": 80,
   "oddsFixtureCount": 5,
   "boundCount": 5,
   "unmatchedOddsCount": 0,
   "rejectedCount": 0,
   "fixtures": [
     {
-      "dataSportsFixtureId": 351873111471135042,
-      "homeTeam": "Brighton and Hove Albion",
-      "awayTeam": "Manchester United",
-      "kickoff": "2027-01-02T12:30:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 54.414,
-        "Draw": 22.316,
-        "Away": 23.27
-      },
-      "fairOdds": {
-        "Home": 1.8378,
-        "Draw": 4.4811,
-        "Away": 4.2975
-      },
-      "averageOdds": {
-        "Home": 1.7848,
-        "Draw": 4.2389,
-        "Away": 4.0722
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.85,
-          "bookmaker": "Bet3000",
-          "ageSec": 3453.4
-        },
-        "Draw": {
-          "odds": 4.4,
-          "bookmaker": "Jack's NL",
-          "ageSec": 1583.4
-        },
-        "Away": {
-          "odds": 4.25,
-          "bookmaker": "Fortuna Slovakia",
-          "ageSec": 546.4
-        }
-      },
-      "bookmakerCount": 27,
-      "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.22,
-      "binding": {
-        "reason": "same_provider_fixture_id",
-        "kickoffDifferenceSeconds": 0
-      }
-    },
-    {
       "dataSportsFixtureId": 179608692360637537,
       "homeTeam": "Sunderland",
       "awayTeam": "Hull City",
       "kickoff": "2027-01-02T15:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 47.225,
-        "Draw": 29.687,
-        "Away": 23.088
+        "Home": 49.483,
+        "Draw": 29.616,
+        "Away": 20.9
       },
       "fairOdds": {
-        "Home": 2.1175,
-        "Draw": 3.3685,
-        "Away": 4.3313
+        "Home": 2.0209,
+        "Draw": 3.3765,
+        "Away": 4.7847
       },
       "averageOdds": {
-        "Home": 2.0543,
-        "Draw": 3.2286,
-        "Away": 4.1214
+        "Home": 1.9711,
+        "Draw": 3.2569,
+        "Away": 4.5654
       },
       "bestPrices": {
         "Home": {
-          "odds": 2.1,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2203.4
+          "odds": 2.013,
+          "bookmaker": "1xBit",
+          "ageSec": 653.2
         },
         "Draw": {
-          "odds": 3.3,
+          "odds": 3.35,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 2203.4
+          "ageSec": 702.2
         },
         "Away": {
-          "odds": 4.4,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 2203.4
+          "odds": 4.9,
+          "bookmaker": "Matchbook",
+          "ageSec": 241.2
         }
       },
-      "bookmakerCount": 7,
+      "bookmakerCount": 67,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 3.987,
+      "averageBookmakerOverroundPercent": 3.393,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
@@ -109,40 +64,40 @@
       "awayTeam": "Ipswich Town",
       "kickoff": "2027-01-02T15:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 84.76,
-        "Draw": 10.328,
-        "Away": 4.912
+        "Home": 82.609,
+        "Draw": 12.173,
+        "Away": 5.217
       },
       "fairOdds": {
-        "Home": 1.1798,
-        "Draw": 9.6828,
-        "Away": 20.3567
+        "Home": 1.2105,
+        "Draw": 8.2148,
+        "Away": 19.1668
       },
       "averageOdds": {
-        "Home": 1.1521,
-        "Draw": 8.6422,
-        "Away": 17.37
+        "Home": 1.1881,
+        "Draw": 7.6205,
+        "Away": 16.6364
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.17,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1128.4
+          "odds": 1.21,
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 84.2
         },
         "Draw": {
-          "odds": 9.2,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1128.4
+          "odds": 8.5,
+          "bookmaker": "Jack's NL",
+          "ageSec": 209.2
         },
         "Away": {
-          "odds": 25.0,
+          "odds": 20.0,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 1128.4
+          "ageSec": 409.2
         }
       },
-      "bookmakerCount": 9,
+      "bookmakerCount": 66,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.455,
+      "averageBookmakerOverroundPercent": 3.461,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
@@ -154,40 +109,40 @@
       "awayTeam": "Fulham",
       "kickoff": "2027-01-02T15:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 51.075,
-        "Draw": 26.826,
-        "Away": 22.099
+        "Home": 51.108,
+        "Draw": 27.324,
+        "Away": 21.569
       },
       "fairOdds": {
-        "Home": 1.9579,
-        "Draw": 3.7277,
-        "Away": 4.5252
+        "Home": 1.9567,
+        "Draw": 3.6598,
+        "Away": 4.6363
       },
       "averageOdds": {
-        "Home": 1.9022,
-        "Draw": 3.5611,
-        "Away": 4.2944
+        "Home": 1.9088,
+        "Draw": 3.5222,
+        "Away": 4.4289
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.95,
-          "bookmaker": "Matchbook",
-          "ageSec": 1545.4
+          "odds": 2.0,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 245.2
         },
         "Draw": {
-          "odds": 3.65,
-          "bookmaker": "Fortuna Czechia",
-          "ageSec": 108.4
+          "odds": 3.615,
+          "bookmaker": "1xBit",
+          "ageSec": 3036.2
         },
         "Away": {
           "odds": 4.6,
-          "bookmaker": "Matchbook",
-          "ageSec": 1545.4
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 245.2
         }
       },
-      "bookmakerCount": 9,
+      "bookmakerCount": 66,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 3.978,
+      "averageBookmakerOverroundPercent": 3.425,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
@@ -199,40 +154,85 @@
       "awayTeam": "Crystal Palace",
       "kickoff": "2027-01-02T15:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 61.772,
-        "Draw": 21.675,
-        "Away": 16.552
+        "Home": 62.569,
+        "Draw": 21.738,
+        "Away": 15.693
       },
       "fairOdds": {
-        "Home": 1.6189,
-        "Draw": 4.6135,
-        "Away": 6.0414
+        "Home": 1.5982,
+        "Draw": 4.6002,
+        "Away": 6.3723
       },
       "averageOdds": {
-        "Home": 1.5755,
-        "Draw": 4.3575,
-        "Away": 5.635
+        "Home": 1.5535,
+        "Draw": 4.3319,
+        "Away": 5.8961
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.6,
+          "odds": 1.58,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 140.4
+          "ageSec": 84.2
         },
         "Draw": {
-          "odds": 4.5,
-          "bookmaker": "20Bet",
-          "ageSec": 72.4
+          "odds": 4.6,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 84.2
         },
         "Away": {
-          "odds": 6.2,
+          "odds": 6.4,
           "bookmaker": "Betfair Exchange",
-          "ageSec": 140.4
+          "ageSec": 84.2
         }
       },
-      "bookmakerCount": 16,
+      "bookmakerCount": 36,
       "dataQuality": "adequate",
-      "averageBookmakerOverroundPercent": 4.232,
+      "averageBookmakerOverroundPercent": 4.475,
+      "binding": {
+        "reason": "same_provider_fixture_id",
+        "kickoffDifferenceSeconds": 0
+      }
+    },
+    {
+      "dataSportsFixtureId": 1152883694324527449,
+      "homeTeam": "Liverpool",
+      "awayTeam": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 79.847,
+        "Draw": 12.607,
+        "Away": 7.546
+      },
+      "fairOdds": {
+        "Home": 1.2524,
+        "Draw": 7.9323,
+        "Away": 13.2522
+      },
+      "averageOdds": {
+        "Home": 1.2293,
+        "Draw": 7.3774,
+        "Away": 11.9645
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.25,
+          "bookmaker": "1xBit",
+          "ageSec": 917.2
+        },
+        "Draw": {
+          "odds": 8.2,
+          "bookmaker": "Fortuna Slovakia",
+          "ageSec": 84.2
+        },
+        "Away": {
+          "odds": 14.0,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 149.2
+        }
+      },
+      "bookmakerCount": 62,
+      "dataQuality": "adequate",
+      "averageBookmakerOverroundPercent": 3.398,
       "binding": {
         "reason": "same_provider_fixture_id",
         "kickoffDifferenceSeconds": 0
