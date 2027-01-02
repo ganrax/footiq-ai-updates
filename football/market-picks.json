@@ -1,8 +1,8 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:51:31Z",
-  "oddsSnapshotAt": "2027-01-01T18:22:49Z",
+  "generatedAt": "2027-01-02T00:51:31Z",
+  "oddsSnapshotAt": "2027-01-01T21:51:31Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
@@ -101,11 +101,9 @@
       }
     }
   },
-  "candidateCount": 13,
-  "rowCount": 16,
-  "skippedReasons": {
-    "already_started": 3
-  },
+  "candidateCount": 14,
+  "rowCount": 14,
+  "skippedReasons": {},
   "categories": {
     "safe": [
       {
@@ -121,7 +119,7 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 84.76,
         "fairOdds": 1.1798,
-        "bestPrice": 1.17,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 9,
         "marginPercent": 4.46
@@ -137,12 +135,12 @@
         "kickoff": "2027-01-03T18:00:00Z",
         "selection": "Away",
         "selectionLabel": "Buffalo Bills",
-        "probabilityPercent": 89.91,
-        "fairOdds": 1.1123,
-        "bestPrice": null,
+        "probabilityPercent": 90.62,
+        "fairOdds": 1.1035,
+        "bestPrice": 1.08,
         "bestPriceBookmaker": "ATG",
-        "bookmakerCount": 45,
-        "marginPercent": 4.7
+        "bookmakerCount": 47,
+        "marginPercent": 5.0
       },
       {
         "fixtureId": 980042797066530119,
@@ -155,12 +153,12 @@
         "kickoff": "2027-01-03T01:00:00Z",
         "selection": "Away",
         "selectionLabel": "Kansas City Chiefs",
-        "probabilityPercent": 76.74,
-        "fairOdds": 1.3031,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 46,
-        "marginPercent": 4.68
+        "probabilityPercent": 76.21,
+        "fairOdds": 1.3121,
+        "bestPrice": 1.284,
+        "bestPriceBookmaker": "Polymarket US",
+        "bookmakerCount": 50,
+        "marginPercent": 4.81
       },
       {
         "fixtureId": 755453729948002589,
@@ -173,48 +171,30 @@
         "kickoff": "2027-01-02T01:00:00Z",
         "selection": "Away",
         "selectionLabel": "Philadelphia 76ers",
-        "probabilityPercent": 85.73,
-        "fairOdds": 1.1664,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 88,
-        "marginPercent": 4.45
-      },
-      {
-        "fixtureId": 539959703353960537,
-        "providerEventId": "b2d9b14fe5c7e8a47d115ef95ca64183",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Washington Wizards",
-        "awayTeam": "San Antonio Spurs",
-        "kickoff": "2027-01-01T22:00:00Z",
-        "selection": "Away",
-        "selectionLabel": "San Antonio Spurs",
-        "probabilityPercent": 83.61,
-        "fairOdds": 1.196,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Bet Right",
-        "bookmakerCount": 88,
-        "marginPercent": 4.68
-      },
-      {
-        "fixtureId": 621944512264234010,
-        "providerEventId": "12abc37c86aee5a3ce8c2583b69253c8",
-        "sport": "basketball",
-        "competition": "NBA",
-        "country": null,
-        "homeTeam": "Toronto Raptors",
-        "awayTeam": "Los Angeles Clippers",
-        "kickoff": "2027-01-02T00:30:00Z",
-        "selection": "Home",
-        "selectionLabel": "Toronto Raptors",
-        "probabilityPercent": 77.86,
-        "fairOdds": 1.2844,
-        "bestPrice": null,
+        "probabilityPercent": 82.62,
+        "fairOdds": 1.2104,
+        "bestPrice": 1.2,
         "bestPriceBookmaker": "Betfair Exchange",
-        "bookmakerCount": 88,
-        "marginPercent": 4.63
+        "bookmakerCount": 85,
+        "marginPercent": 4.66
+      },
+      {
+        "fixtureId": 256799130472702879,
+        "providerEventId": "60982297ae26ab50122ef07be720d109",
+        "sport": "icehockey",
+        "competition": "NHL",
+        "country": null,
+        "homeTeam": "Carolina Hurricanes",
+        "awayTeam": "Nashville Predators",
+        "kickoff": "2027-01-03T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Carolina Hurricanes",
+        "probabilityPercent": 76.05,
+        "fairOdds": 1.3149,
+        "bestPrice": 1.299,
+        "bestPriceBookmaker": "Kalshi",
+        "bookmakerCount": 32,
+        "marginPercent": 4.39
       }
     ],
     "top1": [
@@ -231,7 +211,7 @@
         "selectionLabel": "Arsenal",
         "probabilityPercent": 84.76,
         "fairOdds": 1.1798,
-        "bestPrice": 1.17,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 9,
         "marginPercent": 4.46
@@ -247,12 +227,12 @@
         "kickoff": "2027-01-03T18:00:00Z",
         "selection": "Away",
         "selectionLabel": "Buffalo Bills",
-        "probabilityPercent": 89.91,
-        "fairOdds": 1.1123,
-        "bestPrice": null,
+        "probabilityPercent": 90.62,
+        "fairOdds": 1.1035,
+        "bestPrice": 1.08,
         "bestPriceBookmaker": "ATG",
-        "bookmakerCount": 45,
-        "marginPercent": 4.7
+        "bookmakerCount": 47,
+        "marginPercent": 5.0
       },
       {
         "fixtureId": 755453729948002589,
@@ -265,12 +245,30 @@
         "kickoff": "2027-01-02T01:00:00Z",
         "selection": "Away",
         "selectionLabel": "Philadelphia 76ers",
-        "probabilityPercent": 85.73,
-        "fairOdds": 1.1664,
-        "bestPrice": null,
-        "bestPriceBookmaker": "Polymarket US",
-        "bookmakerCount": 88,
-        "marginPercent": 4.45
+        "probabilityPercent": 82.62,
+        "fairOdds": 1.2104,
+        "bestPrice": 1.2,
+        "bestPriceBookmaker": "Betfair Exchange",
+        "bookmakerCount": 85,
+        "marginPercent": 4.66
+      },
+      {
+        "fixtureId": 256799130472702879,
+        "providerEventId": "60982297ae26ab50122ef07be720d109",
+        "sport": "icehockey",
+        "competition": "NHL",
+        "country": null,
+        "homeTeam": "Carolina Hurricanes",
+        "awayTeam": "Nashville Predators",
+        "kickoff": "2027-01-03T00:00:00Z",
+        "selection": "Home",
+        "selectionLabel": "Carolina Hurricanes",
+        "probabilityPercent": 76.05,
+        "fairOdds": 1.3149,
+        "bestPrice": 1.299,
+        "bestPriceBookmaker": "Kalshi",
+        "bookmakerCount": 32,
+        "marginPercent": 4.39
       }
     ],
     "double": [
@@ -287,12 +285,12 @@
             "kickoff": "2027-01-03T18:00:00Z",
             "selection": "Away",
             "selectionLabel": "Buffalo Bills",
-            "probabilityPercent": 89.91,
-            "fairOdds": 1.1123,
-            "bestPrice": null,
+            "probabilityPercent": 90.62,
+            "fairOdds": 1.1035,
+            "bestPrice": 1.08,
             "bestPriceBookmaker": "ATG",
-            "bookmakerCount": 45,
-            "marginPercent": 4.7
+            "bookmakerCount": 47,
+            "marginPercent": 5.0
           },
           {
             "fixtureId": 980042797066530119,
@@ -305,59 +303,16 @@
             "kickoff": "2027-01-03T01:00:00Z",
             "selection": "Away",
             "selectionLabel": "Kansas City Chiefs",
-            "probabilityPercent": 76.74,
-            "fairOdds": 1.3031,
-            "bestPrice": null,
-            "bestPriceBookmaker": "Betfair Exchange",
-            "bookmakerCount": 46,
-            "marginPercent": 4.68
-          }
-        ],
-        "combinedProbabilityPercent": 69.0,
-        "combinedBestPrice": null,
-        "independenceAssumed": true
-      },
-      {
-        "legs": [
-          {
-            "fixtureId": 755453729948002589,
-            "providerEventId": "5fe172d6178c353d10dc0e06a5b168bc",
-            "sport": "basketball",
-            "competition": "NBA",
-            "country": null,
-            "homeTeam": "Milwaukee Bucks",
-            "awayTeam": "Philadelphia 76ers",
-            "kickoff": "2027-01-02T01:00:00Z",
-            "selection": "Away",
-            "selectionLabel": "Philadelphia 76ers",
-            "probabilityPercent": 85.73,
-            "fairOdds": 1.1664,
-            "bestPrice": null,
+            "probabilityPercent": 76.21,
+            "fairOdds": 1.3121,
+            "bestPrice": 1.284,
             "bestPriceBookmaker": "Polymarket US",
-            "bookmakerCount": 88,
-            "marginPercent": 4.45
-          },
-          {
-            "fixtureId": 539959703353960537,
-            "providerEventId": "b2d9b14fe5c7e8a47d115ef95ca64183",
-            "sport": "basketball",
-            "competition": "NBA",
-            "country": null,
-            "homeTeam": "Washington Wizards",
-            "awayTeam": "San Antonio Spurs",
-            "kickoff": "2027-01-01T22:00:00Z",
-            "selection": "Away",
-            "selectionLabel": "San Antonio Spurs",
-            "probabilityPercent": 83.61,
-            "fairOdds": 1.196,
-            "bestPrice": null,
-            "bestPriceBookmaker": "Bet Right",
-            "bookmakerCount": 88,
-            "marginPercent": 4.68
+            "bookmakerCount": 50,
+            "marginPercent": 4.81
           }
         ],
-        "combinedProbabilityPercent": 71.68,
-        "combinedBestPrice": null,
+        "combinedProbabilityPercent": 69.06,
+        "combinedBestPrice": 1.39,
         "independenceAssumed": true
       }
     ]

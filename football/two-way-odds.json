@@ -1,255 +1,129 @@
 {
   "feedType": "footiq-ai-two-way-odds-feed",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T18:22:50Z",
+  "generatedAt": "2027-01-02T00:51:31Z",
   "label": "market_consensus_not_prediction",
   "isModelPrediction": false,
   "isBettingRecommendation": false,
   "rows": [
     {
-      "providerEventId": "592ec9ccbd8c02310e3cb4d5e4faabeb",
-      "lesvonal": null,
-      "sport": "icehockey",
-      "league": "nhl",
-      "homeTeam": "Nashville Predators",
-      "awayTeam": "Florida Panthers",
-      "kickoff": "2027-01-01T19:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 43.25,
-        "Away": 56.75
-      },
-      "fairOdds": {
-        "Home": 2.3122,
-        "Away": 1.7621
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.353,
-          "bookmaker": "Fanatics Markets",
-          "ageSec": 1798.0
-        },
-        "Away": {
-          "odds": 1.754,
-          "bookmaker": "Polymarket",
-          "ageSec": 316.0
-        }
-      },
-      "bookmakerCount": 25,
-      "averageBookmakerOverroundPercent": 3.417,
-      "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:51Z",
-      "fixtureId": 1046314171621844391,
-      "competition": "NHL"
-    },
-    {
-      "providerEventId": "bfdf0ad1c838cc285f7a04c148107478",
-      "lesvonal": null,
-      "sport": "icehockey",
-      "league": "nhl",
-      "homeTeam": "Chicago Blackhawks",
-      "awayTeam": "Boston Bruins",
-      "kickoff": "2027-01-01T20:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 44.502,
-        "Away": 55.498
-      },
-      "fairOdds": {
-        "Home": 2.2471,
-        "Away": 1.8019
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.198,
-          "bookmaker": "Fanatics Markets",
-          "ageSec": 1618.0
-        },
-        "Away": {
-          "odds": 1.835,
-          "bookmaker": "Fanatics Markets",
-          "ageSec": 1618.0
-        }
-      },
-      "bookmakerCount": 33,
-      "averageBookmakerOverroundPercent": 3.773,
-      "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:51Z",
-      "fixtureId": 262100409424269131,
-      "competition": "NHL"
-    },
-    {
-      "providerEventId": "e2e1aac06447285e066b465914d8f278",
-      "lesvonal": null,
-      "sport": "icehockey",
-      "league": "nhl",
-      "homeTeam": "Anaheim Ducks",
-      "awayTeam": "New Jersey Devils",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 43.343,
-        "Away": 56.657
-      },
-      "fairOdds": {
-        "Home": 2.3072,
-        "Away": 1.765
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 2.28,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1755.0
-        },
-        "Away": {
-          "odds": 1.75,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 1755.0
-        }
-      },
-      "bookmakerCount": 13,
-      "averageBookmakerOverroundPercent": 3.588,
-      "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:51Z",
-      "fixtureId": 234103882428259859,
-      "competition": "NHL"
-    },
-    {
-      "providerEventId": "b2d9b14fe5c7e8a47d115ef95ca64183",
-      "lesvonal": null,
-      "sport": "basketball",
-      "league": "nba",
-      "homeTeam": "Washington Wizards",
-      "awayTeam": "San Antonio Spurs",
-      "kickoff": "2027-01-01T22:00:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 16.391,
-        "Away": 83.609
-      },
-      "fairOdds": {
-        "Home": 6.1011,
-        "Away": 1.196
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 5.882,
-          "bookmaker": "Kalshi",
-          "ageSec": 3151.0
-        },
-        "Away": {
-          "odds": 1.21,
-          "bookmaker": "Bet Right",
-          "ageSec": 3457.0
-        }
-      },
-      "bookmakerCount": 88,
-      "averageBookmakerOverroundPercent": 4.681,
-      "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:50Z",
-      "fixtureId": 539959703353960537,
-      "competition": "NBA"
-    },
-    {
-      "providerEventId": "12abc37c86aee5a3ce8c2583b69253c8",
-      "lesvonal": null,
-      "sport": "basketball",
-      "league": "nba",
-      "homeTeam": "Toronto Raptors",
-      "awayTeam": "Los Angeles Clippers",
-      "kickoff": "2027-01-02T00:30:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 77.856,
-        "Away": 22.144
-      },
-      "fairOdds": {
-        "Home": 1.2844,
-        "Away": 4.5159
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.28,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 903.0
-        },
-        "Away": {
-          "odds": 4.673,
-          "bookmaker": "Polymarket US",
-          "ageSec": 636.0
-        }
-      },
-      "bookmakerCount": 88,
-      "averageBookmakerOverroundPercent": 4.633,
-      "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:50Z",
-      "fixtureId": 621944512264234010,
-      "competition": "NBA"
-    },
-    {
-      "providerEventId": "b561d92d9f76e25bf439dcbef501a335",
-      "lesvonal": null,
-      "sport": "basketball",
-      "league": "nba",
-      "homeTeam": "Detroit Pistons",
-      "awayTeam": "Orlando Magic",
-      "kickoff": "2027-01-02T00:30:00Z",
-      "marketProbabilitiesPercent": {
-        "Home": 70.995,
-        "Away": 29.005
-      },
-      "fairOdds": {
-        "Home": 1.4086,
-        "Away": 3.4476
-      },
-      "bestPrices": {
-        "Home": {
-          "odds": 1.41,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 903.0
-        },
-        "Away": {
-          "odds": 3.509,
-          "bookmaker": "Fanatics Markets",
-          "ageSec": 477.0
-        }
-      },
-      "bookmakerCount": 81,
-      "averageBookmakerOverroundPercent": 4.353,
-      "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:50Z",
-      "fixtureId": 989610109748157502,
-      "competition": "NBA"
-    },
-    {
       "providerEventId": "5fe172d6178c353d10dc0e06a5b168bc",
-      "lesvonal": null,
+      "lesvonal": {
+        "market": "nba_game_winner",
+        "books": [
+          "bwin",
+          "unibet_eu",
+          "paf",
+          "sport888"
+        ],
+        "oldestSec": 353.0,
+        "newestSec": 292.0,
+        "floor": [
+          0.19093851132686082,
+          0.8064516129032258
+        ]
+      },
       "sport": "basketball",
       "league": "nba",
       "homeTeam": "Milwaukee Bucks",
       "awayTeam": "Philadelphia 76ers",
       "kickoff": "2027-01-02T01:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 14.268,
-        "Away": 85.732
+        "Home": 17.384,
+        "Away": 82.616
       },
       "fairOdds": {
-        "Home": 7.0087,
-        "Away": 1.1664
+        "Home": 5.7525,
+        "Away": 1.2104
       },
       "bestPrices": {
         "Home": {
-          "odds": 6.993,
+          "odds": 5.952,
           "bookmaker": "Polymarket US",
-          "ageSec": 2931.0
+          "ageSec": 850.0
         },
         "Away": {
-          "odds": 1.166,
-          "bookmaker": "Polymarket US",
-          "ageSec": 2931.0
+          "odds": 1.2,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 107.0
         }
       },
-      "bookmakerCount": 88,
-      "averageBookmakerOverroundPercent": 4.452,
+      "bookmakerCount": 85,
+      "averageBookmakerOverroundPercent": 4.661,
       "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:50Z",
+      "snapshotAt": "2027-01-02T00:51:30Z",
       "fixtureId": 755453729948002589,
       "competition": "NBA"
+    },
+    {
+      "providerEventId": "55fc32b5294106beecb63efa163ff472",
+      "lesvonal": null,
+      "sport": "icehockey",
+      "league": "nhl",
+      "homeTeam": "Florida Panthers",
+      "awayTeam": "Montreal Canadiens",
+      "kickoff": "2027-01-02T18:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 55.105,
+        "Away": 44.895
+      },
+      "fairOdds": {
+        "Home": 1.8147,
+        "Away": 2.2274
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.786,
+          "bookmaker": "Kalshi",
+          "ageSec": 2450.0
+        },
+        "Away": {
+          "odds": 2.222,
+          "bookmaker": "Polymarket US",
+          "ageSec": 769.0
+        }
+      },
+      "bookmakerCount": 29,
+      "averageBookmakerOverroundPercent": 4.129,
+      "dataQuality": "adequate",
+      "snapshotAt": "2027-01-02T00:51:31Z",
+      "fixtureId": 735650745723678551,
+      "competition": "NHL"
+    },
+    {
+      "providerEventId": "9bf905709ebf517631118b1549e0e5c8",
+      "lesvonal": null,
+      "sport": "icehockey",
+      "league": "nhl",
+      "homeTeam": "Detroit Red Wings",
+      "awayTeam": "Edmonton Oilers",
+      "kickoff": "2027-01-02T20:30:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 43.648,
+        "Away": 56.352
+      },
+      "fairOdds": {
+        "Home": 2.291,
+        "Away": 1.7746
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 2.326,
+          "bookmaker": "Polymarket US",
+          "ageSec": 107.0
+        },
+        "Away": {
+          "odds": 1.724,
+          "bookmaker": "Polymarket US",
+          "ageSec": 107.0
+        }
+      },
+      "bookmakerCount": 21,
+      "averageBookmakerOverroundPercent": 3.889,
+      "dataQuality": "adequate",
+      "snapshotAt": "2027-01-02T00:51:31Z",
+      "fixtureId": 651210995210374007,
+      "competition": "NHL"
     },
     {
       "providerEventId": "4786d34f10136ba05f02ea2e59fcc69e",
@@ -260,31 +134,101 @@
       "awayTeam": "Washington Commanders",
       "kickoff": "2027-01-02T21:30:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 73.313,
-        "Away": 26.687
+        "Home": 72.479,
+        "Away": 27.521
       },
       "fairOdds": {
-        "Home": 1.364,
-        "Away": 3.7471
+        "Home": 1.3797,
+        "Away": 3.6336
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.351,
-          "bookmaker": "Kalshi",
-          "ageSec": 127.0
+          "odds": 1.36,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 1037.0
         },
         "Away": {
-          "odds": 3.75,
-          "bookmaker": "Matchbook",
-          "ageSec": 1447.0
+          "odds": 3.7,
+          "bookmaker": "Betfair Exchange",
+          "ageSec": 1037.0
         }
       },
-      "bookmakerCount": 16,
-      "averageBookmakerOverroundPercent": 4.13,
+      "bookmakerCount": 47,
+      "averageBookmakerOverroundPercent": 4.342,
       "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:49Z",
+      "snapshotAt": "2027-01-02T00:51:30Z",
       "fixtureId": 1018248443678444806,
       "competition": "NFL"
+    },
+    {
+      "providerEventId": "60982297ae26ab50122ef07be720d109",
+      "lesvonal": null,
+      "sport": "icehockey",
+      "league": "nhl",
+      "homeTeam": "Carolina Hurricanes",
+      "awayTeam": "Nashville Predators",
+      "kickoff": "2027-01-03T00:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 76.049,
+        "Away": 23.951
+      },
+      "fairOdds": {
+        "Home": 1.3149,
+        "Away": 4.1752
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.299,
+          "bookmaker": "Kalshi",
+          "ageSec": 2430.0
+        },
+        "Away": {
+          "odds": 4.167,
+          "bookmaker": "Polymarket US",
+          "ageSec": 3017.0
+        }
+      },
+      "bookmakerCount": 32,
+      "averageBookmakerOverroundPercent": 4.393,
+      "dataQuality": "adequate",
+      "snapshotAt": "2027-01-02T00:51:31Z",
+      "fixtureId": 256799130472702879,
+      "competition": "NHL"
+    },
+    {
+      "providerEventId": "2c48361b7c08a0081949fb77387a56fb",
+      "lesvonal": null,
+      "sport": "icehockey",
+      "league": "nhl",
+      "homeTeam": "Minnesota Wild",
+      "awayTeam": "St. Louis Blues",
+      "kickoff": "2027-01-03T00:00:00Z",
+      "marketProbabilitiesPercent": {
+        "Home": 59.11,
+        "Away": 40.89
+      },
+      "fairOdds": {
+        "Home": 1.6918,
+        "Away": 2.4456
+      },
+      "bestPrices": {
+        "Home": {
+          "odds": 1.695,
+          "bookmaker": "Kalshi",
+          "ageSec": 3056.0
+        },
+        "Away": {
+          "odds": 2.381,
+          "bookmaker": "Kalshi",
+          "ageSec": 3056.0
+        }
+      },
+      "bookmakerCount": 28,
+      "averageBookmakerOverroundPercent": 4.307,
+      "dataQuality": "adequate",
+      "snapshotAt": "2027-01-02T00:51:31Z",
+      "fixtureId": 878346782204262189,
+      "competition": "NHL"
     },
     {
       "providerEventId": "7670a93fa3081c5bf3ee199db5a01fe9",
@@ -295,29 +239,29 @@
       "awayTeam": "Kansas City Chiefs",
       "kickoff": "2027-01-03T01:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 23.258,
-        "Away": 76.742
+        "Home": 23.789,
+        "Away": 76.211
       },
       "fairOdds": {
-        "Home": 4.2995,
-        "Away": 1.3031
+        "Home": 4.2037,
+        "Away": 1.3121
       },
       "bestPrices": {
         "Home": {
-          "odds": 4.4,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 223.0
+          "odds": 4.505,
+          "bookmaker": "Polymarket US",
+          "ageSec": 1415.0
         },
         "Away": {
-          "odds": 1.28,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 223.0
+          "odds": 1.284,
+          "bookmaker": "Polymarket US",
+          "ageSec": 1415.0
         }
       },
-      "bookmakerCount": 46,
-      "averageBookmakerOverroundPercent": 4.68,
+      "bookmakerCount": 50,
+      "averageBookmakerOverroundPercent": 4.809,
       "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:49Z",
+      "snapshotAt": "2027-01-02T00:51:30Z",
       "fixtureId": 980042797066530119,
       "competition": "NFL"
     },
@@ -330,29 +274,29 @@
       "awayTeam": "Indianapolis Colts",
       "kickoff": "2027-01-03T18:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 70.562,
-        "Away": 29.438
+        "Home": 72.038,
+        "Away": 27.962
       },
       "fairOdds": {
-        "Home": 1.4172,
-        "Away": 3.397
+        "Home": 1.3882,
+        "Away": 3.5762
       },
       "bestPrices": {
         "Home": {
-          "odds": 1.38,
-          "bookmaker": "Betfair Exchange",
-          "ageSec": 693.0
+          "odds": 1.343,
+          "bookmaker": "DraftKings",
+          "ageSec": 976.0
         },
         "Away": {
-          "odds": 3.65,
-          "bookmaker": "Smarkets",
-          "ageSec": 144.0
+          "odds": 3.38,
+          "bookmaker": "DraftKings",
+          "ageSec": 976.0
         }
       },
-      "bookmakerCount": 42,
-      "averageBookmakerOverroundPercent": 4.786,
+      "bookmakerCount": 15,
+      "averageBookmakerOverroundPercent": 5.245,
       "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:49Z",
+      "snapshotAt": "2027-01-02T00:51:30Z",
       "fixtureId": 398932223531662274,
       "competition": "NFL"
     },
@@ -365,29 +309,29 @@
       "awayTeam": "Buffalo Bills",
       "kickoff": "2027-01-03T18:00:00Z",
       "marketProbabilitiesPercent": {
-        "Home": 10.094,
-        "Away": 89.906
+        "Home": 9.382,
+        "Away": 90.618
       },
       "fairOdds": {
-        "Home": 9.9072,
-        "Away": 1.1123
+        "Home": 10.6589,
+        "Away": 1.1035
       },
       "bestPrices": {
         "Home": {
-          "odds": 11.494,
-          "bookmaker": "Polymarket US",
-          "ageSec": 2933.0
+          "odds": 11.001,
+          "bookmaker": "Smarkets",
+          "ageSec": 3459.0
         },
         "Away": {
-          "odds": 1.1,
+          "odds": 1.08,
           "bookmaker": "ATG",
-          "ageSec": 869.0
+          "ageSec": 505.0
         }
       },
-      "bookmakerCount": 45,
-      "averageBookmakerOverroundPercent": 4.698,
+      "bookmakerCount": 47,
+      "averageBookmakerOverroundPercent": 5.003,
       "dataQuality": "adequate",
-      "snapshotAt": "2027-01-01T18:22:49Z",
+      "snapshotAt": "2027-01-02T00:51:30Z",
       "fixtureId": 870389016936934300,
       "competition": "NFL"
     }
