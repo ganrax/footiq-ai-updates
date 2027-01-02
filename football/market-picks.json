@@ -1,7 +1,7 @@
 {
   "feedType": "footiq-ai-market-picks-feed",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T16:59:04Z",
+  "generatedAt": "2027-01-02T20:19:46Z",
   "oddsSnapshotAt": "2027-01-02T16:59:01Z",
   "label": "market_ranking_not_prediction",
   "isModelPrediction": false,
@@ -101,10 +101,10 @@
       }
     }
   },
-  "candidateCount": 12,
-  "rowCount": 17,
+  "candidateCount": 13,
+  "rowCount": 15,
   "skippedReasons": {
-    "already_started": 5
+    "already_started": 2
   },
   "categories": {
     "safe": [
@@ -121,7 +121,7 @@
         "selectionLabel": "Buffalo Bills",
         "probabilityPercent": 91.74,
         "fairOdds": 1.0901,
-        "bestPrice": 1.09,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 11,
         "marginPercent": 3.21
@@ -139,7 +139,7 @@
         "selectionLabel": "Kansas City Chiefs",
         "probabilityPercent": 77.57,
         "fairOdds": 1.2891,
-        "bestPrice": 1.287,
+        "bestPrice": null,
         "bestPriceBookmaker": "Polymarket US",
         "bookmakerCount": 56,
         "marginPercent": 4.8
@@ -157,7 +157,7 @@
         "selectionLabel": "Carolina Hurricanes",
         "probabilityPercent": 77.12,
         "fairOdds": 1.2966,
-        "bestPrice": 1.28,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 26,
         "marginPercent": 3.88
@@ -177,7 +177,7 @@
         "selectionLabel": "Buffalo Bills",
         "probabilityPercent": 91.74,
         "fairOdds": 1.0901,
-        "bestPrice": 1.09,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 11,
         "marginPercent": 3.21
@@ -195,7 +195,7 @@
         "selectionLabel": "Miami Heat",
         "probabilityPercent": 70.14,
         "fairOdds": 1.4257,
-        "bestPrice": 1.41,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 81,
         "marginPercent": 4.69
@@ -213,7 +213,7 @@
         "selectionLabel": "Carolina Hurricanes",
         "probabilityPercent": 77.12,
         "fairOdds": 1.2966,
-        "bestPrice": 1.28,
+        "bestPrice": null,
         "bestPriceBookmaker": "Betfair Exchange",
         "bookmakerCount": 26,
         "marginPercent": 3.88
@@ -235,7 +235,7 @@
             "selectionLabel": "Buffalo Bills",
             "probabilityPercent": 91.74,
             "fairOdds": 1.0901,
-            "bestPrice": 1.09,
+            "bestPrice": null,
             "bestPriceBookmaker": "Betfair Exchange",
             "bookmakerCount": 11,
             "marginPercent": 3.21
@@ -253,14 +253,14 @@
             "selectionLabel": "Kansas City Chiefs",
             "probabilityPercent": 77.57,
             "fairOdds": 1.2891,
-            "bestPrice": 1.287,
+            "bestPrice": null,
             "bestPriceBookmaker": "Polymarket US",
             "bookmakerCount": 56,
             "marginPercent": 4.8
           }
         ],
         "combinedProbabilityPercent": 71.16,
-        "combinedBestPrice": 1.4,
+        "combinedBestPrice": null,
         "independenceAssumed": true
       }
     ]
